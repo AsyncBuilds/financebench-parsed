@@ -1,0 +1,2322 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "SALESFORCE_2021_8K_dated-2023-01-04",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 650354817812598856,
+    "filename": "SALESFORCE_2021_8K_dated-2023-01-04.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/37"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/49"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/51"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        },
+        {
+          "$ref": "#/texts/63"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 242.71520975311557,
+            "t": 727.8011801442009,
+            "r": 369.50708954630795,
+            "b": 719.6786769212548,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "UNITED STATES",
+      "text": "UNITED STATES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 132.15232822215276,
+            "t": 708.2261823518259,
+            "r": 480.0646960203658,
+            "b": 700.1036791288798,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "SECURITIES AND EXCHANGE COMMISSION",
+      "text": "SECURITIES AND EXCHANGE COMMISSION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 253.86325199586403,
+            "t": 690.5519155434058,
+            "r": 355.86211897265747,
+            "b": 685.5904198924104,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Washington, D.C. 20549",
+      "text": "Washington, D.C. 20549"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 179.01209193741226,
+            "t": 678.4825082354092,
+            "r": 433.1980821865037,
+            "b": 673.971134604175,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "________________________________________________________",
+      "text": "________________________________________________________"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 266.2874693446883,
+            "t": 664.3511872999507,
+            "r": 345.91900262402015,
+            "b": 656.2286840770046,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 180.1406040601412,
+            "t": 644.7325120416591,
+            "r": 432.0771718960425,
+            "b": 640.2211384104248,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "________________________________________________________",
+      "text": "________________________________________________________"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 227.17966125518038,
+            "t": 623.0519231559056,
+            "r": 385.0435498295709,
+            "b": 594.4654301692851,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+      "text": "CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 272.43630015123676,
+            "t": 577.1519283324054,
+            "r": 339.7864722556333,
+            "b": 572.1904326814101,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "January 4, 2023",
+      "text": "January 4, 2023"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 207.14060101514124,
+            "t": 565.0019297026554,
+            "r": 405.06961894558856,
+            "b": 560.04043405166,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Date of Report (date of earliest event reported)",
+      "text": "Date of Report (date of earliest event reported)"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 176.5441234657443,
+            "t": 552.1008091993,
+            "r": 435.6795506397742,
+            "b": 546.3961489917997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "_________________________________________________________",
+      "text": "_________________________________________________________"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 236.41872271321947,
+            "t": 534.9515926533506,
+            "r": 375.7956629545965,
+            "b": 524.1215883560892,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Salesforce, Inc.",
+      "text": "Salesforce, Inc.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 215.64138130644207,
+            "t": 511.1631184361622,
+            "r": 394.55327606915444,
+            "b": 507.1018668246891,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "(Exact name of registrant as specified in its charter)",
+      "text": "(Exact name of registrant as specified in its charter)"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 187.64997821325056,
+            "t": 501.0381195780372,
+            "r": 424.57495149337626,
+            "b": 496.9768679665641,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "__________________________________________________________",
+      "text": "__________________________________________________________"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 96.07147291627179,
+            "t": 479.4381220140371,
+            "r": 128.76019062471053,
+            "b": 475.37687040256407,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Delaware",
+      "text": "Delaware"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 288.95270453855323,
+            "t": 479.4381220140371,
+            "r": 324.0500637603507,
+            "b": 475.37687040256407,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "001-32224",
+      "text": "001-32224"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 468.4710402928725,
+            "t": 479.4381220140371,
+            "r": 531.9183955074201,
+            "b": 456.476872534064,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "94-3320693 (IRS Employer Identification No.)",
+      "text": "94-3320693 (IRS Employer Identification No.)"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 66.33983564434007,
+            "t": 468.63812323203706,
+            "r": 158.5050098351556,
+            "b": 456.476872534064,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "(State or other jurisdiction of incorporation)",
+      "text": "(State or other jurisdiction of incorporation)"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 283.22574868442666,
+            "t": 468.63812323203706,
+            "r": 329.78887774313995,
+            "b": 456.476872534064,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "(Commission File Number)",
+      "text": "(Commission File Number)"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 250.76247109556326,
+            "t": 441.638126277037,
+            "r": 361.4611393912123,
+            "b": 418.00187687318885,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            75
+          ]
+        }
+      ],
+      "orig": "Salesforce Tower 415 Mission Street, 3rd Fl San Francisco, California 94105",
+      "text": "Salesforce Tower 415 Mission Street, 3rd Fl San Francisco, California 94105"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 239.13981615634057,
+            "t": 409.9131298549119,
+            "r": 373.06665783736776,
+            "b": 405.8518782434388,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "(Address of principal executive offices)",
+      "text": "(Address of principal executive offices)"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 189.70662198130682,
+            "t": 393.7131316819119,
+            "r": 422.4985398125494,
+            "b": 389.6518800704388,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Registrant's telephone number, including area code: (415) 901-7000",
+      "text": "Registrant's telephone number, including area code: (415) 901-7000"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 299.1304343907314,
+            "t": 379.53813328053684,
+            "r": 313.079993617531,
+            "b": 375.47688166906374,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "N/A",
+      "text": "N/A"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 199.17771466317794,
+            "t": 367.3881346507868,
+            "r": 413.03667464963763,
+            "b": 363.3268830393137,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "(Former name or former address, if changed since last report)",
+      "text": "(Former name or former address, if changed since last report)"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 190.68747787068807,
+            "t": 357.2631357926617,
+            "r": 421.5374518359388,
+            "b": 353.2018841811887,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "_________________________________________________________",
+      "text": "_________________________________________________________"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 345.1131371629117,
+            "r": 577.2396318961913,
+            "b": 331.6018866171886,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 323.7752356426649,
+            "r": 328.38746105868864,
+            "b": 318.940344847289,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "text": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 296.7752386876648,
+            "r": 329.1468379305478,
+            "b": 291.9403478922889,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "text": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 269.10024180878963,
+            "r": 401.1213405534226,
+            "b": 264.2653510134139,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 242.1002448537896,
+            "r": 399.3020029986035,
+            "b": 237.26535405841378,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 220.91315116991132,
+            "r": 204.47751463547823,
+            "b": 216.85189955843828,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 83.0566306340569,
+            "t": 209.4381524640363,
+            "r": 143.8738609302242,
+            "b": 205.37690085256327,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 260.8769264548774,
+            "t": 209.4381524640363,
+            "r": 325.3130505154138,
+            "b": 194.57690207056328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Trading Symbol(s) CRM",
+      "text": "Trading Symbol(s) CRM"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 410.5265155777278,
+            "t": 209.4381524640363,
+            "r": 560.9539401878557,
+            "b": 194.57690207056328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "Name of each exchange on which registered New York Stock Exchange , Inc.",
+      "text": "Name of each exchange on which registered New York Stock Exchange , Inc."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 39.213276203613425,
+            "t": 198.63815368203632,
+            "r": 187.71853282551913,
+            "b": 194.57690207056328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Common Stock, par value $0.001 per share",
+      "text": "Common Stock, par value $0.001 per share"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 178.38815596578627,
+            "r": 584.6949542153966,
+            "b": 164.87690542006317,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter)."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.56601087716615,
+            "t": 156.11315847791116,
+            "r": 125.04900864324941,
+            "b": 152.05190686643812,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Emerging growth company",
+      "text": "Emerging growth company"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 188.2195093990201,
+            "t": 157.0502544455394,
+            "r": 195.96952337862604,
+            "b": 152.21536365016357,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "\u2610",
+      "text": "\u2610"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.543356546943446,
+            "t": 139.2381603810361,
+            "r": 551.9521869680535,
+            "b": 127.07690968306304,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            250
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 585.6889958232908,
+            "t": 131.44665704974466,
+            "r": 592.6657526464676,
+            "b": 127.09416717879503,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "\u2610",
+      "text": "\u2610"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 723.0325044591594,
+            "r": 240.0183411980441,
+            "b": 718.5211308279253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "Item 2.05    Costs Associated with Exit or Disposal Activities",
+      "text": "Item 2.05    Costs Associated with Exit or Disposal Activities",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 706.8325062861593,
+            "r": 591.6152156351603,
+            "b": 669.9211363089252,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            578
+          ]
+        }
+      ],
+      "orig": "On January 4, 2023, Salesforce, Inc. (the 'Company') announced a restructuring plan (the 'Plan') intended to reduce operating costs, improve operating margins, and continue advancing the Company's ongoing commitment to profitable growth. The Plan includes a reduction of the Company's current workforce by approximately 10 percent and select real estate exits and office space reductions within certain markets. Decisions regarding the elimination of positions are subject to local law and consultation requirements in certain countries, as well as the Company's business needs.",
+      "text": "On January 4, 2023, Salesforce, Inc. (the 'Company') announced a restructuring plan (the 'Plan') intended to reduce operating costs, improve operating margins, and continue advancing the Company's ongoing commitment to profitable growth. The Plan includes a reduction of the Company's current workforce by approximately 10 percent and select real estate exits and office space reductions within certain markets. Decisions regarding the elimination of positions are subject to local law and consultation requirements in certain countries, as well as the Company's business needs."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 658.2325117671592,
+            "r": 581.721107541563,
+            "b": 610.5211430079249,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            720
+          ]
+        }
+      ],
+      "orig": "The Company estimates that it will incur approximately $1.4 billion to $2.1 billion in charges in connection with the Plan, of which approximately $800 million to $1.0 billion is expected to be incurred in the fourth quarter of fiscal 2023. These charges consist primarily of $1.0 billion to $1.4 billion in charges related to employee transition, severance payments, employee benefits, and share-based compensation; and $450 million to $650 million in exit charges associated with the office space reductions. Of the aggregate amount of charges that the Company estimates it will incur in connection with the Plan, the Company expects that approximately $1.2 billion to $1.7 billion will be in future cash expenditures.",
+      "text": "The Company estimates that it will incur approximately $1.4 billion to $2.1 billion in charges in connection with the Plan, of which approximately $800 million to $1.0 billion is expected to be incurred in the fourth quarter of fiscal 2023. These charges consist primarily of $1.0 billion to $1.4 billion in charges related to employee transition, severance payments, employee benefits, and share-based compensation; and $450 million to $650 million in exit charges associated with the office space reductions. Of the aggregate amount of charges that the Company estimates it will incur in connection with the Plan, the Company expects that approximately $1.2 billion to $1.7 billion will be in future cash expenditures."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 598.8325184661591,
+            "r": 587.472378595915,
+            "b": 572.7211472709249,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            327
+          ]
+        }
+      ],
+      "orig": "The actions associated with the employee restructuring under the Plan are expected to be substantially complete by the end of the Company's fiscal 2024, subject to local law and consultation requirements. The actions associated with the real estate restructuring under the Plan are expected to be fully complete in fiscal 2026.",
+      "text": "The actions associated with the employee restructuring under the Plan are expected to be substantially complete by the end of the Company's fiscal 2024, subject to local law and consultation requirements. The actions associated with the real estate restructuring under the Plan are expected to be fully complete in fiscal 2026."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 561.0325227291589,
+            "r": 592.4942605732801,
+            "b": 545.7211503159248,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            288
+          ]
+        }
+      ],
+      "orig": "The estimates of the charges and expenditures that the Company expects to incur in connection with the Plan, and the timing thereof, are subject to a number of assumptions, including local law requirements in various jurisdictions, and actual amounts may differ materially from estimates.",
+      "text": "The estimates of the charges and expenditures that the Company expects to incur in connection with the Plan, and the timing thereof, are subject to a number of assumptions, including local law requirements in various jurisdictions, and actual amounts may differ materially from estimates."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 534.0325257741588,
+            "r": 577.8902141365704,
+            "b": 518.7211533609247,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            201
+          ]
+        }
+      ],
+      "orig": "In addition, the Company may incur other charges or cash expenditures not currently contemplated due to unanticipated events that may occur, including in connection with the implementation of the Plan.",
+      "text": "In addition, the Company may incur other charges or cash expenditures not currently contemplated due to unanticipated events that may occur, including in connection with the implementation of the Plan."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 507.03252881915876,
+            "r": 593.4736900905656,
+            "b": 491.7211564059246,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "A letter to the Company's employees from Marc Benioff, the Company's Chair and Co-Chief Executive Officer, regarding the employee restructuring under the Plan is attached to this Current Report on Form 8-K as Exhibit 99.1 and is incorporated by reference.",
+      "text": "A letter to the Company's employees from Marc Benioff, the Company's Chair and Co-Chief Executive Officer, regarding the employee restructuring under the Plan is attached to this Current Report on Form 8-K as Exhibit 99.1 and is incorporated by reference."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 480.0325318641587,
+            "r": 131.94005527687415,
+            "b": 475.52115823292456,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Forward-Looking Statements",
+      "text": "Forward-Looking Statements",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 463.8325336911587,
+            "r": 593.012445184115,
+            "b": 308.121177111924,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2274
+          ]
+        }
+      ],
+      "orig": "This Current Report on Form 8-K contains forward-looking statements, including, but not limited to, statements related to the expected benefits of and timing of completion of the Plan, and the expected costs and charges of the Plan. Words such as 'expects,' 'anticipates,' 'aims,' 'projects,' 'intends,' 'plans,' 'believes,' 'estimates,' 'seeks,' 'assumes,' 'may,' 'should,' 'could,' 'would,' 'foresees,' 'forecasts,' 'predicts,' 'targets,' 'commitments,' variations of such words and similar expressions are intended to identify such forward-looking statements. These forward-looking statements are based upon the Company's current plans, assumptions, beliefs, and expectations. Forward-looking statements are subject to the occurrence of many events outside of the Company's control. Actual results and the timing of events may differ materially from those contemplated by such forward-looking statements due to numerous factors that involve substantial known and unknown risks and uncertainties. These risks and uncertainties include, among other things, the risk that the restructuring costs and charges may be greater than anticipated; the risk that the Company's restructuring efforts may adversely affect the Company's internal programs and the Company's ability to recruit and retain skilled and motivated personnel, and may be distracting to employees and management; the risk that the Company's restructuring efforts may negatively impact the Company's business operations and reputation with or ability to serve customers; the risk that the Company's restructuring efforts may not generate their intended benefits to the extent or as quickly as anticipated; and other risks and uncertainties included in the reports on Forms 10-K, 10-Q and 8-K and in other filings the Company makes with the Securities and Exchange Commission from time to time, available at www.sec.gov. Forward-looking statements should be considered in light of these risks and uncertainties. Investors and others are cautioned not to place undue reliance on forward-looking statements. All forward-looking statements contained herein speak only as of the date hereof. The Company assumes no obligation and does not intend to update these forward-looking statements, except as required by law.",
+      "text": "This Current Report on Form 8-K contains forward-looking statements, including, but not limited to, statements related to the expected benefits of and timing of completion of the Plan, and the expected costs and charges of the Plan. Words such as 'expects,' 'anticipates,' 'aims,' 'projects,' 'intends,' 'plans,' 'believes,' 'estimates,' 'seeks,' 'assumes,' 'may,' 'should,' 'could,' 'would,' 'foresees,' 'forecasts,' 'predicts,' 'targets,' 'commitments,' variations of such words and similar expressions are intended to identify such forward-looking statements. These forward-looking statements are based upon the Company's current plans, assumptions, beliefs, and expectations. Forward-looking statements are subject to the occurrence of many events outside of the Company's control. Actual results and the timing of events may differ materially from those contemplated by such forward-looking statements due to numerous factors that involve substantial known and unknown risks and uncertainties. These risks and uncertainties include, among other things, the risk that the restructuring costs and charges may be greater than anticipated; the risk that the Company's restructuring efforts may adversely affect the Company's internal programs and the Company's ability to recruit and retain skilled and motivated personnel, and may be distracting to employees and management; the risk that the Company's restructuring efforts may negatively impact the Company's business operations and reputation with or ability to serve customers; the risk that the Company's restructuring efforts may not generate their intended benefits to the extent or as quickly as anticipated; and other risks and uncertainties included in the reports on Forms 10-K, 10-Q and 8-K and in other filings the Company makes with the Securities and Exchange Commission from time to time, available at www.sec.gov. Forward-looking statements should be considered in light of these risks and uncertainties. Investors and others are cautioned not to place undue reliance on forward-looking statements. All forward-looking statements contained herein speak only as of the date hereof. The Company assumes no obligation and does not intend to update these forward-looking statements, except as required by law."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 296.4325525701581,
+            "r": 195.46017200555926,
+            "b": 291.92117893892396,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Item 9.01     Financial Statements and Exhibits.",
+      "text": "Item 9.01     Financial Statements and Exhibits.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 280.2325543971581,
+            "r": 80.61891601475867,
+            "b": 275.7211807659239,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits",
+      "text": "(d) Exhibits",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 267.40755584353315,
+            "r": 332.36195878920364,
+            "b": 262.896182212299,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "99.1 Letter to Salesforce employees from Marc Benioff, dated January 4, 2023",
+      "text": "99.1 Letter to Salesforce employees from Marc Benioff, dated January 4, 2023"
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 255.93255713765802,
+            "r": 467.04247985822866,
+            "b": 251.42118350642386,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            106
+          ]
+        }
+      ],
+      "orig": "104 Cover Page Interactive Data File-the cover page XBRL tags are embedded within the Inline XBRL document",
+      "text": "104 Cover Page Interactive Data File-the cover page XBRL tags are embedded within the Inline XBRL document",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 287.4444982086454,
+            "t": 729.1074727180355,
+            "r": 324.7754369012599,
+            "b": 724.5960990868014,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Signature",
+      "text": "Signature",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 707.5074751540353,
+            "r": 590.227213732731,
+            "b": 692.1961027408013,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            195
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 31.366402088566527,
+            "t": 670.3824793409103,
+            "r": 114.37789431296409,
+            "b": 665.8711057096759,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Dated: January 4, 2023",
+      "text": "Dated: January 4, 2023"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 345.0620732106628,
+            "t": 670.3824793409103,
+            "r": 403.1212097235068,
+            "b": 665.8711057096759,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Salesforce, Inc.",
+      "text": "Salesforce, Inc."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 345.0620732106628,
+            "t": 656.2074809395353,
+            "r": 407.0667693254664,
+            "b": 651.4064492494313,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "/s/ AMY WEAVER",
+      "text": "/s/ AMY WEAVER"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 345.0620732106628,
+            "t": 643.3824823859104,
+            "r": 479.8216312077499,
+            "b": 630.096109744301,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Amy Weaver President and Chief Financial Officer",
+      "text": "Amy Weaver President and Chief Financial Officer"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 543.9866567763884,
+            "t": 772.1157594665069,
+            "r": 593.9926174816115,
+            "b": 767.1826986910849,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Exhibit 99.1",
+      "text": "Exhibit 99.1"
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 706.6757763106762,
+            "r": 111.00057326760087,
+            "b": 701.2607741620454,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Letter to Employees",
+      "text": "Letter to Employees",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 683.0507789750511,
+            "r": 43.41093252021103,
+            "b": 677.6357768264204,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Date:",
+      "text": "Date:"
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 43.41093198021109,
+            "t": 683.0507789750511,
+            "r": 114.79744864939768,
+            "b": 677.6357768264204,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "January 4, 2023",
+      "text": "January 4, 2023"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 671.5757802691762,
+            "r": 59.32089024592119,
+            "b": 666.1607781205453,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Subject:",
+      "text": "Subject:"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 59.326164560326376,
+            "t": 671.5757802691762,
+            "r": 180.4991981746997,
+            "b": 666.1607781205453,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Important Company Update",
+      "text": "Important Company Update"
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 642.550783542551,
+            "r": 584.4602977818599,
+            "b": 612.8357841344202,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            369
+          ]
+        }
+      ],
+      "orig": "As one 'Ohana, over the last 23 years, Salesforce has built the #1 CRM that drives incredible customer success across every line of business for every industry around the world. We have never been more mission-critical to our customers. We have an unparalleled ecosystem, with thousands of partners and millions of Trailblazers building their companies on our platform.",
+      "text": "As one 'Ohana, over the last 23 years, Salesforce has built the #1 CRM that drives incredible customer success across every line of business for every industry around the world. We have never been more mission-critical to our customers. We have an unparalleled ecosystem, with thousands of partners and millions of Trailblazers building their companies on our platform."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 600.7007882623009,
+            "r": 578.2429043305441,
+            "b": 571.6607887780451,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            262
+          ]
+        }
+      ],
+      "orig": "However, the environment remains challenging and our customers are taking a more measured approach to their purchasing decisions. With this in mind, we've made the very difficult decision to reduce our workforce by about 10 percent, mostly over the coming weeks.",
+      "text": "However, the environment remains challenging and our customers are taking a more measured approach to their purchasing decisions. With this in mind, we've made the very difficult decision to reduce our workforce by about 10 percent, mostly over the coming weeks."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 559.5257929059258,
+            "r": 580.2468127170476,
+            "b": 541.9607921275451,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            222
+          ]
+        }
+      ],
+      "orig": "I've been thinking a lot about how we came to this moment. As our revenue accelerated through the pandemic, we hired too many people leading into this economic downturn we're now facing, and I take responsibility for that.",
+      "text": "I've been thinking a lot about how we came to this moment. As our revenue accelerated through the pandemic, we hired too many people leading into this economic downturn we're now facing, and I take responsibility for that."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 529.8257962554258,
+            "r": 582.6936903435945,
+            "b": 512.2607954770449,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            253
+          ]
+        }
+      ],
+      "orig": "Within the next hour, employees who are initially affected by this decision will receive an email letting them know. Our leadership will reach out directly to these employees, and provide clarity for their teams about changes within their organizations.",
+      "text": "Within the next hour, employees who are initially affected by this decision will receive an email letting them know. Our leadership will reach out directly to these employees, and provide clarity for their teams about changes within their organizations."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 500.12579960492553,
+            "r": 592.1067735995078,
+            "b": 458.26080156704484,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            430
+          ]
+        }
+      ],
+      "orig": "For those who will be leaving Salesforce, our priority is to fully support them, including by offering a generous package. In the U.S., affected employees will receive a minimum of nearly five months of pay, health insurance, career resources, and other benefits to help with their transition. Those outside the U.S. will receive a similar level of support, and our local processes will align with employment laws in each country.",
+      "text": "For those who will be leaving Salesforce, our priority is to fully support them, including by offering a generous package. In the U.S., affected employees will receive a minimum of nearly five months of pay, health insurance, career resources, and other benefits to help with their transition. Those outside the U.S. will receive a similar level of support, and our local processes will align with employment laws in each country."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 446.1258056949255,
+            "r": 593.1509098542521,
+            "b": 417.0858062106697,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            314
+          ]
+        }
+      ],
+      "orig": "The employees being affected aren't just colleagues. They're friends. They're family. Please reach out to them. Offer the compassion and love they and their families deserve and need now more than ever. And most of all, please lean on your leadership, including me, as we work through this difficult time together.",
+      "text": "The employees being affected aren't just colleagues. They're friends. They're family. Please reach out to them. Offer the compassion and love they and their families deserve and need now more than ever. And most of all, please lean on your leadership, including me, as we work through this difficult time together."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 404.95081033855035,
+            "r": 592.2755158854771,
+            "b": 375.2358109304196,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            329
+          ]
+        }
+      ],
+      "orig": "I'm grateful for every single one of you who has contributed to our continued success as a company, and the hard work and sacrifices you have made to generate success for our hundreds of thousands of customers. You've built our company - for all of our stakeholders - and you've shown incredible resilience every step of the way.",
+      "text": "I'm grateful for every single one of you who has contributed to our continued success as a company, and the hard work and sacrifices you have made to generate success for our hundreds of thousands of customers. You've built our company - for all of our stakeholders - and you've shown incredible resilience every step of the way."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 346.9008168853002,
+            "r": 96.67264472347296,
+            "b": 341.48581473666945,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "With gratitude,",
+      "text": "With gratitude,"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 329.3508188645501,
+            "r": 41.01151947081153,
+            "b": 323.9358167159194,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "Marc",
+      "text": "Marc"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    }
+  }
+}

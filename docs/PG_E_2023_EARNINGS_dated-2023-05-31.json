@@ -1,0 +1,4550 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "PG_E_2023_EARNINGS_dated-2023-05-31",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 15143321943721558457,
+    "filename": "PG_E_2023_EARNINGS_dated-2023-05-31.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/texts/22"
+      },
+      {
+        "$ref": "#/texts/23"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/tables/1"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/tables/2"
+      },
+      {
+        "$ref": "#/pictures/2"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/groups/6"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/texts/39"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/64"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.289839146089975,
+            "t": 613.007515619534,
+            "r": 133.75972801608907,
+            "b": 608.4961419882998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Commission File Number",
+      "text": "Commission File Number"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 63.90350779410373,
+            "t": 600.857516989784,
+            "r": 105.14021601414404,
+            "b": 596.3461433585497,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "001-12609",
+      "text": "001-12609"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 63.90350779410373,
+            "t": 579.2575194257839,
+            "r": 105.14021601414404,
+            "b": 574.7461457945496,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "001-02348",
+      "text": "001-02348"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 270.89645657489694,
+            "t": 771.6324977301595,
+            "r": 341.3186828001187,
+            "b": 767.1211240989253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "UNITED STATES",
+      "text": "UNITED STATES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 209.49255724989283,
+            "t": 760.8324989481595,
+            "r": 402.72871548790016,
+            "b": 745.5211265349252,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549",
+      "text": "SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 266.2874693446883,
+            "t": 727.1261802203259,
+            "r": 345.91900262402015,
+            "b": 719.0036769973798,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 264.2308323266313,
+            "t": 699.4075058755343,
+            "r": 347.98715167080695,
+            "b": 694.8961322443,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT",
+      "text": "CURRENT REPORT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 171.98787397958802,
+            "t": 677.8075083115342,
+            "r": 440.2328744737601,
+            "b": 673.2961346802999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+      "text": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 249.38083400138123,
+            "t": 656.2075107475341,
+            "r": 362.82349723881856,
+            "b": 651.6961371163,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Date of Report: May 31, 2023",
+      "text": "Date of Report: May 31, 2023",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 248.65309633345387,
+            "t": 645.4075119655341,
+            "r": 363.56315978662286,
+            "b": 640.8961383342998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "(Date of earliest event reported)",
+      "text": "(Date of earliest event reported)"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 181.4695101602701,
+            "t": 623.807514401534,
+            "r": 280.66869719277713,
+            "b": 608.4961419882998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "Exact Name of Registrant as specified in its charter",
+      "text": "Exact Name of Registrant as specified in its charter"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 318.70543218310644,
+            "t": 623.807514401534,
+            "r": 436.5063886600599,
+            "b": 608.4961419882998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "State or Other Jurisdiction of Incorporation or Organization",
+      "text": "State or Other Jurisdiction of Incorporation or Organization"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 167.55818697915834,
+            "t": 600.857516989784,
+            "r": 287.9644190325379,
+            "b": 574.7461457945496,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "PG&E CORPORATION PACIFIC GAS AND ELECTRIC COMPANY",
+      "text": "PG&E CORPORATION PACIFIC GAS AND ELECTRIC COMPANY"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 106.73436233873471,
+            "t": 512.4325269621587,
+            "r": 208.97378399964893,
+            "b": 497.1211545489245,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "300 Lakeside Drive Oakland, California 94612",
+      "text": "300 Lakeside Drive Oakland, California 94612",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 65.48553886568577,
+            "t": 490.83252939815867,
+            "r": 250.2071316081651,
+            "b": 475.5211569849244,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "(Address of principal executive offices) (Zip Code) (415) 973-1000",
+      "text": "(Address of principal executive offices) (Zip Code) (415) 973-1000"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 62.58514856778537,
+            "t": 469.2325318341586,
+            "r": 253.12381606672784,
+            "b": 464.72115820292436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "(Registrant's telephone number, including area code)",
+      "text": "(Registrant's telephone number, including area code)"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 466.89955947010066,
+            "t": 623.807514401534,
+            "r": 576.2123939293258,
+            "b": 608.4961419882998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "IRS Employer Identification Number",
+      "text": "IRS Employer Identification Number"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 498.687837135089,
+            "t": 600.857516989784,
+            "r": 544.4234153252567,
+            "b": 596.3461433585497,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "94-3234914",
+      "text": "94-3234914"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 498.687837135089,
+            "t": 579.2575194257839,
+            "r": 544.4234153252567,
+            "b": 574.7461457945496,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "94-0742640",
+      "text": "94-0742640"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 358.24566547384643,
+            "t": 600.857516989784,
+            "r": 396.97371102930816,
+            "b": 596.3461433585497,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "California",
+      "text": "California"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 358.24566547384643,
+            "t": 579.2575194257839,
+            "r": 396.97371102930816,
+            "b": 574.7461457945496,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "California",
+      "text": "California"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 397.5538607907551,
+            "t": 512.4325269621587,
+            "r": 499.7932824516695,
+            "b": 497.1211545489245,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "300 Lakeside Drive Oakland, California 94612",
+      "text": "300 Lakeside Drive Oakland, California 94612",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 356.3050406927058,
+            "t": 490.83252939815867,
+            "r": 541.0266334351851,
+            "b": 475.5211569849244,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "(Address of principal executive offices) (Zip Code) (415) 973-7000",
+      "text": "(Address of principal executive offices) (Zip Code) (415) 973-7000"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 353.4046470198058,
+            "t": 469.2325318341586,
+            "r": 543.9433178937479,
+            "b": 464.72115820292436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "(Registrant's telephone number, including area code)",
+      "text": "(Registrant's telephone number, including area code)"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 437.5075354120335,
+            "r": 582.718333814566,
+            "b": 422.19616299879925,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 405.1075390660334,
+            "r": 369.91369602792366,
+            "b": 399.26533578841423,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "text": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 392.95754043628335,
+            "r": 370.75719861279543,
+            "b": 387.1153371586642,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "text": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 380.8075418065333,
+            "r": 447.7123806839604,
+            "b": 374.9653385289142,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            103
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 368.6575431767833,
+            "r": 448.6878017439545,
+            "b": 362.81533989916414,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 345.7075457650332,
+            "r": 225.12018406169003,
+            "b": 341.19617213379905,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 167.50756586203272,
+            "r": 585.5100618084425,
+            "b": 152.19619344879845,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter)."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 133.7575696682826,
+            "r": 121.91475837797323,
+            "b": 129.24619603704843,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Emerging growth company",
+      "text": "Emerging growth company"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 137.87928407627933,
+            "t": 134.10025703378926,
+            "r": 241.74295571639962,
+            "b": 129.24619603704843,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "PG&E Corporation \u2610",
+      "text": "PG&E Corporation \u2610"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 112.15757210428251,
+            "r": 121.91475837797323,
+            "b": 107.64619847304834,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Emerging growth company",
+      "text": "Emerging growth company"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 137.87928407627933,
+            "t": 122.95757088628261,
+            "r": 224.56598709516,
+            "b": 118.44619725504833,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Pacific Gas and Electric",
+      "text": "Pacific Gas and Electric"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 137.87928407627933,
+            "t": 112.50025946978928,
+            "r": 241.74295571639962,
+            "b": 107.64619847304834,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Company \u2610",
+      "text": "Company \u2610"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 90.55757454028242,
+            "r": 581.409413983405,
+            "b": 75.24620212704838,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            250
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act.",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 57.482578270407316,
+            "r": 145.62929805588527,
+            "b": 52.31537491666336,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "PG&E Corporation \u2610",
+      "text": "PG&E Corporation \u2610"
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 46.68257948840733,
+            "r": 110.31169973050578,
+            "b": 42.17120585717328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Pacific Gas and Electric",
+      "text": "Pacific Gas and Electric"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 23.624996711625098,
+            "t": 35.88258070640734,
+            "r": 145.62929805588527,
+            "b": 30.715377352663268,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Company \u2610",
+      "text": "Company \u2610"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 766.2325043871592,
+            "r": 109.77521666141885,
+            "b": 761.7211307559252,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Item 8.01 Other Events.",
+      "text": "Item 8.01 Other Events.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 745.3075067470343,
+            "r": 593.4914214850968,
+            "b": 697.5961379878,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            707
+          ]
+        }
+      ],
+      "orig": "On May 31, 2023, Pacific Gas and Electric Company (the 'Utility') and the Shasta County District Attorney's Office (the 'Shasta D.A.') reached an agreement pursuant to which they will file a civil stipulated judgment for the Shasta D.A. to dismiss with prejudice all criminal charges against the Utility in connection with the 2020 Zogg fire (the 'Zogg Stipulation'). Subject to the terms and conditions of the Zogg Stipulation, the Utility will pay a total of $50 million, which will not be recoverable through rates. On May 31, 2023, the Utility issued a press release regarding the Zogg Stipulation. A copy of this press release is attached hereto as Exhibit 99.1 and is incorporated by reference herein.",
+      "text": "On May 31, 2023, Pacific Gas and Electric Company (the 'Utility') and the Shasta County District Attorney's Office (the 'Shasta D.A.') reached an agreement pursuant to which they will file a civil stipulated judgment for the Shasta D.A. to dismiss with prejudice all criminal charges against the Utility in connection with the 2020 Zogg fire (the 'Zogg Stipulation'). Subject to the terms and conditions of the Zogg Stipulation, the Utility will pay a total of $50 million, which will not be recoverable through rates. On May 31, 2023, the Utility issued a press release regarding the Zogg Stipulation. A copy of this press release is attached hereto as Exhibit 99.1 and is incorporated by reference herein."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 681.182513978909,
+            "r": 190.4428777938986,
+            "b": 676.671140347675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Item 9.01 Financial Statements and Exhibits.",
+      "text": "Item 9.01 Financial Statements and Exhibits.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 659.5825164149089,
+            "r": 60.959841919365545,
+            "b": 655.0711427836749,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits",
+      "text": "(d) Exhibits"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 277.1929368647938,
+            "t": 756.1074478330365,
+            "r": 335.0280254645652,
+            "b": 751.5960742018024,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "SIGNATURES",
+      "text": "SIGNATURES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 723.7074514870365,
+            "r": 547.9489333272473,
+            "b": 708.3960790738022,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            188
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrants have duly caused this report to be signed on their behalf by the undersigned thereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrants have duly caused this report to be signed on their behalf by the undersigned thereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 253.34645855414686,
+            "t": 679.1574565112862,
+            "r": 349.40439089919937,
+            "b": 674.6460828800523,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "PG&E CORPORATION",
+      "text": "PG&E CORPORATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 23.076559273476658,
+            "t": 722.1382100614544,
+            "r": 290.5892762664283,
+            "b": 716.7092525951218,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Marketing & Communications | 415.973.5930 | www.pge.com",
+      "text": "Marketing & Communications | 415.973.5930 | www.pge.com"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 325.0335564694346,
+            "t": 694.4632131825792,
+            "r": 384.9959601165768,
+            "b": 689.0342557162467,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "May 31, 2023",
+      "text": "May 31, 2023"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 60.01171135801192,
+            "t": 659.3308447301317,
+            "r": 552.2026713398042,
+            "b": 653.4096914669005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "PG&E and Shasta County District Attorney Reach Settlement to Further Enhance Wildfire Safety",
+      "text": "PG&E and Shasta County District Attorney Reach Settlement to Further Enhance Wildfire Safety",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 168.62341785902396,
+            "t": 635.0308474706317,
+            "r": 443.5856768893889,
+            "b": 629.1096942074005,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            53
+          ]
+        }
+      ],
+      "orig": "Agreement Resolves Legal Proceeding in 2020 Zogg Fire",
+      "text": "Agreement Resolves Legal Proceeding in 2020 Zogg Fire",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 612.113222469829,
+            "r": 574.8358457293549,
+            "b": 595.8842662214965,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            220
+          ]
+        }
+      ],
+      "orig": "OAKLAND, Calif.Pacific Gas and Electric Company (PG&E) announced today that it reached an agreement with the Shasta County District Attorney under which criminal charges arising from the 2020 Zogg Fire will be dismissed.",
+      "text": "OAKLAND, Calif.Pacific Gas and Electric Company (PG&E) announced today that it reached an agreement with the Shasta County District Attorney under which criminal charges arising from the 2020 Zogg Fire will be dismissed."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 579.0382261999539,
+            "r": 592.4725256203292,
+            "b": 552.0092711696213,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            324
+          ]
+        }
+      ],
+      "orig": "In its settlement agreement with the District Attorney's Office, which is subject to court approval, PG&E has committed to continue several initiatives to further reduce the risk of wildfires, and to fund $45 million in contributions to numerous organizations dedicated to rebuilding and assisting Shasta County communities.",
+      "text": "In its settlement agreement with the District Attorney's Office, which is subject to court approval, PG&E has committed to continue several initiatives to further reduce the risk of wildfires, and to fund $45 million in contributions to numerous organizations dedicated to rebuilding and assisting Shasta County communities."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 535.1632311480789,
+            "r": 566.0475415758547,
+            "b": 518.9342748997462,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            229
+          ]
+        }
+      ],
+      "orig": "PG&E already has settled civil claims with individuals, families, organizations and Shasta County to provide compensation for damages from the Zogg Fire, which CAL FIRE determined was caused by a tree falling on a PG&E powerline.",
+      "text": "PG&E already has settled civil claims with individuals, families, organizations and Shasta County to provide compensation for damages from the Zogg Fire, which CAL FIRE determined was caused by a tree falling on a PG&E powerline."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 502.0882348782038,
+            "r": 592.2790975746436,
+            "b": 464.25928106587116,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            474
+          ]
+        }
+      ],
+      "orig": "Today's agreement follows a Superior Court order dismissing over half of the 31 original criminal charges and a second, later, ruling tentatively dismissing all remaining felony charges. The court's tentative order noted there were multiple inspections in the area before the fire, that there was no evidence that PG&E's multiple inspections fell below the industry standard of care, and there also was no evidence that a risk involving the tree was visible before the fire.",
+      "text": "Today's agreement follows a Superior Court order dismissing over half of the 31 original criminal charges and a second, later, ruling tentatively dismissing all remaining felony charges. The court's tentative order noted there were multiple inspections in the area before the fire, that there was no evidence that PG&E's multiple inspections fell below the industry standard of care, and there also was no evidence that a risk involving the tree was visible before the fire."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 447.4132410443285,
+            "r": 592.2839587215951,
+            "b": 420.38428601399596,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            347
+          ]
+        }
+      ],
+      "orig": "'The agreement reflects our continuing commitment to making it right and making it safe. We stand behind our thousands of trained and experienced coworkers and contractors working every day to keep Californians safe. We feel strongly that those good-faith judgments are not criminal,' said Patti Poppe, Chief Executive Officer of PG&E Corporation.",
+      "text": "'The agreement reflects our continuing commitment to making it right and making it safe. We stand behind our thousands of trained and experienced coworkers and contractors working every day to keep Californians safe. We feel strongly that those good-faith judgments are not criminal,' said Patti Poppe, Chief Executive Officer of PG&E Corporation."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 403.53824599245354,
+            "r": 578.6972545177968,
+            "b": 387.30928974412086,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            192
+          ]
+        }
+      ],
+      "orig": "Poppe continued: 'I'm grateful that the Shasta County District Attorney has agreed to work with us to make her community safer, and we look forward to the relationship this agreement creates.'",
+      "text": "Poppe continued: 'I'm grateful that the Shasta County District Attorney has agreed to work with us to make her community safer, and we look forward to the relationship this agreement creates.'"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 370.46324972257844,
+            "r": 324.018803139869,
+            "b": 365.03429225624586,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Highlights of commitments PG&E is making in Shasta County include:",
+      "text": "Highlights of commitments PG&E is making in Shasta County include:"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 348.89079255688125,
+            "r": 80.64237285361628,
+            "b": 343.95773178145896,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Wildfire Safety",
+      "text": "Wildfire Safety",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.62499366662517,
+            "t": 327.26325459457826,
+            "r": 585.720627872224,
+            "b": 310.35929842237056,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            131
+          ]
+        }
+      ],
+      "orig": "Local Vegetation Management : Implementing new systems for vegetation management work within High Fire-Risk Areas in Shasta County.",
+      "text": "Local Vegetation Management : Implementing new systems for vegetation management work within High Fire-Risk Areas in Shasta County.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.62499366662517,
+            "t": 304.31325718282824,
+            "r": 590.0643127033458,
+            "b": 276.60930222862066,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            333
+          ]
+        }
+      ],
+      "orig": "Additional Wildfire Safety : Additional commitments relating to wildfire safety include installation of line sensor devices that improve the ability to locate faults on circuits, completing an aerial LiDAR survey, installation of new weather stations, and adding artificial intelligence-based technology to existing wildfire cameras.",
+      "text": "Additional Wildfire Safety : Additional commitments relating to wildfire safety include installation of line sensor devices that improve the ability to locate faults on circuits, completing an aerial LiDAR survey, installation of new weather stations, and adding artificial intelligence-based technology to existing wildfire cameras.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 34.42499549362513,
+            "t": 271.23826091295314,
+            "r": 585.4012593578111,
+            "b": 254.33430474074544,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "\u25cf Quarterly Meetings: PG&E and the Shasta County District Attorney's Office will meet quarterly to discuss ongoing wildfire safety measures in Shasta County.",
+      "text": "Quarterly Meetings: PG&E and the Shasta County District Attorney's Office will meet quarterly to discuss ongoing wildfire safety measures in Shasta County.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 34.42499549362513,
+            "t": 248.28826350120312,
+            "r": 575.2978484822513,
+            "b": 232.05930725287044,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            225
+          ]
+        }
+      ],
+      "orig": "\u25cf Monitor: These commitments and others will be subject to a five-year monitorship in Shasta County. The Monitor will be independent of PG&E and will regularly report to the Shasta District Attorney on the company's progress.",
+      "text": "Monitor: These commitments and others will be subject to a five-year monitorship in Shasta County. The Monitor will be independent of PG&E and will regularly report to the Shasta District Attorney on the company's progress.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 215.91580755350583,
+            "r": 247.68047490542878,
+            "b": 210.98274677808354,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "Payments to Community and Nonprofit Organizations",
+      "text": "Payments to Community and Nonprofit Organizations",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.62499366662517,
+            "t": 194.28826959120283,
+            "r": 593.2724734255434,
+            "b": 166.58431463699526,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            349
+          ]
+        }
+      ],
+      "orig": "As part of PG&E's commitment to work with local organizations and communities, most of the $45 million that PG&E will pay as part of the settlement will go to local fire departments and districts, law enforcement, and community and nonprofit organizations to rebuild and strengthen the communities affected by the Zogg Fire and to honor the victims.",
+      "text": "As part of PG&E's commitment to work with local organizations and communities, most of the $45 million that PG&E will pay as part of the settlement will go to local fire departments and districts, law enforcement, and community and nonprofit organizations to rebuild and strengthen the communities affected by the Zogg Fire and to honor the victims.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 150.41327453932763,
+            "r": 583.2920694301187,
+            "b": 134.18431829099518,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            197
+          ]
+        }
+      ],
+      "orig": "In addition, PG&E will pay a $5 million civil penalty to Shasta County. The financial commitments stipulated in the agreement total $50 million, and PG&E will not seek cost recovery from customers.",
+      "text": "In addition, PG&E will pay a $5 million civil penalty to Shasta County. The financial commitments stipulated in the agreement total $50 million, and PG&E will not seek cost recovery from customers."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 117.33827826945253,
+            "r": 592.8398536264025,
+            "b": 90.30932323911998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            330
+          ]
+        }
+      ],
+      "orig": "PG&E's wildfire safety commitments across its service area are outlined in its 2023-2025 Wildfire Mitigation Plan, which the company submitted to the California Office of Energy Infrastructure Safety on March 27, 2023. More information about this plan and PG&E's work to reduce the risk of catastrophic wildfire is available here.",
+      "text": "PG&E's wildfire safety commitments across its service area are outlined in its 2023-2025 Wildfire Mitigation Plan, which the company submitted to the California Office of Energy Infrastructure Safety on March 27, 2023. More information about this plan and PG&E's work to reduce the risk of catastrophic wildfire is available here."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 74.13345116941332,
+            "r": 77.59312260527533,
+            "b": 68.70819456599224,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "About PG&E",
+      "text": "About PG&E",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 51.86328565357735,
+            "r": 578.4885213453446,
+            "b": 24.834330623244796,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "Pacific Gas and Electric Company, a subsidiary of PG&E Corporation (NYSE:PCG), is a combined natural gas and electric utility serving more than 16 million people across 70,000 square miles in Northern and Central California. For more information, visit www.pge.com/ and http://www.pge.com/about/newsroom/.",
+      "text": "Pacific Gas and Electric Company, a subsidiary of PG&E Corporation (NYSE:PCG), is a combined natural gas and electric utility serving more than 16 million people across 70,000 square miles in Northern and Central California. For more information, visit www.pge.com/ and http://www.pge.com/about/newsroom/."
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 69.43771362304688,
+            "t": 558.4848022460938,
+            "r": 245.12252807617188,
+            "b": 524.2348327636719,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 176.0,
+          "height": 34.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 376.1122131347656,
+            "t": 554.7884521484375,
+            "r": 517.6123657226562,
+            "b": 517.7068786621094,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 142.0,
+          "height": 37.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 21.319660186767578,
+            "t": 773.7302322387695,
+            "r": 170.44546508789062,
+            "b": 734.1783828735352,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 149.0,
+          "height": 40.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.974218368530273,
+            "t": 327.3335266113281,
+            "r": 583.8798828125,
+            "b": 180.35888671875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 140.30506505270512,
+              "t": 480.0424504287169,
+              "r": 207.86277001947832,
+              "b": 484.55382405995107,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Title of each class",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 334.55738689535804,
+              "t": 480.0424504287169,
+              "r": 406.1350735604569,
+              "b": 484.55382405995107,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Trading Symbol(s)",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 453.1147920247162,
+              "t": 469.24245164671686,
+              "r": 542.8197961506995,
+              "b": 484.55382405995107,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Name of each exchange on which registered",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 492.19244905846693,
+              "r": 125.98184132326189,
+              "b": 496.7038226897011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Common stock, no par value",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 360.4710524728722,
+              "t": 492.19244905846693,
+              "r": 377.9744677146295,
+              "b": 496.7038226897011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 440.2370624770381,
+              "t": 492.19244905846693,
+              "r": 553.4381120881893,
+              "b": 496.7038226897011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "The New York Stock Exchange",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 504.34244768821696,
+              "r": 68.01495894370504,
+              "b": 508.85382131945113,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Equity Units",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 358.3511342119519,
+              "t": 504.34244768821696,
+              "r": 382.3524331158921,
+              "b": 508.85382131945113,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCGU",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 440.2370624770381,
+              "t": 504.34244768821696,
+              "r": 553.4381120881893,
+              "b": 508.85382131945113,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "The New York Stock Exchange",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 516.492446317967,
+              "r": 301.84628544465915,
+              "b": 521.0038199492012,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 6% nonredeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 354.7651971163659,
+              "t": 516.492446317967,
+              "r": 385.9409451336877,
+              "b": 521.0038199492012,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PA",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 516.492446317967,
+              "r": 537.9522276294658,
+              "b": 521.0038199492012,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 528.642444947717,
+              "r": 313.09345513872825,
+              "b": 533.1538185789512,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 5.50% nonredeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 354.59644713539717,
+              "t": 528.642444947717,
+              "r": 386.1017097923313,
+              "b": 533.1538185789512,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PB",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 528.642444947717,
+              "r": 537.9522276294658,
+              "b": 533.1538185789512,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 540.7924435774671,
+              "r": 301.84628544465915,
+              "b": 545.3038172087013,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 5% nonredeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 354.59644713539717,
+              "t": 540.7924435774671,
+              "r": 386.1017097923313,
+              "b": 545.3038172087013,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 540.7924435774671,
+              "r": 537.9522276294658,
+              "b": 545.3038172087013,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 552.9424422072171,
+              "r": 288.3497065842734,
+              "b": 557.4538158384513,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 5% redeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 354.34332216394404,
+              "t": 552.9424422072171,
+              "r": 386.3450428156144,
+              "b": 557.4538158384513,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PD",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 552.9424422072171,
+              "r": 537.9522276294658,
+              "b": 557.4538158384513,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 565.0924408369672,
+              "r": 318.8400595656388,
+              "b": 569.6038144682013,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 7,
+            "end_row_offset_idx": 8,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 5% series Aredeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 354.8495721068503,
+              "t": 565.0924408369672,
+              "r": 385.8495895674552,
+              "b": 569.6038144682013,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 7,
+            "end_row_offset_idx": 8,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PE",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 565.0924408369672,
+              "r": 537.9522276294658,
+              "b": 569.6038144682013,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 7,
+            "end_row_offset_idx": 8,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 577.2424394667172,
+              "r": 299.5968762783425,
+              "b": 581.7538130979514,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 8,
+            "end_row_offset_idx": 9,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 4.80% redeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 354.34332216394404,
+              "t": 577.2424394667172,
+              "r": 386.3450428156144,
+              "b": 581.7538130979514,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 8,
+            "end_row_offset_idx": 9,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PG",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 577.2424394667172,
+              "r": 537.9522276294658,
+              "b": 581.7538130979514,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 8,
+            "end_row_offset_idx": 9,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 589.3924380964672,
+              "r": 299.5968762783425,
+              "b": 593.9038117277014,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 9,
+            "end_row_offset_idx": 10,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 4.50% redeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 354.34332216394404,
+              "t": 589.3924380964672,
+              "r": 386.3450428156144,
+              "b": 593.9038117277014,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 9,
+            "end_row_offset_idx": 10,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PH",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 589.3924380964672,
+              "r": 537.9522276294658,
+              "b": 593.9038117277014,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 9,
+            "end_row_offset_idx": 10,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 22.274996863875096,
+              "t": 601.5424367262173,
+              "r": 299.5968762783425,
+              "b": 606.0538103574514,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 10,
+            "end_row_offset_idx": 11,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "First preferred stock, cumulative, par value $25 per share, 4.36% redeemable",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 356.09410321649483,
+              "t": 601.5424367262173,
+              "r": 384.59425809978234,
+              "b": 606.0538103574514,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 10,
+            "end_row_offset_idx": 11,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "PCG-PI",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 457.9874477251889,
+              "t": 601.5424367262173,
+              "r": 537.9522276294658,
+              "b": 606.0538103574514,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 10,
+            "end_row_offset_idx": 11,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "NYSEAmerican LLC",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 11,
+        "num_cols": 3,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 140.30506505270512,
+                "t": 480.0424504287169,
+                "r": 207.86277001947832,
+                "b": 484.55382405995107,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Title of each class",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 334.55738689535804,
+                "t": 480.0424504287169,
+                "r": 406.1350735604569,
+                "b": 484.55382405995107,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Trading Symbol(s)",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 453.1147920247162,
+                "t": 469.24245164671686,
+                "r": 542.8197961506995,
+                "b": 484.55382405995107,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Name of each exchange on which registered",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 492.19244905846693,
+                "r": 125.98184132326189,
+                "b": 496.7038226897011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Common stock, no par value",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 360.4710524728722,
+                "t": 492.19244905846693,
+                "r": 377.9744677146295,
+                "b": 496.7038226897011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 440.2370624770381,
+                "t": 492.19244905846693,
+                "r": 553.4381120881893,
+                "b": 496.7038226897011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "The New York Stock Exchange",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 504.34244768821696,
+                "r": 68.01495894370504,
+                "b": 508.85382131945113,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Equity Units",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 358.3511342119519,
+                "t": 504.34244768821696,
+                "r": 382.3524331158921,
+                "b": 508.85382131945113,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCGU",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 440.2370624770381,
+                "t": 504.34244768821696,
+                "r": 553.4381120881893,
+                "b": 508.85382131945113,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "The New York Stock Exchange",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 516.492446317967,
+                "r": 301.84628544465915,
+                "b": 521.0038199492012,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 6% nonredeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 354.7651971163659,
+                "t": 516.492446317967,
+                "r": 385.9409451336877,
+                "b": 521.0038199492012,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PA",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 516.492446317967,
+                "r": 537.9522276294658,
+                "b": 521.0038199492012,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 528.642444947717,
+                "r": 313.09345513872825,
+                "b": 533.1538185789512,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 5.50% nonredeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 354.59644713539717,
+                "t": 528.642444947717,
+                "r": 386.1017097923313,
+                "b": 533.1538185789512,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PB",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 528.642444947717,
+                "r": 537.9522276294658,
+                "b": 533.1538185789512,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 540.7924435774671,
+                "r": 301.84628544465915,
+                "b": 545.3038172087013,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 5% nonredeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 354.59644713539717,
+                "t": 540.7924435774671,
+                "r": 386.1017097923313,
+                "b": 545.3038172087013,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 540.7924435774671,
+                "r": 537.9522276294658,
+                "b": 545.3038172087013,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 552.9424422072171,
+                "r": 288.3497065842734,
+                "b": 557.4538158384513,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 5% redeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 354.34332216394404,
+                "t": 552.9424422072171,
+                "r": 386.3450428156144,
+                "b": 557.4538158384513,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PD",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 552.9424422072171,
+                "r": 537.9522276294658,
+                "b": 557.4538158384513,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 565.0924408369672,
+                "r": 318.8400595656388,
+                "b": 569.6038144682013,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 5% series Aredeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 354.8495721068503,
+                "t": 565.0924408369672,
+                "r": 385.8495895674552,
+                "b": 569.6038144682013,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PE",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 565.0924408369672,
+                "r": 537.9522276294658,
+                "b": 569.6038144682013,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 7,
+              "end_row_offset_idx": 8,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 577.2424394667172,
+                "r": 299.5968762783425,
+                "b": 581.7538130979514,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 8,
+              "end_row_offset_idx": 9,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 4.80% redeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 354.34332216394404,
+                "t": 577.2424394667172,
+                "r": 386.3450428156144,
+                "b": 581.7538130979514,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 8,
+              "end_row_offset_idx": 9,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PG",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 577.2424394667172,
+                "r": 537.9522276294658,
+                "b": 581.7538130979514,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 8,
+              "end_row_offset_idx": 9,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 589.3924380964672,
+                "r": 299.5968762783425,
+                "b": 593.9038117277014,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 9,
+              "end_row_offset_idx": 10,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 4.50% redeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 354.34332216394404,
+                "t": 589.3924380964672,
+                "r": 386.3450428156144,
+                "b": 593.9038117277014,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 9,
+              "end_row_offset_idx": 10,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PH",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 589.3924380964672,
+                "r": 537.9522276294658,
+                "b": 593.9038117277014,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 9,
+              "end_row_offset_idx": 10,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 22.274996863875096,
+                "t": 601.5424367262173,
+                "r": 299.5968762783425,
+                "b": 606.0538103574514,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 10,
+              "end_row_offset_idx": 11,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "First preferred stock, cumulative, par value $25 per share, 4.36% redeemable",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 356.09410321649483,
+                "t": 601.5424367262173,
+                "r": 384.59425809978234,
+                "b": 606.0538103574514,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 10,
+              "end_row_offset_idx": 11,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "PCG-PI",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 457.9874477251889,
+                "t": 601.5424367262173,
+                "r": 537.9522276294658,
+                "b": 606.0538103574514,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 10,
+              "end_row_offset_idx": 11,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "NYSEAmerican LLC",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 17.898937225341797,
+            "t": 637.2079620361328,
+            "r": 464.8295593261719,
+            "b": 582.6507568359375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 18.224997320625082,
+              "t": 156.71748084459114,
+              "r": 76.45109382648671,
+              "b": 161.2288544758252,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Exhibit Number",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 115.42498635862536,
+              "t": 156.71748084459114,
+              "r": 157.40418529805422,
+              "b": 161.2288544758252,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Description",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 20.60859080180868,
+              "t": 173.5924789414662,
+              "r": 36.35463502225465,
+              "b": 178.10385257270025,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "99.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 103.0007690098011,
+              "t": 172.91747901759118,
+              "r": 223.43778091843137,
+              "b": 177.42885264882523,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Press release dated May 31, 2023",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 20.60859080180868,
+              "t": 195.8674764293412,
+              "r": 34.105205200940375,
+              "b": 200.37885006057536,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "104",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 103.0007690098011,
+              "t": 189.79247711446624,
+              "r": 463.96025810830673,
+              "b": 206.45384937545032,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Cover Page Interactive Data File - the cover page XBRLtags are embedded within the Inline XBRL document",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 2,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 18.224997320625082,
+                "t": 156.71748084459114,
+                "r": 76.45109382648671,
+                "b": 161.2288544758252,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Exhibit Number",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 115.42498635862536,
+                "t": 156.71748084459114,
+                "r": 157.40418529805422,
+                "b": 161.2288544758252,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Description",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 20.60859080180868,
+                "t": 173.5924789414662,
+                "r": 36.35463502225465,
+                "b": 178.10385257270025,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "99.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 103.0007690098011,
+                "t": 172.91747901759118,
+                "r": 223.43778091843137,
+                "b": 177.42885264882523,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Press release dated May 31, 2023",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 20.60859080180868,
+                "t": 195.8674764293412,
+                "r": 34.105205200940375,
+                "b": 200.37885006057536,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "104",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 103.0007690098011,
+                "t": 189.79247711446624,
+                "r": 463.96025810830673,
+                "b": 206.45384937545032,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Cover Page Interactive Data File - the cover page XBRLtags are embedded within the Inline XBRL document",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 20.313783645629883,
+            "t": 654.6043395996094,
+            "r": 437.0323486328125,
+            "b": 490.00701904296875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 23.624996711625098,
+              "t": 143.8925399869638,
+              "r": 95.59372663390097,
+              "b": 148.40391361819798,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Date: May 31, 2023",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 253.34645855414686,
+              "t": 143.8925399869638,
+              "r": 266.34660948476494,
+              "b": 148.40391361819798,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "By:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 277.0980183754985,
+              "t": 143.8925399869638,
+              "r": 352.5902676224033,
+              "b": 148.40391361819798,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "/s/ JOHN R. SIMON",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 277.0980183754985,
+              "t": 158.7425383122138,
+              "r": 423.78575271759547,
+              "b": 195.65390828944805,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Name: John R. Simon Title: Executive Vice President, General Counsel and Chief Ethics &Compliance Officer",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 253.25153331485234,
+              "t": 235.0175297100891,
+              "r": 429.88051614577995,
+              "b": 239.52890334132326,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "PACIFIC GASAND ELECTRIC COMPANY",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 23.624996711625098,
+              "t": 255.94252735021405,
+              "r": 95.59372663390097,
+              "b": 260.4539009814482,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Date: May 31, 2023",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 253.25153331485234,
+              "t": 255.94252735021405,
+              "r": 266.2516842454704,
+              "b": 260.4539009814482,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "By:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 276.99254963739304,
+              "t": 255.94252735021405,
+              "r": 358.3104840747899,
+              "b": 260.4539009814482,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "/s/ BRIAN M.WONG",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 276.99254963739304,
+              "t": 270.7925256754643,
+              "r": 430.3890261789276,
+              "b": 296.9038968706984,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "Name: Brian M. Wong Title: Vice President, General Counsel and Corporate Secretary",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 5,
+        "num_cols": 3,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 23.624996711625098,
+                "t": 143.8925399869638,
+                "r": 95.59372663390097,
+                "b": 148.40391361819798,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Date: May 31, 2023",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 253.34645855414686,
+                "t": 143.8925399869638,
+                "r": 266.34660948476494,
+                "b": 148.40391361819798,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "By:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 277.0980183754985,
+                "t": 143.8925399869638,
+                "r": 352.5902676224033,
+                "b": 148.40391361819798,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "/s/ JOHN R. SIMON",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 277.0980183754985,
+                "t": 158.7425383122138,
+                "r": 423.78575271759547,
+                "b": 195.65390828944805,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Name: John R. Simon Title: Executive Vice President, General Counsel and Chief Ethics &Compliance Officer",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 253.25153331485234,
+                "t": 235.0175297100891,
+                "r": 429.88051614577995,
+                "b": 239.52890334132326,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "PACIFIC GASAND ELECTRIC COMPANY",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 23.624996711625098,
+                "t": 255.94252735021405,
+                "r": 95.59372663390097,
+                "b": 260.4539009814482,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Date: May 31, 2023",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 253.25153331485234,
+                "t": 255.94252735021405,
+                "r": 266.2516842454704,
+                "b": 260.4539009814482,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "By:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 276.99254963739304,
+                "t": 255.94252735021405,
+                "r": 358.3104840747899,
+                "b": 260.4539009814482,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "/s/ BRIAN M.WONG",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 276.99254963739304,
+                "t": 270.7925256754643,
+                "r": 430.3890261789276,
+                "b": 296.9038968706984,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Name: Brian M. Wong Title: Vice President, General Counsel and Corporate Secretary",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 6
+    }
+  }
+}

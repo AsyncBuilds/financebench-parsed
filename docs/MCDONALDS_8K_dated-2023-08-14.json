@@ -1,0 +1,2456 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "MCDONALDS_8K_dated-2023-08-14",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 4069722292789190737,
+    "filename": "MCDONALDS_8K_dated-2023-08-14.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/3"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 190.13904043253964,
+            "t": 743.8007875798006,
+            "r": 422.08061873968154,
+            "b": 714.0857881716697,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            69
+          ]
+        }
+      ],
+      "orig": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549",
+      "text": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 266.2874693446883,
+            "t": 683.2511851684508,
+            "r": 345.91900262402015,
+            "b": 675.1286819455047,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 207.6890384532897,
+            "t": 655.3757975521753,
+            "r": 404.5306181539318,
+            "b": 613.5107995142945,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934",
+      "text": "CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 183.70544740810604,
+            "t": 596.132517522659,
+            "r": 428.5076009836108,
+            "b": 591.6211438914247,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "Date of report (Date of earliest event reported): August 14, 2023",
+      "text": "Date of report (Date of earliest event reported): August 14, 2023"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 150.61990763942,
+            "t": 558.5765899889758,
+            "r": 461.6050334072055,
+            "b": 547.7465856917142,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "McDONALD'S CORPORATION",
+      "text": "McDONALD'S CORPORATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 206.73981981034046,
+            "t": 536.7325242216588,
+            "r": 405.480844396739,
+            "b": 532.2211505904246,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "(Exact name of registrant as specified in its charter)",
+      "text": "(Exact name of registrant as specified in its charter)"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 59.82186762942207,
+            "t": 502.9825280279087,
+            "r": 162.20185259301863,
+            "b": 476.87115683267444,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Delaware (State or other jurisdiction of incorporation)",
+      "text": "Delaware (State or other jurisdiction of incorporation)"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 280.90543644610636,
+            "t": 502.9825280279087,
+            "r": 332.62926145277964,
+            "b": 476.87115683267444,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "1-5231 (Commission File Number)",
+      "text": "1-5231 (Commission File Number)"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 467.28979042609126,
+            "t": 502.9825280279087,
+            "r": 537.7691191050606,
+            "b": 476.87115683267444,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "36-2361282 (IRS Employer Identification No.)",
+      "text": "36-2361282 (IRS Employer Identification No.)"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 231.7253672425257,
+            "t": 447.63253427015854,
+            "r": 380.49556129452407,
+            "b": 421.52116307492423,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "110 North Carpenter Street Chicago, Illinois (Address of principal executive offices)",
+      "text": "110 North Carpenter Street Chicago, Illinois (Address of principal executive offices)"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 285.24020495724073,
+            "t": 404.43253914215836,
+            "r": 326.9821452646489,
+            "b": 389.12116672892415,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "60607 (Zip Code)",
+      "text": "60607 (Zip Code)"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.98395577558443,
+            "t": 359.20754424253323,
+            "r": 334.230558580967,
+            "b": 354.69617061129907,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "(630) 623-3000",
+      "text": "(630) 623-3000"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 203.42810143382874,
+            "t": 348.4075454605332,
+            "r": 408.7899755216956,
+            "b": 343.896171829299,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "(Registrant's telephone number, including area code)",
+      "text": "(Registrant's telephone number, including area code)"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.48824933148916,
+            "t": 314.6575492667831,
+            "r": 334.7301923410846,
+            "b": 310.14617563554896,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Not Applicable",
+      "text": "Not Applicable"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 187.32302850012323,
+            "t": 303.8575504847831,
+            "r": 424.88441765594706,
+            "b": 299.3461768535489,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "(Former name or former address, if changed since last report)",
+      "text": "(Former name or former address, if changed since last report)"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 282.25755292078304,
+            "r": 582.718333814566,
+            "b": 266.9461805075489,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below):",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below):"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 250.19585033949306,
+            "r": 357.1836193385936,
+            "b": 245.3461829435488,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u00a8 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "text": "\u00a8 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 228.59585277549297,
+            "r": 358.0271219234653,
+            "b": 223.7461853795487,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u00a8 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "text": "\u00a8 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 206.995855211493,
+            "r": 437.9786048967142,
+            "b": 202.14618781554861,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u00a8 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "text": "\u00a8 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 185.3958576474929,
+            "r": 435.95772505462446,
+            "b": 180.54619025154852,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u00a8 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "text": "\u00a8 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 163.4575663187827,
+            "r": 225.12018406169003,
+            "b": 158.94619268754855,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 114.46522084186559,
+            "t": 140.50756890703258,
+            "r": 182.02292580863883,
+            "b": 135.9961952757984,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 270.3058316415063,
+            "t": 140.50756890703258,
+            "r": 341.88351830660497,
+            "b": 135.9961952757984,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Trading Symbol(s)",
+      "text": "Trading Symbol(s)"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 380.4046439748058,
+            "t": 140.50756890703258,
+            "r": 547.5042530344664,
+            "b": 135.9961952757984,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Name of each exchange on which registered",
+      "text": "Name of each exchange on which registered"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 90.01756734901787,
+            "t": 126.3325705056576,
+            "r": 206.47412998301965,
+            "b": 121.82119687442344,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Common Stock, $0.01 par value",
+      "text": "Common Stock, $0.01 par value"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 295.8503600106509,
+            "t": 126.3325705056576,
+            "r": 316.35009680948957,
+            "b": 121.82119687442344,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "MCD",
+      "text": "MCD"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 415.4730027698739,
+            "t": 126.3325705056576,
+            "r": 512.4359453998229,
+            "b": 121.82119687442344,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "New York Stock Exchange",
+      "text": "New York Stock Exchange"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 103.38257309390747,
+            "r": 585.5038669291417,
+            "b": 88.07120068067331,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter)."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 71.3208705126176,
+            "r": 129.0433900826968,
+            "b": 66.47120311667334,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Emerging growth company \u00a8",
+      "text": "Emerging growth company \u00a8"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 49.382579183907296,
+            "r": 581.409413983405,
+            "b": 34.07120677067326,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u00a8"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 739.2325075281591,
+            "r": 116.09361811384353,
+            "b": 734.721133896925,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Item 8.01. Other Events.",
+      "text": "Item 8.01. Other Events.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 717.6325099641591,
+            "r": 592.26100195274,
+            "b": 659.1211424229248,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            876
+          ]
+        }
+      ],
+      "orig": "On August 14, 2023, McDonald's Corporation (the 'Company') issued $600.0 million of its 4.800% Medium-Term Notes due 2028 (the '2028 Notes'), $600.0 million of its 4.950% Medium-Term Notes due 2033 (the '2033 Notes') and $800.0 million of its 5.450% Medium-Term Notes due 2053 (the '2053 Notes' and, together with the 2028 Notes and the 2033 Notes, the 'Notes'). The Notes were issued pursuant to the Company's medium-term notes program, as set forth in the Company's Registration Statement on Form S-3 (Registration No. 333-258270), filed with the Securities and Exchange Commission on July 29, 2021, the related prospectus and prospectus supplement, each dated July 29, 2021, and Pricing Supplement No. 3 (relating to the 2028 Notes), Pricing Supplement No. 4 (relating to the 2033 Notes) and Pricing Supplement No. 5 (relating to the 2053 Notes), each dated August 9, 2023.",
+      "text": "On August 14, 2023, McDonald's Corporation (the 'Company') issued $600.0 million of its 4.800% Medium-Term Notes due 2028 (the '2028 Notes'), $600.0 million of its 4.950% Medium-Term Notes due 2033 (the '2033 Notes') and $800.0 million of its 5.450% Medium-Term Notes due 2053 (the '2053 Notes' and, together with the 2028 Notes and the 2033 Notes, the 'Notes'). The Notes were issued pursuant to the Company's medium-term notes program, as set forth in the Company's Registration Statement on Form S-3 (Registration No. 333-258270), filed with the Securities and Exchange Commission on July 29, 2021, the related prospectus and prospectus supplement, each dated July 29, 2021, and Pricing Supplement No. 3 (relating to the 2028 Notes), Pricing Supplement No. 4 (relating to the 2033 Notes) and Pricing Supplement No. 5 (relating to the 2053 Notes), each dated August 9, 2023."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 642.0325184901588,
+            "r": 580.7607243998721,
+            "b": 626.7211460769247,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            207
+          ]
+        }
+      ],
+      "orig": "A copy of the legal opinion of the Company's Executive Vice President, Global Chief Legal Officer and Secretary relating to the legality of the Notes is filed as Exhibit 5 to this Current Report on Form 8-K.",
+      "text": "A copy of the legal opinion of the Company's Executive Vice President, Global Chief Legal Officer and Secretary relating to the legality of the Notes is filed as Exhibit 5 to this Current Report on Form 8-K."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 609.6325221441588,
+            "r": 196.76127924632326,
+            "b": 605.1211485129246,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "Item 9.01. Financial Statements and Exhibits.",
+      "text": "Item 9.01. Financial Statements and Exhibits.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 642.0324684741609,
+            "r": 37.70985854741188,
+            "b": 637.5210948429267,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Date:",
+      "text": "Date:"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 47.00741594960759,
+            "t": 642.0324684741609,
+            "r": 106.74484167880289,
+            "b": 637.5210948429267,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "August 14, 2023",
+      "text": "August 14, 2023"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 277.1929368647938,
+            "t": 739.2324575121611,
+            "r": 335.0280254645652,
+            "b": 734.7210838809272,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "SIGNATURES",
+      "text": "SIGNATURES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 717.6324599481611,
+            "r": 593.8968664788757,
+            "b": 702.3210875349268,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 306.1019213545025,
+            "t": 685.232463602161,
+            "r": 435.64656948049725,
+            "b": 680.7210899709269,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "McDONALD'S CORPORATION",
+      "text": "McDONALD'S CORPORATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 338.5019177005026,
+            "t": 674.4324648201609,
+            "r": 381.47840870368094,
+            "b": 669.9210911889268,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "(Registrant)",
+      "text": "(Registrant)"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 306.1019213545025,
+            "t": 642.0324684741609,
+            "r": 408.6611202783181,
+            "b": 637.5210948429267,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "By: /s/ Jeffrey J. Pochowicz",
+      "text": "By: /s/ Jeffrey J. Pochowicz"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 323.3671504073682,
+            "t": 619.7574709862859,
+            "r": 515.0611608652879,
+            "b": 615.2460973550517,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "Corporate Vice President, Associate General Counsel",
+      "text": "Corporate Vice President, Associate General Counsel"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 323.3671504073682,
+            "t": 630.5574697682857,
+            "r": 407.32553340247745,
+            "b": 604.4460985730516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Jeffrey J. Pochowicz and Assistant Secretary",
+      "text": "Jeffrey J. Pochowicz and Assistant Secretary"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 663.6324818781604,
+            "r": 77.96242304982039,
+            "b": 659.121108246926,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "August 14, 2023",
+      "text": "August 14, 2023"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 642.0324843141605,
+            "r": 115.58770685702044,
+            "b": 615.9211131189259,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            73
+          ]
+        }
+      ],
+      "orig": "McDonald's Corporation 110 North Carpenter Street Chicago, Illinois 60607",
+      "text": "McDonald's Corporation 110 North Carpenter Street Chicago, Illinois 60607"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 598.8324891861603,
+            "r": 277.90276452349104,
+            "b": 594.3211155549259,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "Re:          McDonald's Corporation - Registration Statement on Form S-3",
+      "text": "Re:          McDonald's Corporation - Registration Statement on Form S-3"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.62499366662517,
+            "t": 588.0324904041602,
+            "r": 302.3991146708468,
+            "b": 583.5211167729258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "Issuance of US$600.0 Million 4.800% Medium-Term Notes due 2028",
+      "text": "Issuance of US$600.0 Million 4.800% Medium-Term Notes due 2028"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.62499366662517,
+            "t": 577.2324916221603,
+            "r": 302.3991146708468,
+            "b": 572.7211179909259,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "Issuance of US$600.0 Million 4.950% Medium-Term Notes due 2033",
+      "text": "Issuance of US$600.0 Million 4.950% Medium-Term Notes due 2033"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 50.62499366662517,
+            "t": 566.4324928401602,
+            "r": 302.3991146708468,
+            "b": 561.9211192089258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "Issuance of US$800.0 Million 5.450% Medium-Term Notes due 2053",
+      "text": "Issuance of US$800.0 Million 5.450% Medium-Term Notes due 2053"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 544.8324952761602,
+            "r": 101.67377453120294,
+            "b": 540.3211216449258,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Ladies and Gentlemen:",
+      "text": "Ladies and Gentlemen:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 523.23249771216,
+            "r": 586.8957408604784,
+            "b": 399.9211374789254,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1754
+          ]
+        }
+      ],
+      "orig": "Reference is made to the Registration Statement on Form S-3 (Registration No. 333-258270) (the ' Registration Statement ') and the base prospectus contained therein (the ' Base Prospectus ') filed by McDonald's Corporation, a Delaware corporation (the ' Company '), with the Securities and Exchange Commission (the ' SEC ') under the Securities Act of 1933, as amended (the ' Securities Act '), on July 29, 2021. Further reference is made to the Prospectus Supplement, dated July 29, 2021, contained in the Registration Statement (the ' Prospectus Supplement '), and Pricing Supplements Nos. 3, 4 and 5 to the Prospectus Supplement, each dated August 9, 2023 (the ' Pricing Supplements ' and, together with the Base Prospectus and the Prospectus Supplement, the ' Prospectus '), relating to the issuance and sale by the Company of US$600.0 million of its 4.800% Medium-Term Notes due 2028 (the ' 2028 Notes '), US$600.0 million of its 4.950% Medium-Term Notes due 2033 (the ' 2033 Notes ') and US$800.0 million of its 5.450% Medium-Term Notes due 2053 (the ' 2053 Notes ' and, together with the 2028 Notes and 2033 Notes, the ' Notes '). The Notes are being issued under the Indenture, dated October 19, 1996 (as supplemented through the date hereof, the ' Indenture '), between the Company and U.S. Bank Trust Company, National Association (formerly, First Union National Bank), as trustee, which Indenture is governed by Illinois law, and sold pursuant to the Distribution Agreement, dated September 28, 2009 (as amended, the ' Distribution Agreement '), among the Company and the agents named therein, and the Terms Agreements relating to the Notes, each dated August 9, 2023 (the ' Terms Agreements '), among the Company and the agents named therein.",
+      "text": "Reference is made to the Registration Statement on Form S-3 (Registration No. 333-258270) (the ' Registration Statement ') and the base prospectus contained therein (the ' Base Prospectus ') filed by McDonald's Corporation, a Delaware corporation (the ' Company '), with the Securities and Exchange Commission (the ' SEC ') under the Securities Act of 1933, as amended (the ' Securities Act '), on July 29, 2021. Further reference is made to the Prospectus Supplement, dated July 29, 2021, contained in the Registration Statement (the ' Prospectus Supplement '), and Pricing Supplements Nos. 3, 4 and 5 to the Prospectus Supplement, each dated August 9, 2023 (the ' Pricing Supplements ' and, together with the Base Prospectus and the Prospectus Supplement, the ' Prospectus '), relating to the issuance and sale by the Company of US$600.0 million of its 4.800% Medium-Term Notes due 2028 (the ' 2028 Notes '), US$600.0 million of its 4.950% Medium-Term Notes due 2033 (the ' 2033 Notes ') and US$800.0 million of its 5.450% Medium-Term Notes due 2053 (the ' 2053 Notes ' and, together with the 2028 Notes and 2033 Notes, the ' Notes '). The Notes are being issued under the Indenture, dated October 19, 1996 (as supplemented through the date hereof, the ' Indenture '), between the Company and U.S. Bank Trust Company, National Association (formerly, First Union National Bank), as trustee, which Indenture is governed by Illinois law, and sold pursuant to the Distribution Agreement, dated September 28, 2009 (as amended, the ' Distribution Agreement '), among the Company and the agents named therein, and the Terms Agreements relating to the Notes, each dated August 9, 2023 (the ' Terms Agreements '), among the Company and the agents named therein."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 382.8325135461596,
+            "r": 592.6739949538199,
+            "b": 356.7211423509252,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            343
+          ]
+        }
+      ],
+      "orig": "I am the Executive Vice President, Global Chief Legal Officer and Secretary of the Company and an attorney licensed to practice law in the State of Connecticut, and this opinion is expressly limited to the laws of the State of Illinois, the General Corporation Law of the State of Delaware and the federal laws of the United States of America.",
+      "text": "I am the Executive Vice President, Global Chief Legal Officer and Secretary of the Company and an attorney licensed to practice law in the State of Connecticut, and this opinion is expressly limited to the laws of the State of Illinois, the General Corporation Law of the State of Delaware and the federal laws of the United States of America."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 339.63251841815963,
+            "r": 583.3821993967279,
+            "b": 302.72114844092494,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            507
+          ]
+        }
+      ],
+      "orig": "I, or individuals under my supervision and direction, have examined the Registration Statement, the Prospectus, the Indenture, the Notes in global form, the Distribution Agreement, the Terms Agreements, the Company's Restated Certificate of Incorporation and Amended and Restated By-Laws, each as currently in effect, the corporate proceedings of the Company's Board of Directors and such other records, documents and questions of law as I have considered relevant and necessary as a basis for this opinion.",
+      "text": "I, or individuals under my supervision and direction, have examined the Registration Statement, the Prospectus, the Indenture, the Notes in global form, the Distribution Agreement, the Terms Agreements, the Company's Restated Certificate of Incorporation and Amended and Restated By-Laws, each as currently in effect, the corporate proceedings of the Company's Board of Directors and such other records, documents and questions of law as I have considered relevant and necessary as a basis for this opinion."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 285.63252450815935,
+            "r": 593.6406103852754,
+            "b": 194.72116062092482,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1308
+          ]
+        }
+      ],
+      "orig": "In rendering this opinion, I have assumed the authenticity of all documents submitted to me as originals, the genuineness of all signatures and the conformity to authentic originals of all documents submitted to me as copies. I have also assumed the legal capacity for all purposes relevant hereto of all natural persons. With respect to any instrument or agreement executed or to be executed by any party other than the Company, I have assumed, to the extent relevant to this opinion, that (i) such other party (if not a natural person) was duly organized or formed, as the case may be, and was at all relevant times and is validly existing and in good standing under the laws of its jurisdiction of organization or formation, as the case may be, and (ii) such other party had at all relevant times and has the full right, power and authority to execute, deliver and perform its obligations under each such instrument or agreement and each such instrument or agreement has been duly authorized (if applicable), executed and delivered by, and was at all relevant times and is a valid, binding and enforceable agreement or obligation, as the case may be, of such other party. As to questions of fact material to this opinion, I have relied upon certificates of officers of the Company and of public officials.",
+      "text": "In rendering this opinion, I have assumed the authenticity of all documents submitted to me as originals, the genuineness of all signatures and the conformity to authentic originals of all documents submitted to me as copies. I have also assumed the legal capacity for all purposes relevant hereto of all natural persons. With respect to any instrument or agreement executed or to be executed by any party other than the Company, I have assumed, to the extent relevant to this opinion, that (i) such other party (if not a natural person) was duly organized or formed, as the case may be, and was at all relevant times and is validly existing and in good standing under the laws of its jurisdiction of organization or formation, as the case may be, and (ii) such other party had at all relevant times and has the full right, power and authority to execute, deliver and perform its obligations under each such instrument or agreement and each such instrument or agreement has been duly authorized (if applicable), executed and delivered by, and was at all relevant times and is a valid, binding and enforceable agreement or obligation, as the case may be, of such other party. As to questions of fact material to this opinion, I have relied upon certificates of officers of the Company and of public officials."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 551.9917373735931,
+            "t": 771.6324696981605,
+            "r": 593.9928746205478,
+            "b": 767.1210960669266,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Exhibit 5.1",
+      "text": "Exhibit 5.1",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 445.0147929382162,
+            "t": 750.0324721341606,
+            "r": 593.9970940450719,
+            "b": 680.721105810926,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            188
+          ]
+        }
+      ],
+      "orig": "Desiree Ralls-Morrison Executive Vice President, Global Chief Legal Officer and Secretary McDonald's Corporation 110 N. Carpenter Street Chicago, IL 60607 desiree.ralls-morrison@us.mcd.com",
+      "text": "Desiree Ralls-Morrison Executive Vice President, Global Chief Legal Officer and Secretary McDonald's Corporation 110 N. Carpenter Street Chicago, IL 60607 desiree.ralls-morrison@us.mcd.com"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 739.2325176081588,
+            "r": 590.6339856608213,
+            "b": 713.1211464129242,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            347
+          ]
+        }
+      ],
+      "orig": "Based on the foregoing, and subject to the qualifications, limitations, exceptions and assumptions set forth herein, it is my opinion that the Notes have been duly authorized by all necessary corporate action of the Company and are valid and binding obligations of the Company, enforceable against the Company in accordance with the terms thereof.",
+      "text": "Based on the foregoing, and subject to the qualifications, limitations, exceptions and assumptions set forth herein, it is my opinion that the Notes have been duly authorized by all necessary corporate action of the Company and are valid and binding obligations of the Company, enforceable against the Company in accordance with the terms thereof."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 696.0325224801586,
+            "r": 590.4422838453507,
+            "b": 680.7211500669241,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "This opinion is subject to the effects of applicable bankruptcy, insolvency, reorganization, moratorium, fraudulent transfer or other similar laws affecting the enforcement of creditors' rights generally and to the effects of general principles of equity, whether considered in a proceeding in equity or at law.",
+      "text": "This opinion is subject to the effects of applicable bankruptcy, insolvency, reorganization, moratorium, fraudulent transfer or other similar laws affecting the enforcement of creditors' rights generally and to the effects of general principles of equity, whether considered in a proceeding in equity or at law."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 663.6325261341585,
+            "r": 561.7736435916615,
+            "b": 648.321153720924,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            295
+          ]
+        }
+      ],
+      "orig": "I express no opinion and, accordingly, do not purport to cover herein the application of the Securities Act or 'Blue Sky' or securities laws and regulations of the various states and other jurisdictions of the United States to the sales of securities registered under the Registration Statement.",
+      "text": "I express no opinion and, accordingly, do not purport to cover herein the application of the Securities Act or 'Blue Sky' or securities laws and regulations of the various states and other jurisdictions of the United States to the sales of securities registered under the Registration Statement."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 631.2325297881584,
+            "r": 592.9158012045177,
+            "b": 605.1211585929241,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            338
+          ]
+        }
+      ],
+      "orig": "This opinion is being furnished in connection with the requirements of Item 601(b)(5) of Regulation S-K under the Securities Act, and no opinion is expressed herein as to any matter pertaining to the contents of the Registration Statement or the Prospectus, other than as expressly stated herein with respect to the issuance of the Notes.",
+      "text": "This opinion is being furnished in connection with the requirements of Item 601(b)(5) of Regulation S-K under the Securities Act, and no opinion is expressed herein as to any matter pertaining to the contents of the Registration Statement or the Prospectus, other than as expressly stated herein with respect to the issuance of the Notes."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 588.032534660158,
+            "r": 585.2096095456369,
+            "b": 561.9211634649237,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            405
+          ]
+        }
+      ],
+      "orig": "I hereby consent to the filing of this opinion as an exhibit to the Registration Statement, and to the reference to me in the Base Prospectus and the Prospectus Supplement under the caption 'Legal Matters.' By giving this consent, I do not admit that I come within the category of persons whose consent is required under Section 7 of the Securities Act and the rules or regulations promulgated thereunder.",
+      "text": "I hereby consent to the filing of this opinion as an exhibit to the Registration Statement, and to the reference to me in the Base Prospectus and the Prospectus Supplement under the caption 'Legal Matters.' By giving this consent, I do not admit that I come within the category of persons whose consent is required under Section 7 of the Securities Act and the rules or regulations promulgated thereunder."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 306.11246485331344,
+            "t": 544.8325395321581,
+            "r": 366.83838472040344,
+            "b": 540.3211659009239,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Very truly yours,",
+      "text": "Very truly yours,"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 306.11246485331344,
+            "t": 512.432543186158,
+            "r": 455.093550352806,
+            "b": 474.84617328504874,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            116
+          ]
+        }
+      ],
+      "orig": "/s/ Desiree Ralls-Morrison Desiree Ralls-Morrison Executive Vice President, Global Chief Legal Officer and Secretary",
+      "text": "/s/ Desiree Ralls-Morrison Desiree Ralls-Morrison Executive Vice President, Global Chief Legal Officer and Secretary"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 17.814640045166016,
+            "t": 749.4670562744141,
+            "r": 105.8818588256836,
+            "b": 676.4675369262695,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 88.0,
+          "height": 73.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 17.45014762878418,
+            "t": 591.1200714111328,
+            "r": 583.7671508789062,
+            "b": 503.89984130859375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 18.224997320625082,
+              "t": 203.96747541984132,
+              "r": 28.7164990923887,
+              "b": 208.47884905107537,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "(d)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 58.72499275312519,
+              "t": 203.96747541984132,
+              "r": 88.71891510125869,
+              "b": 208.47884905107537,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Exhibits",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 18.224997320625082,
+              "t": 225.5674729838414,
+              "r": 29.472171570943654,
+              "b": 230.07884661507546,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "5.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 58.72499275312519,
+              "t": 225.5674729838414,
+              "r": 537.5995629948358,
+              "b": 230.07884661507546,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Opinion of Desiree Ralls-Morrison, Executive Vice President, Global Chief Legal Officer and Secretary of McDonald's Corporation.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 18.224997320625082,
+              "t": 247.1674705478414,
+              "r": 33.97104154107105,
+              "b": 251.67884417907555,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "23.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 58.72499275312519,
+              "t": 247.1674705478414,
+              "r": 580.8264474704284,
+              "b": 262.47884296107554,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Consent of Desiree Ralls-Morrison, Executive Vice President, Global Chief Legal Officer and Secretary of McDonald's Corporation (included in the opinion filed as Exhibit 5.1 hereto).",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 18.224997320625082,
+              "t": 279.5674668938416,
+              "r": 31.721611719756773,
+              "b": 284.0788405250755,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "104",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 58.72499275312519,
+              "t": 279.5674668938416,
+              "r": 349.48193766282526,
+              "b": 284.0788405250755,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Cover Page Interactive Data File (embedded within the Inline XBRLdocument).",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 4,
+        "num_cols": 2,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 18.224997320625082,
+                "t": 203.96747541984132,
+                "r": 28.7164990923887,
+                "b": 208.47884905107537,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "(d)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 58.72499275312519,
+                "t": 203.96747541984132,
+                "r": 88.71891510125869,
+                "b": 208.47884905107537,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Exhibits",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 18.224997320625082,
+                "t": 225.5674729838414,
+                "r": 29.472171570943654,
+                "b": 230.07884661507546,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "5.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 58.72499275312519,
+                "t": 225.5674729838414,
+                "r": 537.5995629948358,
+                "b": 230.07884661507546,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Opinion of Desiree Ralls-Morrison, Executive Vice President, Global Chief Legal Officer and Secretary of McDonald's Corporation.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 18.224997320625082,
+                "t": 247.1674705478414,
+                "r": 33.97104154107105,
+                "b": 251.67884417907555,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "23.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 58.72499275312519,
+                "t": 247.1674705478414,
+                "r": 580.8264474704284,
+                "b": 262.47884296107554,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Consent of Desiree Ralls-Morrison, Executive Vice President, Global Chief Legal Officer and Secretary of McDonald's Corporation (included in the opinion filed as Exhibit 5.1 hereto).",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 18.224997320625082,
+                "t": 279.5674668938416,
+                "r": 31.721611719756773,
+                "b": 284.0788405250755,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "104",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 58.72499275312519,
+                "t": 279.5674668938416,
+                "r": 349.48193766282526,
+                "b": 284.0788405250755,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Cover Page Interactive Data File (embedded within the Inline XBRLdocument).",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 6
+    }
+  }
+}

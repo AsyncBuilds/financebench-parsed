@@ -1,0 +1,2404 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "MGMRESORTS_2023_8K_dated-2023-09-12",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 15905991155923660056,
+    "filename": "MGMRESORTS_2023_8K_dated-2023-09-12.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/6"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/40"
+        },
+        {
+          "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/61"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 242.25418303382216,
+            "t": 761.6932947323891,
+            "r": 368.4542591501584,
+            "b": 753.6087034583821,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "UNITED STATES",
+      "text": "UNITED STATES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 132.20735600035994,
+            "t": 743.5533623362196,
+            "r": 478.495835748151,
+            "b": 735.4687710622127,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "SECURITIES AND EXCHANGE COMMISSION",
+      "text": "SECURITIES AND EXCHANGE COMMISSION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 249.9489542384598,
+            "t": 726.5576732265034,
+            "r": 360.75160769014815,
+            "b": 721.1679457104988,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Washington, D.C. 20549",
+      "text": "Washington, D.C. 20549"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 265.7164186244821,
+            "t": 684.4306197116673,
+            "r": 344.9762701031713,
+            "b": 676.3460284376604,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 255.32374902251001,
+            "t": 638.5454086376812,
+            "r": 355.38731142556463,
+            "b": 633.1556811216767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT",
+      "text": "CURRENT REPORT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 216.17803021432857,
+            "t": 626.4521203735683,
+            "r": 394.5277922274893,
+            "b": 608.9691045934508,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934",
+      "text": "Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 148.98259440839163,
+            "t": 591.5159542772419,
+            "r": 461.71797027479863,
+            "b": 586.1262267612374,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "Date of Report (Date of earliest event reported): September 12, 2023",
+      "text": "Date of Report (Date of earliest event reported): September 12, 2023"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 175.78308816545123,
+            "t": 546.90095877994,
+            "r": 434.9279823603636,
+            "b": 536.1215037479307,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "MGM Resorts International",
+      "text": "MGM Resorts International",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 206.44670895505345,
+            "t": 525.1588506337235,
+            "r": 404.2601057684098,
+            "b": 520.668533930638,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "(Exact name of registrant as specified in its charter)",
+      "text": "(Exact name of registrant as specified in its charter)"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 106.36215139424351,
+            "t": 482.1604923613219,
+            "r": 142.50435841836784,
+            "b": 477.6701756582363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Delaware",
+      "text": "Delaware"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 291.4461524831567,
+            "t": 482.1604923613219,
+            "r": 330.2514540615222,
+            "b": 477.6701756582363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "001-10362",
+      "text": "001-10362"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 470.10558746326643,
+            "t": 482.1604923613219,
+            "r": 513.3887604447032,
+            "b": 477.6701756582363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "88-0215232",
+      "text": "88-0215232"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 83.6872358990317,
+            "t": 472.23873395033064,
+            "r": 165.17832661282114,
+            "b": 461.2574852320951,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "(State or other jurisdiction of incorporation)",
+      "text": "(State or other jurisdiction of incorporation)"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 290.75330784302525,
+            "t": 472.23873395033064,
+            "r": 330.9410920700412,
+            "b": 461.2574852320951,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "(Commission file number)",
+      "text": "(Commission file number)"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 464.69930310027513,
+            "t": 472.23873395033064,
+            "r": 518.8122168278303,
+            "b": 461.2574852320951,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "(I.R.S. employer identification no.)",
+      "text": "(I.R.S. employer identification no.)"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 106.09971024267857,
+            "t": 444.5369288729704,
+            "r": 233.25109189682246,
+            "b": 419.60282565570606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "3600 Las Vegas Boulevard South, Las Vegas, Nevada (Address of principal executive offices)",
+      "text": "3600 Las Vegas Boulevard South, Las Vegas, Nevada (Address of principal executive offices)"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 430.9388733629598,
+            "t": 433.1154899568637,
+            "r": 462.1707834202405,
+            "b": 419.60282565570606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "89109 (Zip code)",
+      "text": "89109 (Zip code)"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.368805753966,
+            "t": 404.22596799259384,
+            "r": 333.33343247235763,
+            "b": 399.73565128950827,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "(702) 693-7120",
+      "text": "(702) 693-7120"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 224.51316118803143,
+            "t": 394.30420958160266,
+            "r": 386.1839929738158,
+            "b": 390.7133036914362,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "(Registrant's telephone number, including area code)",
+      "text": "(Registrant's telephone number, including area code)"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 276.86491874296127,
+            "t": 375.33644602832396,
+            "r": 333.8396838197213,
+            "b": 370.8461293252384,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Not Applicable",
+      "text": "Not Applicable",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 209.9109321557108,
+            "t": 365.4146876173328,
+            "r": 400.79241773363896,
+            "b": 361.8237817271663,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "(Former name or former address, if changed since last report.)",
+      "text": "(Former name or former address, if changed since last report.)"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 328.30699166788463,
+            "r": 556.0347556004981,
+            "b": 313.0670853966987,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 300.7611683996273,
+            "r": 374.4122225548685,
+            "b": 294.94623372458966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "text": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 282.62123600345785,
+            "r": 375.25178807427534,
+            "b": 276.8063013284202,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "text": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 264.4813036072884,
+            "r": 454.83009587517995,
+            "b": 258.66636893225075,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 246.34137121111894,
+            "r": 452.8186485308416,
+            "b": 240.5264365360813,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 223.49849337890555,
+            "r": 237.17049542066795,
+            "b": 219.00817667581998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 97.54412870166115,
+            "t": 194.09310387573237,
+            "r": 151.31783555129826,
+            "b": 190.50219798556589,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 295.52973344226064,
+            "t": 201.4834467038014,
+            "r": 326.17063832105987,
+            "b": 190.50219798556589,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Trading Symbol(s)",
+      "text": "Trading Symbol(s)"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 456.04924274469437,
+            "t": 201.4834467038014,
+            "r": 527.4514543030284,
+            "b": 190.50219798556589,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Name of each exchange on which registered",
+      "text": "Name of each exchange on which registered"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 64.6969941717918,
+            "t": 183.85938184653526,
+            "r": 184.17828914951818,
+            "b": 179.3690651434497,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Common stock (Par Value $0.01)",
+      "text": "Common stock (Par Value $0.01)"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 299.64481069879906,
+            "t": 183.85938184653526,
+            "r": 322.03855326256297,
+            "b": 179.3690651434497,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "MGM",
+      "text": "MGM"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 427.7055983756796,
+            "t": 183.85938184653526,
+            "r": 555.8059426883361,
+            "b": 179.3690651434497,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "New York Stock Exchange (NYSE)",
+      "text": "New York Stock Exchange (NYSE)"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 162.36020271033442,
+            "r": 572.7656540639123,
+            "b": 147.12029643914855,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            220
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 \u00a7CRF 230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR \u00a7240.12b-2).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 \u00a7CRF 230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR \u00a7240.12b-2)."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 129.10882317528137,
+            "r": 139.02475476559215,
+            "b": 124.27741860693516,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Emerging growth company \u2610",
+      "text": "Emerging growth company \u2610"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 107.26855617381977,
+            "r": 564.9382188886017,
+            "b": 90.68495120662135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 764.3372226039576,
+            "r": 169.3815475263366,
+            "b": 759.8469059008721,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "Item 7.01 Regulation FD Disclosure.",
+      "text": "Item 7.01 Regulation FD Disclosure.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 748.2128382518069,
+            "r": 564.8858671276872,
+            "b": 743.7225215487215,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            142
+          ]
+        }
+      ],
+      "orig": "On September 12, 2023, MGM Resorts International (the 'Company') issued a press release regarding a cybersecurity issue involving the Company.",
+      "text": "On September 12, 2023, MGM Resorts International (the 'Company') issued a press release regarding a cybersecurity issue involving the Company."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 726.7136591156061,
+            "r": 557.4606145204049,
+            "b": 689.9745737082194,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            477
+          ]
+        }
+      ],
+      "orig": "The information furnished pursuant to this Item 7.01 (including Exhibit 99.1) shall not be deemed to be 'filed' for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the 'Exchange Act'), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in such a filing.",
+      "text": "The information furnished pursuant to this Item 7.01 (including Exhibit 99.1) shall not be deemed to be 'filed' for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the 'Exchange Act'), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as shall be expressly set forth by specific reference in such a filing."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 667.5909164910539,
+            "r": 202.65504618493742,
+            "b": 663.1005997879685,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Item 9.01 Financial Statements and Exhibits.",
+      "text": "Item 9.01 Financial Statements and Exhibits.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 651.4665321389033,
+            "r": 98.12918490610926,
+            "b": 646.9762154358178,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "(a) Not applicable.",
+      "text": "(a) Not applicable.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 629.9673530027025,
+            "r": 98.6320673007839,
+            "b": 625.477036299617,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "(b) Not applicable.",
+      "text": "(b) Not applicable.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 608.4681738665016,
+            "r": 98.12918490610926,
+            "b": 603.9778571634162,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "(c) Not applicable.",
+      "text": "(c) Not applicable.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 586.9689947303008,
+            "r": 73.7763750129865,
+            "b": 582.4786780272153,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits",
+      "text": "(d) Exhibits",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 279.058930129291,
+            "t": 763.6653604879517,
+            "r": 331.64332026375456,
+            "b": 759.1750437848663,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "SIGNATURE",
+      "text": "SIGNATURE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 742.1661813517509,
+            "r": 561.5204861021766,
+            "b": 726.926275080565,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            195
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 709.9174126474495,
+            "r": 124.755907701463,
+            "b": 705.427095944364,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Date: September 13, 2023",
+      "text": "Date: September 13, 2023"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 360.18473890104883,
+            "t": 687.0745348152361,
+            "r": 468.13466387614176,
+            "b": 682.5842181121507,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "MGM Resorts International",
+      "text": "MGM Resorts International",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 360.18473890104883,
+            "t": 665.5753556790353,
+            "r": 461.8464417654713,
+            "b": 661.0850389759498,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "By:   /s/ Jessica Cunningham",
+      "text": "By:   /s/ Jessica Cunningham"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 375.52179643925786,
+            "t": 653.4820674149223,
+            "r": 479.6890194181175,
+            "b": 648.9917507118369,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Name:  Jessica Cunningham",
+      "text": "Name:  Jessica Cunningham"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 377.7682926966539,
+            "t": 642.7324778468219,
+            "r": 396.8517072521544,
+            "b": 638.2421611437364,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "Title:",
+      "text": "Title:"
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 406.3113957001047,
+            "t": 642.7324778468219,
+            "r": 555.3361371229361,
+            "b": 627.492571575636,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "Senior Vice President, Legal Counsel and Assistant Secretary",
+      "text": "Senior Vice President, Legal Counsel and Assistant Secretary"
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 533.1859460126649,
+            "t": 771.727548440027,
+            "r": 579.4689135006273,
+            "b": 767.2372317369416,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Exhibit 99.1",
+      "text": "Exhibit 99.1"
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 196.35847444814343,
+            "t": 683.715283851205,
+            "r": 414.33543420191114,
+            "b": 668.4753775800191,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "MGM RESORTS INTERNATIONAL STATEMENT ON CYBERSECURITY ISSUE",
+      "text": "MGM RESORTS INTERNATIONAL STATEMENT ON CYBERSECURITY ISSUE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 651.4665151469037,
+            "r": 528.5607133451645,
+            "b": 646.9761984438182,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            128
+          ]
+        }
+      ],
+      "orig": "Las Vegas, September 12, 2023 - MGM Resorts International (the 'Company' or 'MGM Resorts') today issued the following statement:",
+      "text": "Las Vegas, September 12, 2023 - MGM Resorts International (the 'Company' or 'MGM Resorts') today issued the following statement:"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 629.9673360107029,
+            "r": 575.2888075978233,
+            "b": 593.2282506033162,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            557
+          ]
+        }
+      ],
+      "orig": "'MGM Resorts recently identified a cybersecurity issue affecting certain of the Company's systems. Promptly after detecting the issue, we began an investigation with assistance from leading external cybersecurity experts. We also notified law enforcement and are taking steps to protect our systems and data, including shutting down certain systems. Our investigation is ongoing, and we are working diligently to resolve the matter. The Company will continue to implement measures to secure its business operations and take additional steps as appropriate.'",
+      "text": "'MGM Resorts recently identified a cybersecurity issue affecting certain of the Company's systems. Promptly after detecting the issue, we began an investigation with assistance from leading external cybersecurity experts. We also notified law enforcement and are taking steps to protect our systems and data, including shutting down certain systems. Our investigation is ongoing, and we are working diligently to resolve the matter. The Company will continue to implement measures to secure its business operations and take additional steps as appropriate.'"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 298.63703667678965,
+            "t": 576.2193881702008,
+            "r": 312.0706553538014,
+            "b": 571.7290714671153,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "***",
+      "text": "***"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 554.7202090339999,
+            "r": 165.3191111155391,
+            "b": 550.2298923309145,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "About MGM Resorts International",
+      "text": "About MGM Resorts International",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 538.5958246818493,
+            "r": 577.6633642497751,
+            "b": 415.86002272965925,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1603
+          ]
+        }
+      ],
+      "orig": "MGM Resorts International (NYSE: MGM) is an S&P 500 \u00ae  global entertainment company with national and international locations featuring best-in-class hotels and casinos, state-of-the-art meetings and conference spaces, incredible live and theatrical entertainment experiences, and an extensive array of restaurant, nightlife and retail offerings. MGM Resorts creates immersive, iconic experiences through its suite of Las Vegas-inspired brands. The MGM Resorts portfolio encompasses 31 unique hotel and gaming destinations globally, including some of the most recognizable resort brands in the industry. The Company's 50/50 venture, BetMGM, LLC, offers U.S. sports betting and online gaming through market-leading brands, including BetMGM and partypoker, and the Company's subsidiary LeoVegas AB offers sports betting and online gaming through market-leading brands in several jurisdictions throughout Europe. The Company is currently pursuing targeted expansion in Asia through the integrated resort opportunity in Japan. Through its 'Focused on What Matters: Embracing Humanity and Protecting the Planet' philosophy, MGM Resorts commits to creating a more sustainable future, while striving to make a bigger difference in the lives of its employees, guests, and in the communities where it operates. The global employees of MGM Resorts are proud of their company for being recognized as one of FORTUNE \u00ae  Magazine's World's Most Admired Companies \u00ae . For more information, please visit us at www.mgmresorts.com. Please also connect with us @MGMResortsIntl on Twitter as well as Facebook and Instagram.",
+      "text": "MGM Resorts International (NYSE: MGM) is an S&P 500 \u00ae  global entertainment company with national and international locations featuring best-in-class hotels and casinos, state-of-the-art meetings and conference spaces, incredible live and theatrical entertainment experiences, and an extensive array of restaurant, nightlife and retail offerings. MGM Resorts creates immersive, iconic experiences through its suite of Las Vegas-inspired brands. The MGM Resorts portfolio encompasses 31 unique hotel and gaming destinations globally, including some of the most recognizable resort brands in the industry. The Company's 50/50 venture, BetMGM, LLC, offers U.S. sports betting and online gaming through market-leading brands, including BetMGM and partypoker, and the Company's subsidiary LeoVegas AB offers sports betting and online gaming through market-leading brands in several jurisdictions throughout Europe. The Company is currently pursuing targeted expansion in Asia through the integrated resort opportunity in Japan. Through its 'Focused on What Matters: Embracing Humanity and Protecting the Planet' philosophy, MGM Resorts commits to creating a more sustainable future, while striving to make a bigger difference in the lives of its employees, guests, and in the communities where it operates. The global employees of MGM Resorts are proud of their company for being recognized as one of FORTUNE \u00ae  Magazine's World's Most Admired Companies \u00ae . For more information, please visit us at www.mgmresorts.com. Please also connect with us @MGMResortsIntl on Twitter as well as Facebook and Instagram."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 393.4763655124939,
+            "r": 278.50337489829906,
+            "b": 388.9860488094082,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "Cautionary Statement Concerning Forward-Looking Statements",
+      "text": "Cautionary Statement Concerning Forward-Looking Statements",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 377.35198116034326,
+            "r": 578.7435665358478,
+            "b": 190.11864179955046,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2579
+          ]
+        }
+      ],
+      "orig": "Statements in this release that are not historical facts are forward-looking statements, within the meaning of the Private Securities Litigation Reform Act of 1995 and involve risks and/or uncertainties, including those described in the Company's public filings with the Securities and Exchange Commission. The Company has based forward-looking statements on management's current expectations and assumptions and not on historical facts. These forwardlooking statements involve a number of risks and uncertainties. Examples of these statements include, but are not limited to, additional information regarding the extent of the cybersecurity incident that we may uncover during our ongoing investigation; our ability to assess and remedy the incident; our ability to service our customers following the incident; the compromise or improper use of sensitive, proprietary, confidential financial, or personal data or information resulting in negative consequences such as fines, penalties, or loss of reputation, competitiveness or customers; incremental expenses associated with our on-going assessment of the incident; the nature and scope of any claims, litigation or regulatory proceedings that may be brought against the Company or other affected parties as a result of the incident; the availability of insurance coverage; other legal, reputational and financial risks resulting from this or other cybersecurity incidents and the potential impact of this incident on our revenues, operating expenses, and operating results; and the length and scope of disruptions to our business operations caused by the incident. The forward-looking statements contained in this press release are based on management's current expectations and are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward-looking statements. Additional risks and uncertainties that may cause actual results to differ materially include the risks and uncertainties listed in the Company's filings with the Securities and Exchange Commission (the 'SEC'), including the Company's Form 10-K filed with the SEC on February 24, 2023. In providing forward-looking statements, the Company is not undertaking any duty or obligation to update these statements publicly as a result of new information, future events or otherwise, except as required by law. If the Company updates one or more forward-looking statements, no inference should be drawn that it will make additional updates with respect to those other forwardlooking statements.",
+      "text": "Statements in this release that are not historical facts are forward-looking statements, within the meaning of the Private Securities Litigation Reform Act of 1995 and involve risks and/or uncertainties, including those described in the Company's public filings with the Securities and Exchange Commission. The Company has based forward-looking statements on management's current expectations and assumptions and not on historical facts. These forwardlooking statements involve a number of risks and uncertainties. Examples of these statements include, but are not limited to, additional information regarding the extent of the cybersecurity incident that we may uncover during our ongoing investigation; our ability to assess and remedy the incident; our ability to service our customers following the incident; the compromise or improper use of sensitive, proprietary, confidential financial, or personal data or information resulting in negative consequences such as fines, penalties, or loss of reputation, competitiveness or customers; incremental expenses associated with our on-going assessment of the incident; the nature and scope of any claims, litigation or regulatory proceedings that may be brought against the Company or other affected parties as a result of the incident; the availability of insurance coverage; other legal, reputational and financial risks resulting from this or other cybersecurity incidents and the potential impact of this incident on our revenues, operating expenses, and operating results; and the length and scope of disruptions to our business operations caused by the incident. The forward-looking statements contained in this press release are based on management's current expectations and are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward-looking statements. Additional risks and uncertainties that may cause actual results to differ materially include the risks and uncertainties listed in the Company's filings with the Securities and Exchange Commission (the 'SEC'), including the Company's Form 10-K filed with the SEC on February 24, 2023. In providing forward-looking statements, the Company is not undertaking any duty or obligation to update these statements publicly as a result of new information, future events or otherwise, except as required by law. If the Company updates one or more forward-looking statements, no inference should be drawn that it will make additional updates with respect to those other forwardlooking statements."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 167.7349845823851,
+            "r": 170.7939924391057,
+            "b": 163.2446678792994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "SOURCE: MGM Resorts International",
+      "text": "SOURCE: MGM Resorts International"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 151.61060023023447,
+            "r": 153.16678711899104,
+            "b": 147.12028352714879,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "MGM RESORTS CONTACTS:",
+      "text": "MGM RESORTS CONTACTS:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.240996170291773,
+            "t": 140.86101066213405,
+            "r": 141.09748544490034,
+            "b": 114.87151482284753,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "BRIAN AHERN Director of Media Relations media@mgmresorts.com",
+      "text": "BRIAN AHERN Director of Media Relations media@mgmresorts.com"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.853429794311523,
+            "t": 751.2435874938965,
+            "r": 243.0531768798828,
+            "b": 707.9992523193359,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 211.0,
+          "height": 43.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.134748458862305,
+            "t": 566.7879943847656,
+            "r": 366.27557373046875,
+            "b": 519.0018920898438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 31.240996170291773,
+              "t": 227.04605194480337,
+              "r": 53.92967784614679,
+              "b": 238.027300663039,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Exhibit No.",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 309.83802838482853,
+              "t": 233.76454542486613,
+              "r": 345.24539575718734,
+              "b": 237.35545131503272,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Description",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 31.240996170291773,
+              "t": 248.70121289010717,
+              "r": 46.91354540919162,
+              "b": 253.19152959319263,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "99.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 75.62504372295639,
+              "t": 248.70121289010717,
+              "r": 310.3371415534948,
+              "b": 253.19152959319263,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Press Release issued by the Company, dated September 12, 2023.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 31.240996170291773,
+              "t": 264.8255972422578,
+              "r": 44.67461484730353,
+              "b": 269.31591394534325,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "104",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 75.62504372295639,
+              "t": 264.8255972422578,
+              "r": 365.0248746806456,
+              "b": 269.31591394534325,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Cover Page Interactive Data File (embedded within the Inline XBRLdocument).",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 2,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 31.240996170291773,
+                "t": 227.04605194480337,
+                "r": 53.92967784614679,
+                "b": 238.027300663039,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Exhibit No.",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.83802838482853,
+                "t": 233.76454542486613,
+                "r": 345.24539575718734,
+                "b": 237.35545131503272,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Description",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 31.240996170291773,
+                "t": 248.70121289010717,
+                "r": 46.91354540919162,
+                "b": 253.19152959319263,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "99.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 75.62504372295639,
+                "t": 248.70121289010717,
+                "r": 310.3371415534948,
+                "b": 253.19152959319263,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Press Release issued by the Company, dated September 12, 2023.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 31.240996170291773,
+                "t": 264.8255972422578,
+                "r": 44.67461484730353,
+                "b": 269.31591394534325,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "104",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 75.62504372295639,
+                "t": 264.8255972422578,
+                "r": 365.0248746806456,
+                "b": 269.31591394534325,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Cover Page Interactive Data File (embedded within the Inline XBRLdocument).",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    }
+  }
+}

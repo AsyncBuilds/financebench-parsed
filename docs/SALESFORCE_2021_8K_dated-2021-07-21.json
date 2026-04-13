@@ -1,0 +1,4831 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "SALESFORCE_2021_8K_dated-2021-07-21",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 13623114582264894700,
+    "filename": "SALESFORCE_2021_8K_dated-2021-07-21.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/texts/75"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      },
+      {
+        "$ref": "#/texts/89"
+      },
+      {
+        "$ref": "#/texts/90"
+      },
+      {
+        "$ref": "#/texts/91"
+      },
+      {
+        "$ref": "#/texts/92"
+      },
+      {
+        "$ref": "#/texts/93"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/104"
+      },
+      {
+        "$ref": "#/texts/105"
+      },
+      {
+        "$ref": "#/texts/106"
+      },
+      {
+        "$ref": "#/texts/107"
+      },
+      {
+        "$ref": "#/texts/108"
+      },
+      {
+        "$ref": "#/texts/109"
+      },
+      {
+        "$ref": "#/texts/110"
+      },
+      {
+        "$ref": "#/texts/111"
+      },
+      {
+        "$ref": "#/texts/112"
+      },
+      {
+        "$ref": "#/texts/113"
+      },
+      {
+        "$ref": "#/texts/114"
+      },
+      {
+        "$ref": "#/texts/115"
+      },
+      {
+        "$ref": "#/texts/116"
+      },
+      {
+        "$ref": "#/texts/117"
+      },
+      {
+        "$ref": "#/texts/118"
+      },
+      {
+        "$ref": "#/texts/119"
+      },
+      {
+        "$ref": "#/texts/120"
+      },
+      {
+        "$ref": "#/texts/121"
+      },
+      {
+        "$ref": "#/texts/122"
+      },
+      {
+        "$ref": "#/texts/123"
+      },
+      {
+        "$ref": "#/texts/124"
+      },
+      {
+        "$ref": "#/texts/125"
+      },
+      {
+        "$ref": "#/texts/126"
+      },
+      {
+        "$ref": "#/texts/127"
+      },
+      {
+        "$ref": "#/texts/128"
+      },
+      {
+        "$ref": "#/texts/129"
+      },
+      {
+        "$ref": "#/texts/130"
+      },
+      {
+        "$ref": "#/texts/131"
+      },
+      {
+        "$ref": "#/texts/132"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/1"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/11"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        },
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        },
+        {
+          "$ref": "#/texts/99"
+        },
+        {
+          "$ref": "#/texts/100"
+        },
+        {
+          "$ref": "#/texts/101"
+        },
+        {
+          "$ref": "#/texts/102"
+        },
+        {
+          "$ref": "#/texts/103"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 131.04352171875001,
+            "t": 762.9123879821776,
+            "r": 478.99745873475007,
+            "b": 731.431362513791,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION",
+      "text": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 249.22890721875,
+            "t": 727.6945739881183,
+            "r": 360.87672165075,
+            "b": 718.8288016758606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Washington, D.C. 20549",
+      "text": "Washington, D.C. 20549"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 265.34892240625004,
+            "t": 685.4689729821777,
+            "r": 344.80182567025,
+            "b": 672.170314513791,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 254.5952308125,
+            "t": 639.4764229881183,
+            "r": 355.4575345085,
+            "b": 630.6106506758606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT",
+      "text": "CURRENT REPORT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 217.07305446875,
+            "t": 627.3548449881183,
+            "r": 393.03526808475004,
+            "b": 606.3674946758606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+      "text": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 274.98726046875004,
+            "t": 592.3369529881184,
+            "r": 335.15338629275004,
+            "b": 583.4711806758606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "July 21, 2021",
+      "text": "July 21, 2021"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 197.1860905625,
+            "t": 580.2153749881184,
+            "r": 412.9070800185001,
+            "b": 571.3496026758606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Date of Report (date of earliest event reported)",
+      "text": "Date of Report (date of earliest event reported)"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 216.44172228125,
+            "t": 536.1694329762369,
+            "r": 393.57838212125,
+            "b": 518.4378883517213,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "salesforce.com, inc.",
+      "text": "salesforce.com, inc.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 206.99278387500001,
+            "t": 514.2293238653463,
+            "r": 403.07547012900005,
+            "b": 507.02588386163677,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "(Exact name of Registrant as specified in its charter)",
+      "text": "(Exact name of Registrant as specified in its charter)"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 289.50790078125,
+            "t": 471.8038008653462,
+            "r": 332.01288745925,
+            "b": 447.3078796521542,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "001-32224 (Commission File Number)",
+      "text": "001-32224 (Commission File Number)"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 243.77840600000002,
+            "t": 433.4188038653462,
+            "r": 366.39692194300005,
+            "b": 395.4544626521542,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "Salesforce Tower 415 Mission Street, 3rd Fl San Francisco, CA 94105 (Address of principal executive offices)",
+      "text": "Salesforce Tower 415 Mission Street, 3rd Fl San Francisco, CA 94105 (Address of principal executive offices)"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 178.56179103125,
+            "t": 382.2388078653462,
+            "r": 431.56606073125005,
+            "b": 375.03536786163676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Registrant's telephone number, including area code: (415) 901-7000",
+      "text": "Registrant's telephone number, including area code: (415) 901-7000"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 297.52581956250003,
+            "t": 360.6893358653462,
+            "r": 312.58351312250005,
+            "b": 353.4858958616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "N/A",
+      "text": "N/A"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 206.97173946875,
+            "t": 350.3696851168314,
+            "r": 403.2295151827501,
+            "b": 344.2744666521542,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "(Former name or former address, if changed since last report)",
+      "text": "(Former name or former address, if changed since last report)"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 312.8764448653462,
+            "r": 543.8238262340002,
+            "b": 294.8982688616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "Check\nthe\nappropriate\nbox\nbelow\nif\nthe\nForm\n8-K\nfiling\nis\nintended\nto\nsimultaneously\nsatisfy\nthe\nfiling\nobligation\nof\nthe\nregistrant\nunder\nany\nof\nthe following\nprovisions\n(see\nGeneral\nInstruction\nA.2.\nbelow):",
+      "text": "Check\nthe\nappropriate\nbox\nbelow\nif\nthe\nForm\n8-K\nfiling\nis\nintended\nto\nsimultaneously\nsatisfy\nthe\nfiling\nobligation\nof\nthe\nregistrant\nunder\nany\nof\nthe following\nprovisions\n(see\nGeneral\nInstruction\nA.2.\nbelow):"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 285.4200708671875,
+            "r": 366.97943110799997,
+            "b": 278.0627438616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u2610 Written\ncommunications\npursuant\nto\nRule\n425\nunder\nthe\nSecurities\nAct\n(17\nCFR\n230.425)",
+      "text": "\u2610 Written\ncommunications\npursuant\nto\nRule\n425\nunder\nthe\nSecurities\nAct\n(17\nCFR\n230.425)"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 268.58454586718744,
+            "r": 367.45217265,
+            "b": 261.22721886163674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting\nmaterial\npursuant\nto\nRule\n14a-12\nunder\nthe\nExchange\nAct\n(17\nCFR\n240.14a-12)",
+      "text": "\u2610 Soliciting\nmaterial\npursuant\nto\nRule\n14a-12\nunder\nthe\nExchange\nAct\n(17\nCFR\n240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 251.74902086718748,
+            "r": 445.24441972799985,
+            "b": 244.39169386163678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement\ncommunications\npursuant\nto\nRule\n14d-2(b)\nunder\nthe\nExchange\nAct\n(17\nCFR\n240.14d-2(b))",
+      "text": "\u2610 Pre-commencement\ncommunications\npursuant\nto\nRule\n14d-2(b)\nunder\nthe\nExchange\nAct\n(17\nCFR\n240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 234.9134958671874,
+            "r": 443.3972259249999,
+            "b": 227.5561688616367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement\ncommunications\npursuant\nto\nRule\n13e-4(c)\nunder\nthe\nExchange\nAct\n(17\nCFR\n240.13e-4(c))",
+      "text": "\u2610 Pre-commencement\ncommunications\npursuant\nto\nRule\n13e-4(c)\nunder\nthe\nExchange\nAct\n(17\nCFR\n240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 213.21013686534616,
+            "r": 269.04718218299996,
+            "b": 206.00669686163678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "Securities\nregistered\npursuant\nto\nSection\n12(b)\nof\nthe\nExchange\nAct:",
+      "text": "Securities\nregistered\npursuant\nto\nSection\n12(b)\nof\nthe\nExchange\nAct:"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 95.709963625,
+            "t": 182.68785611683143,
+            "r": 151.467202162,
+            "b": 176.59263765215417,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 294.93735759375,
+            "t": 190.76890811683143,
+            "r": 326.56794196375,
+            "b": 176.59263765215417,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Trading Symbol(s)",
+      "text": "Trading Symbol(s)"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 454.0962020625001,
+            "t": 190.76890811683143,
+            "r": 529.8021908825001,
+            "b": 176.59263765215417,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Name of each exchange on which registered",
+      "text": "Name of each exchange on which registered"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 43.07790359375,
+            "t": 172.80487686534616,
+            "r": 204.05515311775,
+            "b": 165.60143686163678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "Common Stock, par value $0.001 per share",
+      "text": "Common Stock, par value $0.001 per share"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 300.34577,
+            "t": 172.80487686534616,
+            "r": 321.23394257800004,
+            "b": 165.60143686163678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "CRM",
+      "text": "CRM"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 432.60986328125,
+            "t": 172.80487686534616,
+            "r": 551.27674479625,
+            "b": 165.60143686163678,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "New York Stock Exchange, Inc.",
+      "text": "New York Stock Exchange, Inc."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 151.25540486534624,
+            "r": 552.5345268689999,
+            "b": 133.2772288616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Indicate\nby\ncheck\nmark\nwhether\nthe\nregistrant\nis\nan\nemerging\ngrowth\ncompany\nas\ndefined\nin\nRule\n405\nof\nthe\nSecurities\nAct\nof\n1933\n(\u00a7230.405\nof\nthis chapter)\nor\nRule\n12b-2\nof\nthe\nSecurities\nExchange\nAct\nof\n1934\n(\u00a7240.12b-2\nof\nthis\nchapter).",
+      "text": "Indicate\nby\ncheck\nmark\nwhether\nthe\nregistrant\nis\nan\nemerging\ngrowth\ncompany\nas\ndefined\nin\nRule\n405\nof\nthe\nSecurities\nAct\nof\n1933\n(\u00a7230.405\nof\nthis chapter)\nor\nRule\n12b-2\nof\nthe\nSecurities\nExchange\nAct\nof\n1934\n(\u00a7240.12b-2\nof\nthis\nchapter)."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 119.08508386718745,
+            "r": 137.10431071874999,
+            "b": 111.72775686163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Emerging\ngrowth\ncompany \u2610",
+      "text": "Emerging\ngrowth\ncompany \u2610"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 30.303949,
+            "t": 97.38172486534609,
+            "r": 579.6296208040002,
+            "b": 79.40354886163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "If\nan\nemerging\ngrowth\ncompany,\nindicate\nby\ncheck\nmark\nif\nthe\nregistrant\nhas\nelected\nnot\nto\nuse\nthe\nextended\ntransition\nperiod\nfor\ncomplying\nwith\nany\nnew\nor revised\nfinancial\naccounting\nstandards\nprovided\npursuant\nto\nSection\n13(a)\nof\nthe\nExchange\nAct. \u2610",
+      "text": "If\nan\nemerging\ngrowth\ncompany,\nindicate\nby\ncheck\nmark\nif\nthe\nregistrant\nhas\nelected\nnot\nto\nuse\nthe\nextended\ntransition\nperiod\nfor\ncomplying\nwith\nany\nnew\nor revised\nfinancial\naccounting\nstandards\nprovided\npursuant\nto\nSection\n13(a)\nof\nthe\nExchange\nAct. \u2610"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 81.31558975,
+            "t": 471.8038008653462,
+            "r": 165.87369761500003,
+            "b": 447.3078796521542,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Delaware (State or other jurisdiction of incorporation)",
+      "text": "Delaware (State or other jurisdiction of incorporation)"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 462.9348526875,
+            "t": 471.8038008653462,
+            "r": 520.9588263105,
+            "b": 447.3078796521542,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "94-3320693 (IRS Employer Identification No.)",
+      "text": "94-3320693 (IRS Employer Identification No.)"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 764.7419358653462,
+            "r": 234.16060727800001,
+            "b": 757.5384958616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "Item 1.01. Entry into a Material Definitive Agreement.",
+      "text": "Item 1.01. Entry into a Material Definitive Agreement.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.853421000000004,
+            "t": 748.5798318653463,
+            "r": 337.26674974599996,
+            "b": 741.3763918616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "The\ninformation\nprovided\nin\nItem\n2.03\nbelow\nis\nincorporated\nby\nreference\nherein.",
+      "text": "The\ninformation\nprovided\nin\nItem\n2.03\nbelow\nis\nincorporated\nby\nreference\nherein."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 721.6429918653463,
+            "r": 259.6186147620001,
+            "b": 714.4395518616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "Item 2.01. Completion of Acquisition or Disposition of Assets.",
+      "text": "Item 2.01. Completion of Acquisition or Disposition of Assets.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 705.4808878653463,
+            "r": 579.7872013180001,
+            "b": 622.8542958616367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1116
+          ]
+        }
+      ],
+      "orig": "On\nJuly\n21,\n2021\n(the\n'Closing\nDate')\nthe\nCompany\ncompleted\nthe\nacquisition\nof\nSlack\nTechnologies,\nInc.\n('Slack'),\npursuant\nto\nthat\ncertain Agreement\nand\nPlan\nof\nMerger,\ndated\nas\nof\nDecember\n1,\n2020\n(the\n'Merger\nAgreement'),\nby\nand\namong\nsalesforce.com,\ninc.\n(the\n'Company'),\nSkyline Strategies\nI\nInc.,\na\nDelaware\ncorporation\nand\nwholly\nowned\nsubsidiary\nof\nthe\nCompany\n('Merger\nSub\nI'),\nSkyline\nStrategies\nII\nLLC,\na\nDelaware\nlimited liability\ncompany\nand\nwholly\nowned\nsubsidiary\nof\nthe\nCompany\n('Merger\nSub\nII'),\nand\nSlack.\nOn\nthe\nClosing\nDate,\npursuant\nto\nthe\nMerger\nAgreement,\nand upon\nthe\nterms\nand\nsubject\nto\nthe\nconditions\ntherein,\nMerger\nSub\nI\nmerged\nwith\nand\ninto\nSlack\n(the\n'First\nMerger'),\nwith\nSlack\nsurviving\nthe\nFirst\nMerger and\ncontinuing\nas\na\nwholly\nowned\nsubsidiary\nof\nthe\nCompany.\nImmediately\nfollowing\nthe\nFirst\nMerger,\nSlack\nmerged\n(such\nsecond\nmerger\ntogether\nwith\nthe First\nMerger,\nthe\n'Mergers')\nwith\nand\ninto\nMerger\nSub\nII,\nwith\nMerger\nSub\nII\ncontinuing\nas\na\nwholly\nowned\nsubsidiary\nof\nthe\nCompany . At\nthe\neffective time\nof\nthe\nSecond\nMerger,\nMerger\nSub\nII\nwas\nrenamed\nSlack\nTechnologies,\nLLC.",
+      "text": "On\nJuly\n21,\n2021\n(the\n'Closing\nDate')\nthe\nCompany\ncompleted\nthe\nacquisition\nof\nSlack\nTechnologies,\nInc.\n('Slack'),\npursuant\nto\nthat\ncertain Agreement\nand\nPlan\nof\nMerger,\ndated\nas\nof\nDecember\n1,\n2020\n(the\n'Merger\nAgreement'),\nby\nand\namong\nsalesforce.com,\ninc.\n(the\n'Company'),\nSkyline Strategies\nI\nInc.,\na\nDelaware\ncorporation\nand\nwholly\nowned\nsubsidiary\nof\nthe\nCompany\n('Merger\nSub\nI'),\nSkyline\nStrategies\nII\nLLC,\na\nDelaware\nlimited liability\ncompany\nand\nwholly\nowned\nsubsidiary\nof\nthe\nCompany\n('Merger\nSub\nII'),\nand\nSlack.\nOn\nthe\nClosing\nDate,\npursuant\nto\nthe\nMerger\nAgreement,\nand upon\nthe\nterms\nand\nsubject\nto\nthe\nconditions\ntherein,\nMerger\nSub\nI\nmerged\nwith\nand\ninto\nSlack\n(the\n'First\nMerger'),\nwith\nSlack\nsurviving\nthe\nFirst\nMerger and\ncontinuing\nas\na\nwholly\nowned\nsubsidiary\nof\nthe\nCompany.\nImmediately\nfollowing\nthe\nFirst\nMerger,\nSlack\nmerged\n(such\nsecond\nmerger\ntogether\nwith\nthe First\nMerger,\nthe\n'Mergers')\nwith\nand\ninto\nMerger\nSub\nII,\nwith\nMerger\nSub\nII\ncontinuing\nas\na\nwholly\nowned\nsubsidiary\nof\nthe\nCompany . At\nthe\neffective time\nof\nthe\nSecond\nMerger,\nMerger\nSub\nII\nwas\nrenamed\nSlack\nTechnologies,\nLLC."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 608.5082638653463,
+            "r": 575.7776526840001,
+            "b": 547.4311438616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            836
+          ]
+        }
+      ],
+      "orig": "Pursuant\nto\nthe\nMerger\nAgreement,\nat\nthe\neffective\ntime\nof\nthe\nFirst\nMerger\n(the\n'First\nEffective\nTime'),\neach\nshare\nof\nClass\nA\ncommon\nstock,\npar value\n0.0001\nper\nshare,\nof\nSlack\nand\neach\nshare\nof\nSlack\nClass\nB\ncommon\nstock,\npar\nvalue\n0.0001\nper\nshare,\nof\nSlack\n(collectively,\nthe\n'Slack\nShares') issued\nand\noutstanding\nimmediately\nprior\nto\nthe\nFirst\nEffective\nTime\n(other\nthan\nSlack\nShares\nowned\ndirectly\nor\nindirectly\nby\nthe\nCompany,\nSlack\nor\nany\nof their\nrespective\nsubsidiaries\nimmediately\nprior\nto\nthe\nFirst\nEffective\nTime\nor\nSlack\nShares\ncovered\nby\nSlack\nrestricted\nshare\nawards)\nwas\nautomatically converted\ninto\nthe\nright\nto\nreceive\n0.0776\nshares\nof\ncommon\nstock,\npar\nvalue\n0.001,\nof\nthe\nCompany\n(the\n'Company\nShares')\nand\n$26.79\nin\ncash,\nwithout interest\nand\nsubject\nto\napplicable\nwithholding\ntaxes\n(the\n'Merger\nConsideration').",
+      "text": "Pursuant\nto\nthe\nMerger\nAgreement,\nat\nthe\neffective\ntime\nof\nthe\nFirst\nMerger\n(the\n'First\nEffective\nTime'),\neach\nshare\nof\nClass\nA\ncommon\nstock,\npar value\n0.0001\nper\nshare,\nof\nSlack\nand\neach\nshare\nof\nSlack\nClass\nB\ncommon\nstock,\npar\nvalue\n0.0001\nper\nshare,\nof\nSlack\n(collectively,\nthe\n'Slack\nShares') issued\nand\noutstanding\nimmediately\nprior\nto\nthe\nFirst\nEffective\nTime\n(other\nthan\nSlack\nShares\nowned\ndirectly\nor\nindirectly\nby\nthe\nCompany,\nSlack\nor\nany\nof their\nrespective\nsubsidiaries\nimmediately\nprior\nto\nthe\nFirst\nEffective\nTime\nor\nSlack\nShares\ncovered\nby\nSlack\nrestricted\nshare\nawards)\nwas\nautomatically converted\ninto\nthe\nright\nto\nreceive\n0.0776\nshares\nof\ncommon\nstock,\npar\nvalue\n0.001,\nof\nthe\nCompany\n(the\n'Company\nShares')\nand\n$26.79\nin\ncash,\nwithout interest\nand\nsubject\nto\napplicable\nwithholding\ntaxes\n(the\n'Merger\nConsideration')."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 533.0851118653462,
+            "r": 550.9809446220003,
+            "b": 504.33219986163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            385
+          ]
+        }
+      ],
+      "orig": "The\nforegoing\ndescriptions\nof\nthe\nMergers\nand\nthe\nMerger\nAgreement\nin\nthis\nItem\n2.01\ndo\nnot\npurport\nto\nbe\ncomplete\nand\nare\nqualified\nin\ntheir entirety\nby\nreference\nto\nthe\nMerger\nAgreement,\na\ncopy\nof\nwhich\nwas\nfiled\nas\nExhibit\n2.1\nto\nSalesforce's\nCurrent\nReport\non\nForm\n8-K,\nfiled\nwith\nthe Securities\nand\nExchange\nCommission\non\nDecember\n1,\n2020,\nand\nis\nincorporated\nherein\nby\nreference.",
+      "text": "The\nforegoing\ndescriptions\nof\nthe\nMergers\nand\nthe\nMerger\nAgreement\nin\nthis\nItem\n2.01\ndo\nnot\npurport\nto\nbe\ncomplete\nand\nare\nqualified\nin\ntheir entirety\nby\nreference\nto\nthe\nMerger\nAgreement,\na\ncopy\nof\nwhich\nwas\nfiled\nas\nExhibit\n2.1\nto\nSalesforce's\nCurrent\nReport\non\nForm\n8-K,\nfiled\nwith\nthe Securities\nand\nExchange\nCommission\non\nDecember\n1,\n2020,\nand\nis\nincorporated\nherein\nby\nreference."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 484.5987998653462,
+            "r": 506.3590590305,
+            "b": 477.3953598616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.",
+      "text": "Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 468.4366958653462,
+            "r": 578.1327742762501,
+            "b": 407.35957586163676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            797
+          ]
+        }
+      ],
+      "orig": "In\nconnection\nwith\nthe\ncompletion\nof\nthe\nMergers,\non\nthe\nClosing\nDate,\nthe\nCompany,\nSlack,\nMerger\nSub\nII\nand\nU.S.\nBank\nNational\nAssociation,\nas trustee\n(the\n'Trustee')\nentered\ninto\nthat\ncertain\nSecond\nSupplemental\nIndenture\n(the\n'Second\nSupplemental\nIndenture')\nto\nthe\nIndenture,\ndated\nas\nof\nApril\n9, 2020\n(the\n'Base\nIndenture'\nand,\ntogether\nwith\nthat\ncertain\nFirst\nSupplemental\nIndenture,\ndated\nas\nof\nFebruary\n10,\n2021\n(the\n'First\nSupplemental Indenture'),\nand\nthe\nSecond\nSupplemental\nIndenture,\nthe\n'Indenture'),\nby\nand\nbetween\nSlack\nand\nthe\nTrustee,\nrelating\nto\nSlack's\n$862.5\nmillion\nin aggregate\nprincipal\namount\nof\n3.25%\nConvertible\nSenior\nNotes\ndue\n2025\n(the\n'Convertible\nNotes'),\npursuant\nto\nwhich\nMerger\nSub\nII\nassumed\nSlack's rights\nand\nobligations\nwith\nrespect\nto\nthe\nConvertible\nNotes.",
+      "text": "In\nconnection\nwith\nthe\ncompletion\nof\nthe\nMergers,\non\nthe\nClosing\nDate,\nthe\nCompany,\nSlack,\nMerger\nSub\nII\nand\nU.S.\nBank\nNational\nAssociation,\nas trustee\n(the\n'Trustee')\nentered\ninto\nthat\ncertain\nSecond\nSupplemental\nIndenture\n(the\n'Second\nSupplemental\nIndenture')\nto\nthe\nIndenture,\ndated\nas\nof\nApril\n9, 2020\n(the\n'Base\nIndenture'\nand,\ntogether\nwith\nthat\ncertain\nFirst\nSupplemental\nIndenture,\ndated\nas\nof\nFebruary\n10,\n2021\n(the\n'First\nSupplemental Indenture'),\nand\nthe\nSecond\nSupplemental\nIndenture,\nthe\n'Indenture'),\nby\nand\nbetween\nSlack\nand\nthe\nTrustee,\nrelating\nto\nSlack's\n$862.5\nmillion\nin aggregate\nprincipal\namount\nof\n3.25%\nConvertible\nSenior\nNotes\ndue\n2025\n(the\n'Convertible\nNotes'),\npursuant\nto\nwhich\nMerger\nSub\nII\nassumed\nSlack's rights\nand\nobligations\nwith\nrespect\nto\nthe\nConvertible\nNotes."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 393.0135438653462,
+            "r": 576.8369439170002,
+            "b": 353.4858958616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            538
+          ]
+        }
+      ],
+      "orig": "As\na\nresult\nof\nthe\nMergers,\nand\npursuant\nto\nthe\nSecond\nSupplemental\nIndenture,\nthe\nConvertible\nNotes\nare\nno\nlonger\nconvertible\ninto\nSlack\nShares. Instead,\nsubject\nto\nthe\nterms\nand\nconditions\nof\nthe\nIndenture,\nthe\nConvertible\nNotes\nwill\nbe\nconvertible\ninto\ncash\nand\nCompany\nShares\nin\nproportion\nto\nthe Merger\nConsideration\npayable\npursuant\nto\nthe\nMerger\nAgreement,\npursuant\nto\nthe\n'Reference\nProperty'\nprovisions\nin\nthe\nIndenture.\nThis\nCurrent\nReport\non Form\n8-K\ndoes\nnot\nconstitute\nan\noffer\nor\nsolicitation\nwith\nrespect\nto\nany\nsecurities.",
+      "text": "As\na\nresult\nof\nthe\nMergers,\nand\npursuant\nto\nthe\nSecond\nSupplemental\nIndenture,\nthe\nConvertible\nNotes\nare\nno\nlonger\nconvertible\ninto\nSlack\nShares. Instead,\nsubject\nto\nthe\nterms\nand\nconditions\nof\nthe\nIndenture,\nthe\nConvertible\nNotes\nwill\nbe\nconvertible\ninto\ncash\nand\nCompany\nShares\nin\nproportion\nto\nthe Merger\nConsideration\npayable\npursuant\nto\nthe\nMerger\nAgreement,\npursuant\nto\nthe\n'Reference\nProperty'\nprovisions\nin\nthe\nIndenture.\nThis\nCurrent\nReport\non Form\n8-K\ndoes\nnot\nconstitute\nan\noffer\nor\nsolicitation\nwith\nrespect\nto\nany\nsecurities."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 339.1398638653462,
+            "r": 566.0076608160002,
+            "b": 310.38695186163676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            412
+          ]
+        }
+      ],
+      "orig": "The\nforegoing\ndescriptions\nof\nthe\nBase\nIndenture,\nthe\nFirst\nSupplemental\nIndenture\nand\nthe\nSecond\nSupplemental\nIndenture\ndo\nnot\npurport\nto\nbe complete\nand\nare\nqualified\nin\ntheir\nentirety\nby\nreference\nto\nthe\nBase\nIndenture,\nthe\nFirst\nSupplemental\nIndenture\nand\nthe\nSecond\nSupplemental\nIndenture, copies\nof\nwhich\nare\nattached\nas\nExhibits\n4.1,\n4.2\nand\n4.3\nhereto,\nrespectively,\nand\nincorporated\nby\nreference\nherein.",
+      "text": "The\nforegoing\ndescriptions\nof\nthe\nBase\nIndenture,\nthe\nFirst\nSupplemental\nIndenture\nand\nthe\nSecond\nSupplemental\nIndenture\ndo\nnot\npurport\nto\nbe complete\nand\nare\nqualified\nin\ntheir\nentirety\nby\nreference\nto\nthe\nBase\nIndenture,\nthe\nFirst\nSupplemental\nIndenture\nand\nthe\nSecond\nSupplemental\nIndenture, copies\nof\nwhich\nare\nattached\nas\nExhibits\n4.1,\n4.2\nand\n4.3\nhereto,\nrespectively,\nand\nincorporated\nby\nreference\nherein."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 290.6535518653462,
+            "r": 167.68789378899996,
+            "b": 283.45011186163674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Item 7.01. Regulation FD Disclosure.",
+      "text": "Item 7.01. Regulation FD Disclosure.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 30.303949,
+            "t": 274.4914478653461,
+            "r": 555.5070071630003,
+            "b": 256.5132718616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            187
+          ]
+        }
+      ],
+      "orig": "On\nJuly\n21,\n2021,\nthe\nCompany\nissued\na\npress\nrelease\nannouncing\nthe\nclosing\nof\nthe\nMergers,\na\ncopy\nof\nwhich\nis\nattached\nas\nExhibit\n99.1\nand\nis incorporated\nin\nthis\nItem\n7.01\nby\nreference.",
+      "text": "On\nJuly\n21,\n2021,\nthe\nCompany\nissued\na\npress\nrelease\nannouncing\nthe\nclosing\nof\nthe\nMergers,\na\ncopy\nof\nwhich\nis\nattached\nas\nExhibit\n99.1\nand\nis incorporated\nin\nthis\nItem\n7.01\nby\nreference."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 302.87109875,
+            "t": 244.8609238653462,
+            "r": 307.24833524999997,
+            "b": 237.6574838616367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "2",
+      "text": "2"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 30.303949,
+            "t": 764.7419358653462,
+            "r": 571.1775138330003,
+            "b": 735.9890238616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            458
+          ]
+        }
+      ],
+      "orig": "The\ninformation\nin\nthis\nItem\n7.01\nis\nfurnished\nand\nshall\nnot\nbe\ndeemed\n'filed'\nfor\npurposes\nof\nSection\n18\nof\nthe\nSecurities\nExchange\nAct\nof\n1934,\nas amended\n(the\n'Exchange\nAct'),\nor\notherwise\nsubject\nto\nthe\nliabilities\nof\nthat\nSection.\nSuch\ninformation\nshall\nnot\nbe\ndeemed\nincorporated\nby\nreference\ninto any\nfiling\nunder\nthe\nSecurities\nAct\nof\n1933,\nas\namended,\nor\nthe\nExchange\nAct,\nexcept\nas\nshall\nbe\nexpressly\nset\nforth\nby\nspecific\nreference\nin\nsuch\nfiling.",
+      "text": "The\ninformation\nin\nthis\nItem\n7.01\nis\nfurnished\nand\nshall\nnot\nbe\ndeemed\n'filed'\nfor\npurposes\nof\nSection\n18\nof\nthe\nSecurities\nExchange\nAct\nof\n1934,\nas amended\n(the\n'Exchange\nAct'),\nor\notherwise\nsubject\nto\nthe\nliabilities\nof\nthat\nSection.\nSuch\ninformation\nshall\nnot\nbe\ndeemed\nincorporated\nby\nreference\ninto any\nfiling\nunder\nthe\nSecurities\nAct\nof\n1933,\nas\namended,\nor\nthe\nExchange\nAct,\nexcept\nas\nshall\nbe\nexpressly\nset\nforth\nby\nspecific\nreference\nin\nsuch\nfiling."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 30.303949,
+            "t": 716.2556238653463,
+            "r": 195.67594397000002,
+            "b": 709.0521838616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "Item 9.01 Financial Statements and Exhibits",
+      "text": "Item 9.01 Financial Statements and Exhibits",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 30.303949,
+            "t": 700.0935198653463,
+            "r": 71.39744526199999,
+            "b": 692.8900798616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits",
+      "text": "(d) Exhibits"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/tables/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 30.303949,
+            "t": 500.7609038653462,
+            "r": 577.393863084,
+            "b": 472.00799186163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            313
+          ]
+        }
+      ],
+      "orig": "* Certain\nexhibits\nand\nschedules\nhave\nbeen\nomitted\npursuant\nto\nItem\n601(b)(2)\nof\nRegulation\nS-K,\nand\nSlack\nagrees\nto\nfurnish\nsupplementally\nto\nthe\nSEC\na copy\nof\nany\nomitted\nexhibits\nor\nschedules\nupon\nrequest;\nprovided\nthat\nthe\nCompany\nmay\nrequest\nconfidential\ntreatment\npursuant\nto\nRule\n24b-2\nof\nthe Exchange\nAct.",
+      "text": "* Certain\nexhibits\nand\nschedules\nhave\nbeen\nomitted\npursuant\nto\nItem\n601(b)(2)\nof\nRegulation\nS-K,\nand\nSlack\nagrees\nto\nfurnish\nsupplementally\nto\nthe\nSEC\na copy\nof\nany\nomitted\nexhibits\nor\nschedules\nupon\nrequest;\nprovided\nthat\nthe\nCompany\nmay\nrequest\nconfidential\ntreatment\npursuant\nto\nRule\n24b-2\nof\nthe Exchange\nAct."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 302.87109875,
+            "t": 460.3556438653462,
+            "r": 307.24833524999997,
+            "b": 453.1522038616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "3",
+      "text": "3"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 30.303949,
+            "t": 686.6250998653463,
+            "r": 98.877736009,
+            "b": 679.4216598616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Date:\nJuly\n21,\n2021",
+      "text": "Date:\nJuly\n21,\n2021"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 279.06987528125,
+            "t": 764.7419358653462,
+            "r": 331.04518148225003,
+            "b": 757.5384958616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "SIGNATURE",
+      "text": "SIGNATURE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 30.303949,
+            "t": 743.1924638653463,
+            "r": 552.2153253150002,
+            "b": 725.2142878616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "Pursuant\nto\nthe\nrequirements\nof\nthe\nSecurities\nExchange\nAct\nof\n1934,\nthe\nregistrant\nhas\nduly\ncaused\nthis\nreport\nto\nbe\nsigned\non\nits\nbehalf\nby\nthe undersigned\nhereunto\nduly\nauthorized.",
+      "text": "Pursuant\nto\nthe\nrequirements\nof\nthe\nSecurities\nExchange\nAct\nof\n1934,\nthe\nregistrant\nhas\nduly\ncaused\nthis\nreport\nto\nbe\nsigned\non\nits\nbehalf\nby\nthe undersigned\nhereunto\nduly\nauthorized."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 290.244455,
+            "t": 709.5214138653463,
+            "r": 362.20622306,
+            "b": 702.3179738616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "salesforce.com, inc.",
+      "text": "salesforce.com, inc.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 290.244455,
+            "t": 687.9719418653463,
+            "r": 369.170743042,
+            "b": 679.4216598616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "By: \n /s/\nAmy\nWeaver",
+      "text": "By: \n /s/\nAmy\nWeaver"
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 311.79392700000005,
+            "t": 675.8503638653463,
+            "r": 443.19856673000004,
+            "b": 657.8721878616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Amy\nWeaver President\nand\nChief\nFinancial\nOfficer",
+      "text": "Amy\nWeaver President\nand\nChief\nFinancial\nOfficer"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 538.9472480625001,
+            "t": 772.1495668653463,
+            "r": 579.7255832965001,
+            "b": 764.9461268616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Exhibit 4.3",
+      "text": "Exhibit 4.3"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 222.46042246875,
+            "t": 739.8253588653463,
+            "r": 387.5872921947499,
+            "b": 732.6219188616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "SECOND SUPPLEMENTAL INDENTURE",
+      "text": "SECOND SUPPLEMENTAL INDENTURE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 30.303949,
+            "t": 723.6632548653463,
+            "r": 570.2855677185,
+            "b": 684.1356068616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            502
+          ]
+        }
+      ],
+      "orig": "SECOND SUPPLEMENTAL INDENTURE dated\nas\nof\nJuly\n21,\n2021\n(this\n' Second Supplemental Indenture '),\namong\nSLACK TECHNOLOGIES,\nINC.,\na\nDelaware\ncorporation\n(the\n' Company '),\nSALESFORCE.COM,\nINC.,\na\nDelaware\ncorporation\n(' Parent '),\nSKYLINE STRATEGIES\nII\nLLC\n(to\nbe\nrenamed\nas\nSLACK\nTECHNOLOGIES,\nLLC)\n(the\n' Successor '),\na\nDelaware\nlimited\nliability\ncompany\nand\na\nwholly\nowned subsidiary\nof\nParent,\nand\nU.S.\nBANK\nNATIONAL\nASSOCIATION,\nas\ntrustee\nunder\nthe\nIndenture\nreferred\nto\nbelow\n(the\n' Trustee ').",
+      "text": "SECOND SUPPLEMENTAL INDENTURE dated\nas\nof\nJuly\n21,\n2021\n(this\n' Second Supplemental Indenture '),\namong\nSLACK TECHNOLOGIES,\nINC.,\na\nDelaware\ncorporation\n(the\n' Company '),\nSALESFORCE.COM,\nINC.,\na\nDelaware\ncorporation\n(' Parent '),\nSKYLINE STRATEGIES\nII\nLLC\n(to\nbe\nrenamed\nas\nSLACK\nTECHNOLOGIES,\nLLC)\n(the\n' Successor '),\na\nDelaware\nlimited\nliability\ncompany\nand\na\nwholly\nowned subsidiary\nof\nParent,\nand\nU.S.\nBANK\nNATIONAL\nASSOCIATION,\nas\ntrustee\nunder\nthe\nIndenture\nreferred\nto\nbelow\n(the\n' Trustee ')."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 266.52740915625003,
+            "t": 669.7895748653463,
+            "r": 343.61054392125004,
+            "b": 662.5861348616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "W\nI\nT\nN\nE\nS\nS\nE\nT\nH:",
+      "text": "W\nI\nT\nN\nE\nS\nS\nE\nT\nH:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 30.303949,
+            "t": 648.2401028653463,
+            "r": 566.8655991700001,
+            "b": 630.2619268616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            219
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nthe\nCompany\nand\nthe\nTrustee\nare\nparties\nto\nan\nIndenture,\ndated\nas\nof\nApril\n9,\n2020\n(the\n' Original Indenture '),\npursuant\nto\nwhich\nthe Company\nissued\nits\n0.50%\nConvertible\nSenior\nNotes\ndue\n2025\n(the\n' Notes ');",
+      "text": "WHEREAS,\nthe\nCompany\nand\nthe\nTrustee\nare\nparties\nto\nan\nIndenture,\ndated\nas\nof\nApril\n9,\n2020\n(the\n' Original Indenture '),\npursuant\nto\nwhich\nthe Company\nissued\nits\n0.50%\nConvertible\nSenior\nNotes\ndue\n2025\n(the\n' Notes ');"
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 30.303949,
+            "t": 615.9158948653463,
+            "r": 575.4800006020001,
+            "b": 576.3882468616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            565
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nthe\nCompany\nand\nthe\nTrustee\nare\nparties\nto\nthe\nFirst\nSupplemental\nIndenture,\ndated\nas\nof\nFebruary\n10,\n2021\n(the\n' First Supplemental Indenture '),\nwhich,\nsubject\nto\ncertain\nconditions\nset\nforth\ntherein,\namended\nthe\nOriginal\nIndenture\nto\nremove\nthe\nrequirement\nthat\nthe\nsuccessor\nin\nany merger\nof\nthe\nCompany\nwith\nor\ninto\nanother\nperson\nbe\na\ncorporation\nand\nto\nmake\ncertain\nother\nconforming\nchanges\n(the\nOriginal\nIndenture,\nas\nso\namended, the\n' Indenture '\nand\nthe\nIndenture\nas\namended\nby\nthis\nSecond\nSupplemental\nIndenture,\nthe\n' Supplemented Indenture ');",
+      "text": "WHEREAS,\nthe\nCompany\nand\nthe\nTrustee\nare\nparties\nto\nthe\nFirst\nSupplemental\nIndenture,\ndated\nas\nof\nFebruary\n10,\n2021\n(the\n' First Supplemental Indenture '),\nwhich,\nsubject\nto\ncertain\nconditions\nset\nforth\ntherein,\namended\nthe\nOriginal\nIndenture\nto\nremove\nthe\nrequirement\nthat\nthe\nsuccessor\nin\nany merger\nof\nthe\nCompany\nwith\nor\ninto\nanother\nperson\nbe\na\ncorporation\nand\nto\nmake\ncertain\nother\nconforming\nchanges\n(the\nOriginal\nIndenture,\nas\nso\namended, the\n' Indenture '\nand\nthe\nIndenture\nas\namended\nby\nthis\nSecond\nSupplemental\nIndenture,\nthe\n' Supplemented Indenture ');"
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 30.303949,
+            "t": 562.0422148653463,
+            "r": 569.4616371250005,
+            "b": 533.2893028616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            322
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nthe\nCompany\nentered\ninto\nAgreement\nand\nPlan\nof\nMerger,\ndated\nas\nof\nDecember\n1,\n2020\n(as\nit\nmay\nbe\namended\nfrom\ntime\nto\ntime,\nthe ' Merger Agreement '),\nby\nand\namong\nthe\nCompany,\nParent,\nSkyline\nStrategies\nI\nInc.,\na\nDelaware\ncorporation\nand\na\nwholly\nowned\nsubsidiary\nof\nParent (' Merger Sub I ')\nand\nthe\nSuccessor;",
+      "text": "WHEREAS,\nthe\nCompany\nentered\ninto\nAgreement\nand\nPlan\nof\nMerger,\ndated\nas\nof\nDecember\n1,\n2020\n(as\nit\nmay\nbe\namended\nfrom\ntime\nto\ntime,\nthe ' Merger Agreement '),\nby\nand\namong\nthe\nCompany,\nParent,\nSkyline\nStrategies\nI\nInc.,\na\nDelaware\ncorporation\nand\na\nwholly\nowned\nsubsidiary\nof\nParent (' Merger Sub I ')\nand\nthe\nSuccessor;"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 30.303949,
+            "t": 518.9432708653463,
+            "r": 578.1198109220002,
+            "b": 479.4156228616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            518
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\npursuant\nto\nthe\nMerger\nAgreement\nand\nsubject\nto\nthe\nterms\nand\nconditions\ntherein,\nMerger\nSub\nI\nmerged\nwith\nand\ninto\nthe\nCompany\n(the ' First Merger '),\nwith\nthe\nCompany\nsurviving\nsuch\nmerger\nas\na\nwholly\nowned\nsubsidiary\nof\nParent\n(the\n' Surviving Corporation '),\nand\nimmediately thereafter,\nthe\nSurviving\nCorporation\nmerged\nwith\nand\ninto\nthe\nSuccessor,\nwith\nthe\nSuccessor\nsurviving\nsuch\nmerger\nas\na\nwholly\nowned\nsubsidiary\nof\nParent (the\n' Second Merger '\nand\ntogether\nwith\nthe\nFirst\nMerger,\nthe\n' Mergers ');",
+      "text": "WHEREAS,\npursuant\nto\nthe\nMerger\nAgreement\nand\nsubject\nto\nthe\nterms\nand\nconditions\ntherein,\nMerger\nSub\nI\nmerged\nwith\nand\ninto\nthe\nCompany\n(the ' First Merger '),\nwith\nthe\nCompany\nsurviving\nsuch\nmerger\nas\na\nwholly\nowned\nsubsidiary\nof\nParent\n(the\n' Surviving Corporation '),\nand\nimmediately thereafter,\nthe\nSurviving\nCorporation\nmerged\nwith\nand\ninto\nthe\nSuccessor,\nwith\nthe\nSuccessor\nsurviving\nsuch\nmerger\nas\na\nwholly\nowned\nsubsidiary\nof\nParent (the\n' Second Merger '\nand\ntogether\nwith\nthe\nFirst\nMerger,\nthe\n' Mergers ');"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 30.303949,
+            "t": 465.0695908653462,
+            "r": 572.8933905410004,
+            "b": 447.0914148616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            264
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nupon\ncompletion\nof\nthe\nFirst\nMerger\nand\nimmediately\nprior\nto\nthe\nSecond\nMerger,\nthe\nconditions\nto\neffectiveness\nof\nthe\namendments\nto the\nOriginal\nIndenture\nset\nforth\nin\nthe\nFirst\nSupplemental\nIndenture\nwere\nsatisfied,\nand\nsuch\namendments\nbecame\noperative.",
+      "text": "WHEREAS,\nupon\ncompletion\nof\nthe\nFirst\nMerger\nand\nimmediately\nprior\nto\nthe\nSecond\nMerger,\nthe\nconditions\nto\neffectiveness\nof\nthe\namendments\nto the\nOriginal\nIndenture\nset\nforth\nin\nthe\nFirst\nSupplemental\nIndenture\nwere\nsatisfied,\nand\nsuch\namendments\nbecame\noperative."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 30.303949,
+            "t": 432.7453828653462,
+            "r": 578.7804369230003,
+            "b": 339.3440548616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1299
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\npursuant\nto\nthe\nMerger\nAgreement\nand\nsubject\nto\nthe\nterms\nand\nconditions\ntherein,\n(A)\nat\nthe\neffective\ntime\nof\nthe\nFirst\nMerger,\neach share\nof\nClass\nA\ncommon\nstock,\npar\nvalue\n$0.0001\nper\nshare,\nof\nthe\nCompany\n(' Class A Common Stock ')\nand\neach\nshare\nof\nClass\nB\ncommon\nstock,\npar value\n$0.0001\nper\nshare,\nof\nthe\nCompany\n(' Class B Common Stock ';\nthe\n' Company Common Stock '\nshall\nmean\nthe\nClass\nA\nCommon\nStock\nand Class\nB\nCommon\nStock,\neither\ncollectively\nor\nindividually\nas\nthe\ncontext\nmay\nrequire)\nissued\nand\noutstanding\nimmediately\nprior\nto\nthe\neffective\ntime\nof\nthe First\nMerger\n(other\nthan\n(i)\nshares\nof\nCompany\nCommon\nStock\nowned\nby\nstockholders\nthat\nhave\nproperly\nperfected\ntheir\nrights\nof\nappraisal\nwithin\nthe meaning\nof\nSection\n262\nof\nthe\nGeneral\nCorporation\nLaw\nof\nthe\nState\nof\nDelaware,\n(ii)\nshares\nof\nCompany\nCommon\nStock\nowned\nor\nheld\nin\ntreasury\nby\nthe Company,\nor\nowned\nby\nParent,\nany\ndirect\nor\nindirect\nwholly\nowned\nsubsidiaries\nof\nParent\nor\nof\nthe\nCompany\nand\n(iii)\nshares\nof\nCompany\nCommon\nStock granted\nunder\nany\nCompany\nequity\nplan)\nwas\nconverted\ninto\n(a)\n0.0776\nfully\npaid\nand\nnonassessable\nshares\nof\ncommon\nstock,\npar\nvalue\n$0.001\nper\nshare,\nof Parent\n(' Parent Common Stock ',\nand\nsuch\nParent\nCommon\nStock\nreceived,\nthe\n' Stock Consideration ')\nand\n(b)\nthe\nright\nto",
+      "text": "WHEREAS,\npursuant\nto\nthe\nMerger\nAgreement\nand\nsubject\nto\nthe\nterms\nand\nconditions\ntherein,\n(A)\nat\nthe\neffective\ntime\nof\nthe\nFirst\nMerger,\neach share\nof\nClass\nA\ncommon\nstock,\npar\nvalue\n$0.0001\nper\nshare,\nof\nthe\nCompany\n(' Class A Common Stock ')\nand\neach\nshare\nof\nClass\nB\ncommon\nstock,\npar value\n$0.0001\nper\nshare,\nof\nthe\nCompany\n(' Class B Common Stock ';\nthe\n' Company Common Stock '\nshall\nmean\nthe\nClass\nA\nCommon\nStock\nand Class\nB\nCommon\nStock,\neither\ncollectively\nor\nindividually\nas\nthe\ncontext\nmay\nrequire)\nissued\nand\noutstanding\nimmediately\nprior\nto\nthe\neffective\ntime\nof\nthe First\nMerger\n(other\nthan\n(i)\nshares\nof\nCompany\nCommon\nStock\nowned\nby\nstockholders\nthat\nhave\nproperly\nperfected\ntheir\nrights\nof\nappraisal\nwithin\nthe meaning\nof\nSection\n262\nof\nthe\nGeneral\nCorporation\nLaw\nof\nthe\nState\nof\nDelaware,\n(ii)\nshares\nof\nCompany\nCommon\nStock\nowned\nor\nheld\nin\ntreasury\nby\nthe Company,\nor\nowned\nby\nParent,\nany\ndirect\nor\nindirect\nwholly\nowned\nsubsidiaries\nof\nParent\nor\nof\nthe\nCompany\nand\n(iii)\nshares\nof\nCompany\nCommon\nStock granted\nunder\nany\nCompany\nequity\nplan)\nwas\nconverted\ninto\n(a)\n0.0776\nfully\npaid\nand\nnonassessable\nshares\nof\ncommon\nstock,\npar\nvalue\n$0.001\nper\nshare,\nof Parent\n(' Parent Common Stock ',\nand\nsuch\nParent\nCommon\nStock\nreceived,\nthe\n' Stock Consideration ')\nand\n(b)\nthe\nright\nto"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 766.0887778653463,
+            "r": 575.2895908142501,
+            "b": 726.5611298616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            513
+          ]
+        }
+      ],
+      "orig": "receive\n$26.79\nin\ncash,\nwithout\ninterest\n(the\n' Cash Consideration '\nand,\ntogether\nwith\nthe\nStock\nConsideration,\na\n' Parent Reference Property Unit ')\nand (B)\nat\nthe\neffective\ntime\nof\nthe\nSecond\nMerger\n(the\n' Effective Time '),\nby\nvirtue\nof\nthe\nSecond\nMerger\nand\nwithout\nany\naction\non\nthe\npart\nof\nthe\nholder thereof,\neach\nshare\nof\ncommon\nstock,\npar\nvalue\n$0.0001\nper\nshare,\nof\nthe\nSurviving\nCorporation,\nissued\nand\noutstanding\nimmediately\nprior\nto\nthe\nEffective Time\nwas\ncancelled\nand\nretired\nand\nceased\nto\nexist;",
+      "text": "receive\n$26.79\nin\ncash,\nwithout\ninterest\n(the\n' Cash Consideration '\nand,\ntogether\nwith\nthe\nStock\nConsideration,\na\n' Parent Reference Property Unit ')\nand (B)\nat\nthe\neffective\ntime\nof\nthe\nSecond\nMerger\n(the\n' Effective Time '),\nby\nvirtue\nof\nthe\nSecond\nMerger\nand\nwithout\nany\naction\non\nthe\npart\nof\nthe\nholder thereof,\neach\nshare\nof\ncommon\nstock,\npar\nvalue\n$0.0001\nper\nshare,\nof\nthe\nSurviving\nCorporation,\nissued\nand\noutstanding\nimmediately\nprior\nto\nthe\nEffective Time\nwas\ncancelled\nand\nretired\nand\nceased\nto\nexist;"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 712.2150978653463,
+            "r": 557.9407506570002,
+            "b": 694.2369218616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            155
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nthe\nFirst\nMerger\nand/or\nSecond\nMerger,\nas\napplicable,\nconstitute\na\nCommon\nStock\nChange\nEvent,\nFundamental\nChange\nand\nMakeWhole\nFundamental\nChange;",
+      "text": "WHEREAS,\nthe\nFirst\nMerger\nand/or\nSecond\nMerger,\nas\napplicable,\nconstitute\na\nCommon\nStock\nChange\nEvent,\nFundamental\nChange\nand\nMakeWhole\nFundamental\nChange;"
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 679.8908898653463,
+            "r": 577.8659312050003,
+            "b": 618.8137698616367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            841
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nSection\n14.07(a)\nof\nthe\nIndenture\nprovides\nthat\n(i)\nupon\nthe\noccurrence\nof\nany\nCommon\nStock\nChange\nEvent,\nthe\nconsideration\ndue\nupon conversion\nof\nany\nNote,\nand\nthe\nconditions\nto\nany\nsuch\nconversion,\nwill\nbe\ndetermined\nin\nthe\nsame\nmanner\nas\nif\neach\nreference\nto\nany\nnumber\nof\nshares\nof Company\nCommon\nStock\nin\nthe\nprovisions\ndescribed\nin\nSection\n14.02\nof\nthe\nIndenture\n(or\nin\nany\nrelated\ndefinitions)\nwere\ninstead\na\nreference\nto\nthe\nsame number\nof\nParent\nReference\nProperty\nUnits,\nand\n(ii)\nin\ncertain\ncircumstances,\na\nsupplemental\nindenture\npursuant\nto\nSection\n14.07(a)\nshall\nbe\nexecuted\nby\nan entity\nwhose\nsecurities\ncompose\nthe\nReference\nProperty\nand\nshall\ncontain\nsuch\nadditional\nprovisions\nto\nprotect\nthe\ninterests\nof\nthe\nHolders\nas\nthe\nCompany shall\nin\ngood\nfaith\nreasonably\nconsider\nnecessary\nin\naccordance\nwith\nthe\nIndenture;",
+      "text": "WHEREAS,\nSection\n14.07(a)\nof\nthe\nIndenture\nprovides\nthat\n(i)\nupon\nthe\noccurrence\nof\nany\nCommon\nStock\nChange\nEvent,\nthe\nconsideration\ndue\nupon conversion\nof\nany\nNote,\nand\nthe\nconditions\nto\nany\nsuch\nconversion,\nwill\nbe\ndetermined\nin\nthe\nsame\nmanner\nas\nif\neach\nreference\nto\nany\nnumber\nof\nshares\nof Company\nCommon\nStock\nin\nthe\nprovisions\ndescribed\nin\nSection\n14.02\nof\nthe\nIndenture\n(or\nin\nany\nrelated\ndefinitions)\nwere\ninstead\na\nreference\nto\nthe\nsame number\nof\nParent\nReference\nProperty\nUnits,\nand\n(ii)\nin\ncertain\ncircumstances,\na\nsupplemental\nindenture\npursuant\nto\nSection\n14.07(a)\nshall\nbe\nexecuted\nby\nan entity\nwhose\nsecurities\ncompose\nthe\nReference\nProperty\nand\nshall\ncontain\nsuch\nadditional\nprovisions\nto\nprotect\nthe\ninterests\nof\nthe\nHolders\nas\nthe\nCompany shall\nin\ngood\nfaith\nreasonably\nconsider\nnecessary\nin\naccordance\nwith\nthe\nIndenture;"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 604.4677378653463,
+            "r": 561.8364911420003,
+            "b": 586.4895618616367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            221
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nSection\n11.01(a)\nof\nthe\nIndenture\nprovides\nthat\na\nSuccessor\nCompany\n(if\nnot\nthe\nCompany)\nshall\nexpressly\nassume,\nby\nsupplemental indenture,\nall\nof\nthe\nobligations\nof\nthe\nCompany\nunder\nthe\nNotes\nand\nthe\nIndenture;",
+      "text": "WHEREAS,\nSection\n11.01(a)\nof\nthe\nIndenture\nprovides\nthat\na\nSuccessor\nCompany\n(if\nnot\nthe\nCompany)\nshall\nexpressly\nassume,\nby\nsupplemental indenture,\nall\nof\nthe\nobligations\nof\nthe\nCompany\nunder\nthe\nNotes\nand\nthe\nIndenture;"
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 572.1435298653463,
+            "r": 577.7474091090002,
+            "b": 532.6158818616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            455
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\npursuant\nto\nSection\n10.01\nof\nthe\nIndenture,\nthe\nCompany\nand\nthe\nTrustee\nmay\nenter\ninto\nindentures\nsupplemental\nto\nthe\nIndenture, among\nother\nthings,\n(i)\nin\nconnection\nwith\na\nCommon\nStock\nChange\nEvent\npursuant\nto,\nand\nin\naccordance\nwith,\nthe\nprovisions\ndescribed\nin\nSection\n14.07\nof the\nIndenture,\nor\n(ii)\nto\nprovide\nfor\nthe\nassumption\nby\na\nSuccessor\nCompany\nof\nthe\nobligations\nof\nthe\nCompany\nunder\nthe\nIndenture\npursuant\nto\nArticle\n11 thereunder;",
+      "text": "WHEREAS,\npursuant\nto\nSection\n10.01\nof\nthe\nIndenture,\nthe\nCompany\nand\nthe\nTrustee\nmay\nenter\ninto\nindentures\nsupplemental\nto\nthe\nIndenture, among\nother\nthings,\n(i)\nin\nconnection\nwith\na\nCommon\nStock\nChange\nEvent\npursuant\nto,\nand\nin\naccordance\nwith,\nthe\nprovisions\ndescribed\nin\nSection\n14.07\nof the\nIndenture,\nor\n(ii)\nto\nprovide\nfor\nthe\nassumption\nby\na\nSuccessor\nCompany\nof\nthe\nobligations\nof\nthe\nCompany\nunder\nthe\nIndenture\npursuant\nto\nArticle\n11 thereunder;"
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 518.2698498653463,
+            "r": 569.9343786670003,
+            "b": 500.29167386163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nin\nconnection\nwith\nthe\nexecution\nand\ndelivery\nof\nthis\nSecond\nSupplemental\nIndenture,\nthe\nTrustee\nhas\nreceived\nan\nOfficer's\nCertificate and\nan\nOpinion\nof\nCounsel\nas\ncontemplated\nby\nSections\n10.05,\n14.07(b)\nand\n17.05\nof\nthe\nIndenture;",
+      "text": "WHEREAS,\nin\nconnection\nwith\nthe\nexecution\nand\ndelivery\nof\nthis\nSecond\nSupplemental\nIndenture,\nthe\nTrustee\nhas\nreceived\nan\nOfficer's\nCertificate and\nan\nOpinion\nof\nCounsel\nas\ncontemplated\nby\nSections\n10.05,\n14.07(b)\nand\n17.05\nof\nthe\nIndenture;"
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 485.9456418653462,
+            "r": 564.7995435420004,
+            "b": 457.1927298616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            353
+          ]
+        }
+      ],
+      "orig": "WHEREAS,\nthe\nCompany\nand\nthe\nSuccessor\nhave\nrequested\nand\nhereby\nrequest\nthat\nthe\nTrustee\nexecute\nand\ndeliver\nthis\nSecond\nSupplemental Indenture\nand\nhave\nsatisfied\nall\nrequirements\nnecessary\nto\nmake\nthis\nSecond\nSupplemental\nIndenture\na\nvalid\nand\nbinding\ninstrument,\nenforceable\nagainst each\nof\nthe\nCompany\nand\nthe\nSuccessor\nin\naccordance\nwith\nits\nterms.",
+      "text": "WHEREAS,\nthe\nCompany\nand\nthe\nSuccessor\nhave\nrequested\nand\nhereby\nrequest\nthat\nthe\nTrustee\nexecute\nand\ndeliver\nthis\nSecond\nSupplemental Indenture\nand\nhave\nsatisfied\nall\nrequirements\nnecessary\nto\nmake\nthis\nSecond\nSupplemental\nIndenture\na\nvalid\nand\nbinding\ninstrument,\nenforceable\nagainst each\nof\nthe\nCompany\nand\nthe\nSuccessor\nin\naccordance\nwith\nits\nterms."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 442.8466978653462,
+            "r": 573.4711857590004,
+            "b": 424.8685218616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "NOW,\nTHEREFORE,\nin\nconsideration\nof\nthe\nforegoing\nand\nfor\nother\ngood\nand\nvaluable\nconsideration,\nthe\nreceipt\nof\nwhich\nis\nhereby\nacknowledged, the\nCompany,\nParent,\nthe\nSuccessor\nand\nthe\nTrustee\nmutually\ncovenant\nand\nagree\nfor\nthe\nequal\nand\nratable\nbenefit\nof\nthe\nHolders\nas\nfollows:",
+      "text": "NOW,\nTHEREFORE,\nin\nconsideration\nof\nthe\nforegoing\nand\nfor\nother\ngood\nand\nvaluable\nconsideration,\nthe\nreceipt\nof\nwhich\nis\nhereby\nacknowledged, the\nCompany,\nParent,\nthe\nSuccessor\nand\nthe\nTrustee\nmutually\ncovenant\nand\nagree\nfor\nthe\nequal\nand\nratable\nbenefit\nof\nthe\nHolders\nas\nfollows:"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 271.5149334375,
+            "t": 410.5132829881184,
+            "r": 338.5445660935,
+            "b": 389.52593267586064,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "ARTICLE\nI DEFINITIONS",
+      "text": "ARTICLE\nI DEFINITIONS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 30.303949,
+            "t": 375.5045978653462,
+            "r": 563.7314978360001,
+            "b": 335.97694986163674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            475
+          ]
+        }
+      ],
+      "orig": "Section\n1.01\nDefinitions\nin\nthis\nSecond\nSupplemental\nIndenture.\nA\nterm\ndefined\nin\nthe\nIndenture\nhas\nthe\nsame\nmeaning\nwhen\nused\nin\nthis\nSecond Supplemental\nIndenture\nunless\nsuch\nterm\nis\notherwise\ndefined\nherein\nor\namended\nor\nsupplemented\npursuant\nto\nthis\nSecond\nSupplemental\nIndenture.\nThe words\n'herein,'\n'hereof,'\n'hereunder,'\nand\nwords\nof\nsimilar\nimport\nrefer\nto\nthis\nSecond\nSupplemental\nIndenture\nas\na\nwhole\nand\nnot\nto\nany\nparticular Article,\nSection\nor\nother\nsubdivision.",
+      "text": "Section\n1.01\nDefinitions\nin\nthis\nSecond\nSupplemental\nIndenture.\nA\nterm\ndefined\nin\nthe\nIndenture\nhas\nthe\nsame\nmeaning\nwhen\nused\nin\nthis\nSecond Supplemental\nIndenture\nunless\nsuch\nterm\nis\notherwise\ndefined\nherein\nor\namended\nor\nsupplemented\npursuant\nto\nthis\nSecond\nSupplemental\nIndenture.\nThe words\n'herein,'\n'hereof,'\n'hereunder,'\nand\nwords\nof\nsimilar\nimport\nrefer\nto\nthis\nSecond\nSupplemental\nIndenture\nas\na\nwhole\nand\nnot\nto\nany\nparticular Article,\nSection\nor\nother\nsubdivision."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 190.47292496875002,
+            "t": 766.0795709881183,
+            "r": 419.4360649687501,
+            "b": 745.0922206758606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "ARTICLE\nII EFFECT\nOF\nMERGER\nON\nCONVERSION\nRIGHT",
+      "text": "ARTICLE\nII EFFECT\nOF\nMERGER\nON\nCONVERSION\nRIGHT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 30.303949,
+            "t": 731.0708858653463,
+            "r": 575.1735940470005,
+            "b": 702.3179738616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            386
+          ]
+        }
+      ],
+      "orig": "Section\n2.01\nParent\nto\nProvide\nParent\nCommon\nStock.\nParent\nhereby\nirrevocably\nand\nunconditionally\nagrees\nto\nbe\nbound\nby\nthe\nterms\nof\nthe Supplemented\nIndenture\napplicable\nto\nit\nand\nto\nissue\nshares\nof\nParent\nCommon\nStock\nas\nnecessary\nto\nsatisfy\nthe\nSuccessor's\nobligations\nwith\nrespect\nto\nany Notes\nvalidly\nsurrendered\nfor\nconversion\npursuant\nto\nArticle\n14\nof\nthe\nSupplemented\nIndenture.",
+      "text": "Section\n2.01\nParent\nto\nProvide\nParent\nCommon\nStock.\nParent\nhereby\nirrevocably\nand\nunconditionally\nagrees\nto\nbe\nbound\nby\nthe\nterms\nof\nthe Supplemented\nIndenture\napplicable\nto\nit\nand\nto\nissue\nshares\nof\nParent\nCommon\nStock\nas\nnecessary\nto\nsatisfy\nthe\nSuccessor's\nobligations\nwith\nrespect\nto\nany Notes\nvalidly\nsurrendered\nfor\nconversion\npursuant\nto\nArticle\n14\nof\nthe\nSupplemented\nIndenture."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 51.853421000000004,
+            "t": 687.9719418653463,
+            "r": 162.06297653125,
+            "b": 680.7685018616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Section\n2.02\nConversion\nRight.",
+      "text": "Section\n2.02\nConversion\nRight."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 30.303949,
+            "t": 666.4224698653462,
+            "r": 573.4402083930001,
+            "b": 637.6695578616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            362
+          ]
+        }
+      ],
+      "orig": "(a)\nThe\nCompany\nand\nthe\nSuccessor\nexpressly\nagree\nthat,\nin\naccordance\nwith\nSection\n14.07\nof\nthe\nIndenture,\nat\nand\nafter\nthe\nEffective\nTime,\nthe Holder\nof\neach\nNote\nthat\nwas\noutstanding\nas\nof\nthe\nEffective\nTime\nshall\nhave\nthe\nright\nto\nconvert\neach\n$1,000\nprincipal\namount\nof\nsuch\nNote\ninto\na\nnumber of\nParent\nReference\nProperty\nUnits\nequal\nto\nthe\nConversion\nRate.",
+      "text": "(a)\nThe\nCompany\nand\nthe\nSuccessor\nexpressly\nagree\nthat,\nin\naccordance\nwith\nSection\n14.07\nof\nthe\nIndenture,\nat\nand\nafter\nthe\nEffective\nTime,\nthe Holder\nof\neach\nNote\nthat\nwas\noutstanding\nas\nof\nthe\nEffective\nTime\nshall\nhave\nthe\nright\nto\nconvert\neach\n$1,000\nprincipal\namount\nof\nsuch\nNote\ninto\na\nnumber of\nParent\nReference\nProperty\nUnits\nequal\nto\nthe\nConversion\nRate."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 30.303949,
+            "t": 623.3235258653463,
+            "r": 579.0915574250001,
+            "b": 562.2464058616367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            807
+          ]
+        }
+      ],
+      "orig": "(b)\nThe\nprovisions\nof\nthe\nIndenture,\nas\nmodified\nherein,\nincluding\nwithout\nlimitation,\nall\nreferences\nand\nprovisions\nwith\nrespect\nto\nthe\nterms\n'Common Stock,'\n'Conversion\nObligation,'\n'Conversion\nPrice,'\n'Conversion\nRate,'\n'Daily\nConversion\nValue,'\n'Daily\nVWAP,'\n'Ex-Dividend\nDate,'\n'Last Reported\nSale\nPrice,'\n'Market\nDisruption\nEvent,'\n'Observation\nPeriod,'\n'Settlement\nAmount,'\nand\n'Trading\nDay'\nshall\ncontinue\nto\napply, mutatis mutandis ,\nto\nthe\nHolders'\nright\nto\nconvert\ntheir\nNotes\ninto\nParent\nReference\nProperty\nUnits.\nThe\nConversion\nRate\nshall\nbe\nadjusted\nas\na\nresult\nof\nevents occurring\nsubsequent\nto\nthe\ndate\nhereof\nwith\nrespect\nto\nthe\nParent\nReference\nProperty\nUnits\nas\nnearly\nequivalent\nas\nmay\nbe\npracticable\nto\nthe\nadjustments\nof the\nConversion\nRate\nprovided\nfor\nin\nArticle\n14\nof\nthe\nIndenture.",
+      "text": "(b)\nThe\nprovisions\nof\nthe\nIndenture,\nas\nmodified\nherein,\nincluding\nwithout\nlimitation,\nall\nreferences\nand\nprovisions\nwith\nrespect\nto\nthe\nterms\n'Common Stock,'\n'Conversion\nObligation,'\n'Conversion\nPrice,'\n'Conversion\nRate,'\n'Daily\nConversion\nValue,'\n'Daily\nVWAP,'\n'Ex-Dividend\nDate,'\n'Last Reported\nSale\nPrice,'\n'Market\nDisruption\nEvent,'\n'Observation\nPeriod,'\n'Settlement\nAmount,'\nand\n'Trading\nDay'\nshall\ncontinue\nto\napply, mutatis mutandis ,\nto\nthe\nHolders'\nright\nto\nconvert\ntheir\nNotes\ninto\nParent\nReference\nProperty\nUnits.\nThe\nConversion\nRate\nshall\nbe\nadjusted\nas\na\nresult\nof\nevents occurring\nsubsequent\nto\nthe\ndate\nhereof\nwith\nrespect\nto\nthe\nParent\nReference\nProperty\nUnits\nas\nnearly\nequivalent\nas\nmay\nbe\npracticable\nto\nthe\nadjustments\nof the\nConversion\nRate\nprovided\nfor\nin\nArticle\n14\nof\nthe\nIndenture."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 205.43549781250002,
+            "t": 547.8911669881184,
+            "r": 404.5095201485001,
+            "b": 526.9038166758606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "ARTICLE\nIII SUCCESSOR\nAS\nSUCCESSOR\nCOMPANY",
+      "text": "ARTICLE\nIII SUCCESSOR\nAS\nSUCCESSOR\nCOMPANY",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 30.303949,
+            "t": 512.8824818653462,
+            "r": 577.72367101875,
+            "b": 451.80536186163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            828
+          ]
+        }
+      ],
+      "orig": "Section\n3.01\nAssumption\nof\nObligations.\nPursuant\nto\nSection\n11.01(a)\nof\nthe\nIndenture,\nimmediately\nupon\nthe\noccurrence\nof\nthe\nEffective\nTime\non\nthe date\nhereof,\nthe\nSuccessor\nhereby\nirrevocably\nand\nunconditionally\nassumes\nall\nof\nthe\nobligations\nof\nthe\nCompany\nunder\nthe\nNotes\nand\nthe\nIndenture, including\nthe\ndue\nand\npunctual\npayment\nof\nthe\nprincipal\nof\nand\naccrued\nand\nunpaid\ninterest\non\nall\nof\nthe\nNotes,\nthe\ndue\nand\npunctual\ndelivery\nor\npayment,\nas the\ncase\nmay\nbe,\nof\nany\nconsideration\ndue\nupon\nconversion\nof\nthe\nNotes\nand\nthe\ndue\nand\npunctual\nperformance\nof\nall\nof\nthe\ncovenants\nand\nconditions\nof\nthe Indenture\nto\nbe\nperformed\nby\nthe\nCompany,\nwith\nthe\nsame\neffect\nas\nif\nthe\nSuccessor\nhad\nbeen\nnamed\ntherein\nas\nthe\nparty\nof\nthe\nfirst\npart,\nand\nmay\nhereafter exercise\nevery\nright\nand\npower\nof\nthe\nCompany\nunder\nthe\nIndenture.",
+      "text": "Section\n3.01\nAssumption\nof\nObligations.\nPursuant\nto\nSection\n11.01(a)\nof\nthe\nIndenture,\nimmediately\nupon\nthe\noccurrence\nof\nthe\nEffective\nTime\non\nthe date\nhereof,\nthe\nSuccessor\nhereby\nirrevocably\nand\nunconditionally\nassumes\nall\nof\nthe\nobligations\nof\nthe\nCompany\nunder\nthe\nNotes\nand\nthe\nIndenture, including\nthe\ndue\nand\npunctual\npayment\nof\nthe\nprincipal\nof\nand\naccrued\nand\nunpaid\ninterest\non\nall\nof\nthe\nNotes,\nthe\ndue\nand\npunctual\ndelivery\nor\npayment,\nas the\ncase\nmay\nbe,\nof\nany\nconsideration\ndue\nupon\nconversion\nof\nthe\nNotes\nand\nthe\ndue\nand\npunctual\nperformance\nof\nall\nof\nthe\ncovenants\nand\nconditions\nof\nthe Indenture\nto\nbe\nperformed\nby\nthe\nCompany,\nwith\nthe\nsame\neffect\nas\nif\nthe\nSuccessor\nhad\nbeen\nnamed\ntherein\nas\nthe\nparty\nof\nthe\nfirst\npart,\nand\nmay\nhereafter exercise\nevery\nright\nand\npower\nof\nthe\nCompany\nunder\nthe\nIndenture."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 260.12990965625,
+            "t": 437.45012298811844,
+            "r": 349.91578474425,
+            "b": 416.46277267586066,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "ARTICLE\nIV MISCELLANEOUS",
+      "text": "ARTICLE\nIV MISCELLANEOUS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 30.303949,
+            "t": 402.4414378653462,
+            "r": 579.1306158430003,
+            "b": 330.58958186163676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1016
+          ]
+        }
+      ],
+      "orig": "Section\n4.01\nEffect\nof\nSupplemental\nIndenture.\nThis\nSecond\nSupplemental\nIndenture\nis\na\nsupplemental\nindenture\nwithin\nthe\nmeaning\nof\nthe\nIndenture. The\nprovisions\nof\nthis\nSecond\nSupplemental\nIndenture\nare\nintended\nwith\nrespect\nto\nthe\nNotes\nto\nsupplement\nthose\nof\nthe\nIndenture\nas\nin\neffect\nimmediately prior\nto\nthe\nexecution\nand\ndelivery\nhereof.\nThe\nIndenture\nshall\nremain\nin\nfull\nforce\nand\neffect\nexcept\nto\nthe\nextent\nthat\nthe\nprovisions\nof\nthe\nIndenture\nare expressly\nmodified\nby\nthe\nterms\nof\nthis\nSecond\nSupplemental\nIndenture\nwith\nrespect\nto\nthe\nNotes.\nThe\nIndenture,\nas\nsupplemented\nand\namended\nby\nthis Second\nSupplemental\nIndenture,\nis\nin\nall\nrespects\nratified,\nconfirmed\nand\napproved\nand\nthe\nIndenture,\nas\nsupplemented\nand\namended\nby\nthis\nSecond Supplemental\nIndenture,\nshall\nbe\nread,\ntaken\nand\nconstrued\nas\none\nand\nthe\nsame\ninstrument.\nIn\nthe\nevent\nof\na\nconflict\nor\ninconsistency\nbetween\nthe\nIndenture and\nthis\nSecond\nSupplemental\nIndenture,\nthe\nprovisions\nof\nthis\nSecond\nSupplemental\nIndenture\nshall\ncontrol.",
+      "text": "Section\n4.01\nEffect\nof\nSupplemental\nIndenture.\nThis\nSecond\nSupplemental\nIndenture\nis\na\nsupplemental\nindenture\nwithin\nthe\nmeaning\nof\nthe\nIndenture. The\nprovisions\nof\nthis\nSecond\nSupplemental\nIndenture\nare\nintended\nwith\nrespect\nto\nthe\nNotes\nto\nsupplement\nthose\nof\nthe\nIndenture\nas\nin\neffect\nimmediately prior\nto\nthe\nexecution\nand\ndelivery\nhereof.\nThe\nIndenture\nshall\nremain\nin\nfull\nforce\nand\neffect\nexcept\nto\nthe\nextent\nthat\nthe\nprovisions\nof\nthe\nIndenture\nare expressly\nmodified\nby\nthe\nterms\nof\nthis\nSecond\nSupplemental\nIndenture\nwith\nrespect\nto\nthe\nNotes.\nThe\nIndenture,\nas\nsupplemented\nand\namended\nby\nthis Second\nSupplemental\nIndenture,\nis\nin\nall\nrespects\nratified,\nconfirmed\nand\napproved\nand\nthe\nIndenture,\nas\nsupplemented\nand\namended\nby\nthis\nSecond Supplemental\nIndenture,\nshall\nbe\nread,\ntaken\nand\nconstrued\nas\none\nand\nthe\nsame\ninstrument.\nIn\nthe\nevent\nof\na\nconflict\nor\ninconsistency\nbetween\nthe\nIndenture and\nthis\nSecond\nSupplemental\nIndenture,\nthe\nprovisions\nof\nthis\nSecond\nSupplemental\nIndenture\nshall\ncontrol."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 30.303949,
+            "t": 766.0887778653463,
+            "r": 574.1755841249995,
+            "b": 737.3358658616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            256
+          ]
+        }
+      ],
+      "orig": "Section\n4.02\nGoverning\nLaw.\nTHIS\nSECOND\nSUPPLEMENTAL\nINDENTURE,\nAND\nANY\nCLAIM,\nCONTROVERSY\nOR\nDISPUTE\nARISING UNDER\nOR\nRELATED\nTO\nTHIS\nSECOND\nSUPPLEMENTAL\nINDENTURE,\nSHALL\nBE\nGOVERNED\nBY,\nAND\nCONSTRUED\nIN\nACCORDANCE WITH,\nTHE\nLAWS\nOF\nTHE\nSTATE\nOF\nNEW\nYORK.",
+      "text": "Section\n4.02\nGoverning\nLaw.\nTHIS\nSECOND\nSUPPLEMENTAL\nINDENTURE,\nAND\nANY\nCLAIM,\nCONTROVERSY\nOR\nDISPUTE\nARISING UNDER\nOR\nRELATED\nTO\nTHIS\nSECOND\nSUPPLEMENTAL\nINDENTURE,\nSHALL\nBE\nGOVERNED\nBY,\nAND\nCONSTRUED\nIN\nACCORDANCE WITH,\nTHE\nLAWS\nOF\nTHE\nSTATE\nOF\nNEW\nYORK."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 30.303949,
+            "t": 722.9898338653463,
+            "r": 579.4107589790001,
+            "b": 661.9127138616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            876
+          ]
+        }
+      ],
+      "orig": "Section\n4.03\nCounterpart\nOriginals.\nThis\nSecond\nSupplemental\nIndenture\nmay\nbe\nexecuted\nin\nany\nnumber\nof\ncounterparts,\neach\nof\nwhich\nshall\nbe\nan original,\nbut\nsuch\ncounterparts\nshall\ntogether\nconstitute\nbut\none\nand\nthe\nsame\ninstrument.\nThe\nexchange\nof\ncopies\nof\nthis\nSecond\nSupplemental\nIndenture\nand of\nsignature\npages\nby\nfacsimile,\nPDF\nor\nother\nelectronic\ntransmission\nshall\nconstitute\neffective\nexecution\nand\ndelivery\nof\nthis\nSecond\nSupplemental Indenture\nas\nto\nthe\nparties\nhereto\nand\nmay\nbe\nused\nin\nlieu\nof\nthe\noriginal\nSecond\nSupplemental\nIndenture\nfor\nall\npurposes.\nSignatures\nof\nthe\nparties\nhereto transmitted\nby\nfacsimile,\nPDF\nor\nother\nelectronic\ntransmission\n(e.g.,\nwww.docusign.com)\nshall\nconstitute\neffective\nexecution\nand\ndelivery\nof\nthis\nSecond Supplemental\nIndenture\nas\nto\nthe\nother\nparties\nhereto\nshall\nbe\ndeemed\nto\nbe\ntheir\noriginal\nsignatures\nfor\nall\npurposes.",
+      "text": "Section\n4.03\nCounterpart\nOriginals.\nThis\nSecond\nSupplemental\nIndenture\nmay\nbe\nexecuted\nin\nany\nnumber\nof\ncounterparts,\neach\nof\nwhich\nshall\nbe\nan original,\nbut\nsuch\ncounterparts\nshall\ntogether\nconstitute\nbut\none\nand\nthe\nsame\ninstrument.\nThe\nexchange\nof\ncopies\nof\nthis\nSecond\nSupplemental\nIndenture\nand of\nsignature\npages\nby\nfacsimile,\nPDF\nor\nother\nelectronic\ntransmission\nshall\nconstitute\neffective\nexecution\nand\ndelivery\nof\nthis\nSecond\nSupplemental Indenture\nas\nto\nthe\nparties\nhereto\nand\nmay\nbe\nused\nin\nlieu\nof\nthe\noriginal\nSecond\nSupplemental\nIndenture\nfor\nall\npurposes.\nSignatures\nof\nthe\nparties\nhereto transmitted\nby\nfacsimile,\nPDF\nor\nother\nelectronic\ntransmission\n(e.g.,\nwww.docusign.com)\nshall\nconstitute\neffective\nexecution\nand\ndelivery\nof\nthis\nSecond Supplemental\nIndenture\nas\nto\nthe\nother\nparties\nhereto\nshall\nbe\ndeemed\nto\nbe\ntheir\noriginal\nsignatures\nfor\nall\npurposes."
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 30.303949,
+            "t": 647.5666818653463,
+            "r": 573.8388736250005,
+            "b": 597.2642978616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            637
+          ]
+        }
+      ],
+      "orig": "The\nwords\n'execution,'\n'signed,'\n'signature,'\nand\nwords\nof\nlike\nimport\nin\nthis\nSecond\nSupplemental\nIndenture\nshall\nbe\ndeemed\nto\ninclude\nelectronic signatures\nor\nelectronic\nrecords,\neach\nof\nwhich\nshall\nbe\nof\nthe\nsame\nlegal\neffect,\nvalidity\nor\nenforceability\nas\na\nmanually\nexecuted\nsignature\nor\nthe\nuse\nof\na paper-based\nrecordkeeping\nsystem,\nas\nthe\ncase\nmay\nbe,\nto\nthe\nextent\nand\nas\nprovided\nfor\nin\nany\napplicable\nlaw,\nincluding\nthe\nFederal\nElectronic\nSignatures in\nGlobal\nand\nNational\nCommerce\nAct,\nthe\nNew\nYork\nState\nElectronic\nSignatures\nand\nRecords\nAct,\nor\nany\nother\nsimilar\nstate\nlaws\nbased\non\nthe\nUniform Electronic\nTransactions\nAct.",
+      "text": "The\nwords\n'execution,'\n'signed,'\n'signature,'\nand\nwords\nof\nlike\nimport\nin\nthis\nSecond\nSupplemental\nIndenture\nshall\nbe\ndeemed\nto\ninclude\nelectronic signatures\nor\nelectronic\nrecords,\neach\nof\nwhich\nshall\nbe\nof\nthe\nsame\nlegal\neffect,\nvalidity\nor\nenforceability\nas\na\nmanually\nexecuted\nsignature\nor\nthe\nuse\nof\na paper-based\nrecordkeeping\nsystem,\nas\nthe\ncase\nmay\nbe,\nto\nthe\nextent\nand\nas\nprovided\nfor\nin\nany\napplicable\nlaw,\nincluding\nthe\nFederal\nElectronic\nSignatures in\nGlobal\nand\nNational\nCommerce\nAct,\nthe\nNew\nYork\nState\nElectronic\nSignatures\nand\nRecords\nAct,\nor\nany\nother\nsimilar\nstate\nlaws\nbased\non\nthe\nUniform Electronic\nTransactions\nAct."
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 30.303949,
+            "t": 582.9182658653463,
+            "r": 555.0364542392499,
+            "b": 564.9400898616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            276
+          ]
+        }
+      ],
+      "orig": "Section\n4.04\nHeadings.\nThe\nheadings\nof\nthe\nArticles\nand\nSections\nof\nthis\nSecond\nSupplemental\nIndenture\nhave\nbeen\ninserted\nfor\nconvenience\nof reference\nonly,\nare\nnot\nintended\nto\nbe\nconsidered\na\npart\nhereof\nand\nshall\nnot\nmodify\nor\nrestrict\nany\nof\nthe\nterms\nor\nprovisions\nhereof.",
+      "text": "Section\n4.04\nHeadings.\nThe\nheadings\nof\nthe\nArticles\nand\nSections\nof\nthis\nSecond\nSupplemental\nIndenture\nhave\nbeen\ninserted\nfor\nconvenience\nof reference\nonly,\nare\nnot\nintended\nto\nbe\nconsidered\na\npart\nhereof\nand\nshall\nnot\nmodify\nor\nrestrict\nany\nof\nthe\nterms\nor\nprovisions\nhereof."
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 30.303949,
+            "t": 550.5940578653463,
+            "r": 578.1763782860004,
+            "b": 521.8411458616367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            364
+          ]
+        }
+      ],
+      "orig": "Section\n4.05\nSeverability.\nIn\ncase\nany\nprovision\nin\nthis\nSecond\nSupplemental\nIndenture\nshall\nbe\ninvalid,\nillegal\nor\nunenforceable,\nthe\nvalidity,\nlegality and\nenforceability\nof\nthe\nremaining\nprovisions\nshall\nnot\nin\nany\nway\nbe\naffected\nor\nimpaired\nthereby\nand\nsuch\nprovision\nshall\nbe\nineffective\nonly\nto\nthe\nextent of\nsuch\ninvalidity,\nillegality\nor\nunenforceability.",
+      "text": "Section\n4.05\nSeverability.\nIn\ncase\nany\nprovision\nin\nthis\nSecond\nSupplemental\nIndenture\nshall\nbe\ninvalid,\nillegal\nor\nunenforceable,\nthe\nvalidity,\nlegality and\nenforceability\nof\nthe\nremaining\nprovisions\nshall\nnot\nin\nany\nway\nbe\naffected\nor\nimpaired\nthereby\nand\nsuch\nprovision\nshall\nbe\nineffective\nonly\nto\nthe\nextent of\nsuch\ninvalidity,\nillegality\nor\nunenforceability."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 30.303949,
+            "t": 507.4951138653462,
+            "r": 569.4867220572498,
+            "b": 457.1927298616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            659
+          ]
+        }
+      ],
+      "orig": "Section\n4.06\nTrustee\nNot\nResponsible\nfor\nRecitals.\nThe\nrecitals\nand\nstatements\nherein\ncontained\nare\nmade\nsolely\nby\nthe\nCompany\nand\nthe\nSuccessor and\nnot\nby\nthe\nTrustee,\nand\nthe\nTrustee\nassumes\nno\nresponsibility\nfor\nthe\ncorrectness\nthereof.\nThe\nTrustee\nmakes\nno\nrepresentation\nas\nto\nthe\nvalidity, adequacy\nor\nsufficiency\nof\nthis\nSecond\nSupplemental\nIndenture.\nAll\nof\nthe\nprovisions\ncontained\nin\nthe\nIndenture\nin\nrespect\nof\nthe\nrights,\nprivileges, protections,\nbenefits,\nimmunities,\npowers,\nand\nduties\nof\nthe\nTrustee\nshall\nbe\napplicable\nin\nrespect\nof\nthis\nSecond\nSupplemental\nIndenture\nas\nfully\nand\nwith like\nforce\nand\neffect\nas\nthough\nset\nforth\nin\nfull\nherein.",
+      "text": "Section\n4.06\nTrustee\nNot\nResponsible\nfor\nRecitals.\nThe\nrecitals\nand\nstatements\nherein\ncontained\nare\nmade\nsolely\nby\nthe\nCompany\nand\nthe\nSuccessor and\nnot\nby\nthe\nTrustee,\nand\nthe\nTrustee\nassumes\nno\nresponsibility\nfor\nthe\ncorrectness\nthereof.\nThe\nTrustee\nmakes\nno\nrepresentation\nas\nto\nthe\nvalidity, adequacy\nor\nsufficiency\nof\nthis\nSecond\nSupplemental\nIndenture.\nAll\nof\nthe\nprovisions\ncontained\nin\nthe\nIndenture\nin\nrespect\nof\nthe\nrights,\nprivileges, protections,\nbenefits,\nimmunities,\npowers,\nand\nduties\nof\nthe\nTrustee\nshall\nbe\napplicable\nin\nrespect\nof\nthis\nSecond\nSupplemental\nIndenture\nas\nfully\nand\nwith like\nforce\nand\neffect\nas\nthough\nset\nforth\nin\nfull\nherein."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 30.303949,
+            "t": 442.8466978653462,
+            "r": 574.78991243225,
+            "b": 414.0937858616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            335
+          ]
+        }
+      ],
+      "orig": "Section\n4.07\nEffectiveness.\nThis\nSecond\nSupplemental\nIndenture\nshall\nbecome\neffective\nand\nbinding\non\nthe\nCompany,\nthe\nSuccessor,\nthe\nTrustee\nand every\nHolder\nof\nthe\nNotes\nheretofore\nor\nhereafter\nauthenticated\nand\ndelivered\nunder\nthe\nIndenture\nupon\nthe\nexecution\nand\ndelivery\nby\nthe\nparties\nhereto\nof this\nSecond\nSupplemental\nIndenture.",
+      "text": "Section\n4.07\nEffectiveness.\nThis\nSecond\nSupplemental\nIndenture\nshall\nbecome\neffective\nand\nbinding\non\nthe\nCompany,\nthe\nSuccessor,\nthe\nTrustee\nand every\nHolder\nof\nthe\nNotes\nheretofore\nor\nhereafter\nauthenticated\nand\ndelivered\nunder\nthe\nIndenture\nupon\nthe\nexecution\nand\ndelivery\nby\nthe\nparties\nhereto\nof this\nSecond\nSupplemental\nIndenture."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 8,
+          "bbox": {
+            "l": 258.10964665625,
+            "t": 399.7477538653462,
+            "r": 352.02089879025004,
+            "b": 392.5443138616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "[ Signature Pages Follows ]",
+      "text": "[ Signature Pages Follows ]"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 51.853421000000004,
+            "t": 766.0887778653463,
+            "r": 547.9518969640003,
+            "b": 758.8853378616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            134
+          ]
+        }
+      ],
+      "orig": "IN\nWITNESS\nWHEREOF,\nthe\nparties\nhave\ncaused\nthis\nSecond\nSupplemental\nIndenture\nto\nbe\nduly\nexecuted\nas\nof\nthe\ndate\nfirst\nwritten\nabove.",
+      "text": "IN\nWITNESS\nWHEREOF,\nthe\nparties\nhave\ncaused\nthis\nSecond\nSupplemental\nIndenture\nto\nbe\nduly\nexecuted\nas\nof\nthe\ndate\nfirst\nwritten\nabove."
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 383.849974,
+            "t": 743.1924638653463,
+            "r": 510.32584543099995,
+            "b": 735.9890238616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "SLACK TECHNOLOGIES, INC.",
+      "text": "SLACK TECHNOLOGIES, INC.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 359.606818,
+            "t": 721.6429918653463,
+            "r": 477.888502703,
+            "b": 691.5432378616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "By: /s/\nAllen\nShim Name:\nAllen\nShim Title:\nChief\nFinancial\nOfficer",
+      "text": "By: /s/\nAllen\nShim Name:\nAllen\nShim Title:\nChief\nFinancial\nOfficer"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 383.849974,
+            "t": 677.1972058653463,
+            "r": 488.25581899799994,
+            "b": 669.9937658616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "SALESFORCE.COM, INC.",
+      "text": "SALESFORCE.COM, INC.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 359.606818,
+            "t": 655.6477338653463,
+            "r": 527.491346721,
+            "b": 625.5479798616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "By: /s/\nAmy\nWeaver Name:\nAmy\nWeaver Title:\nPresident\nand\nChief\nFinancial\nOfficer",
+      "text": "By: /s/\nAmy\nWeaver Name:\nAmy\nWeaver Title:\nPresident\nand\nChief\nFinancial\nOfficer"
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 383.849974,
+            "t": 611.420283613861,
+            "r": 530.07660994,
+            "b": 603.1086220711194,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "SKYLINE STRATEGIES II LLC",
+      "text": "SKYLINE STRATEGIES II LLC",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 359.606818,
+            "t": 587.6322128653463,
+            "r": 372.23952253899995,
+            "b": 580.4287728616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "By:",
+      "text": "By:"
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 381.15629,
+            "t": 588.9790548653463,
+            "r": 434.914815009,
+            "b": 580.4287728616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "/s/\nSarah\nDods",
+      "text": "/s/\nSarah\nDods"
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 359.606818,
+            "t": 576.8574768653463,
+            "r": 441.05843479199996,
+            "b": 569.6540368616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Name:\nSarah\nDods",
+      "text": "Name:\nSarah\nDods"
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 359.606818,
+            "t": 566.0827408653463,
+            "r": 478.860249206,
+            "b": 558.8793008616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Title:\nPresident\nand\nSecretary",
+      "text": "Title:\nPresident\nand\nSecretary"
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 383.849974,
+            "t": 544.5332688653463,
+            "r": 579.75470875475,
+            "b": 537.3298288616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "U.S. BANK NATIONAL ASSOCIATION ,\nas\nTrustee",
+      "text": "U.S. BANK NATIONAL ASSOCIATION ,\nas\nTrustee"
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 359.606818,
+            "t": 522.9837968653463,
+            "r": 481.792997661,
+            "b": 492.8840428616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            75
+          ]
+        }
+      ],
+      "orig": "By: /s/\nBrandon\nBonfig Name:\nBrandon\nBonfig Title:\nAssistant\nVice\nPresident",
+      "text": "By: /s/\nBrandon\nBonfig Name:\nBrandon\nBonfig Title:\nAssistant\nVice\nPresident"
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 9,
+          "bbox": {
+            "l": 207.24531675,
+            "t": 478.5380108653462,
+            "r": 402.86418429025,
+            "b": 471.3345708616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "[ Signature Page to the Second Supplemental Indenture ]",
+      "text": "[ Signature Page to the Second Supplemental Indenture ]"
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 226.71139253125003,
+            "t": 610.5285268653463,
+            "r": 383.3114055552501,
+            "b": 603.3250868616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Salesforce Completes Acquisition of Slack",
+      "text": "Salesforce Completes Acquisition of Slack",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 153.60312521875,
+            "t": 588.9790548653463,
+            "r": 456.44660970775,
+            "b": 581.7756148616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "Together, Salesforce and Slack are creating the digital HQ for success from anywhere",
+      "text": "Together, Salesforce and Slack are creating the digital HQ for success from anywhere"
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 30.303949,
+            "t": 567.4295828653463,
+            "r": 554.73745531525,
+            "b": 549.4514068616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            156
+          ]
+        }
+      ],
+      "orig": "SAN FRANCISCO, July 21, 2021 -Salesforce\n(NYSE:\nCRM),\nthe\nglobal\nleader\nin\nCRM,\ntoday\nannounced\nit\nhas\ncompleted\nits\nacquisition\nof\nSlack Technologies,\nInc.",
+      "text": "SAN FRANCISCO, July 21, 2021 -Salesforce\n(NYSE:\nCRM),\nthe\nglobal\nleader\nin\nCRM,\ntoday\nannounced\nit\nhas\ncompleted\nits\nacquisition\nof\nSlack Technologies,\nInc."
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 30.303949,
+            "t": 535.1053748653463,
+            "r": 564.6966784842502,
+            "b": 506.35246286163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            384
+          ]
+        }
+      ],
+      "orig": "'We\ncouldn't\nbe\nmore\nexcited\nto\nhave\nSlack\nas\npart\nof\nthe\nSalesforce\nfamily,\ncombining\nthe\n#1\nCRM\nand\nthe\ntrailblazing\ndigital\nplatform\nfor\nthe\nwork anywhere\nworld,'\nsaid Marc\nBenioff,\nChair\nand\nCEO\nof\nSalesforce.\n'Together\nwe'll\ndefine\nthe\nfuture\nof\nenterprise\nsoftware,\ncreating\nthe\ndigital\nHQ\nthat enables\nevery\norganization\nto\ndeliver\ncustomer\nand\nemployee\nsuccess\nfrom\nanywhere.'",
+      "text": "'We\ncouldn't\nbe\nmore\nexcited\nto\nhave\nSlack\nas\npart\nof\nthe\nSalesforce\nfamily,\ncombining\nthe\n#1\nCRM\nand\nthe\ntrailblazing\ndigital\nplatform\nfor\nthe\nwork anywhere\nworld,'\nsaid Marc\nBenioff,\nChair\nand\nCEO\nof\nSalesforce.\n'Together\nwe'll\ndefine\nthe\nfuture\nof\nenterprise\nsoftware,\ncreating\nthe\ndigital\nHQ\nthat enables\nevery\norganization\nto\ndeliver\ncustomer\nand\nemployee\nsuccess\nfrom\nanywhere.'"
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 30.303949,
+            "t": 492.0064308653462,
+            "r": 561.4903527480001,
+            "b": 463.2535188616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            411
+          ]
+        }
+      ],
+      "orig": "'We've\nlearned\nover\nthe\npast\nyear\nthat\nthe\nworkplace\nisn't\nsnapping\nback\nto\nthe\nway\nit\nwas,'\nsaid\nBret\nTaylor,\nPresident\nand\nChief\nOperating\nOfficer\nof Salesforce.\n'Together,\nSlack\nand\nSalesforce\nCustomer\n360\nwill\ngive\nevery\ncompany\nin\nthe\nworld\na\nsingle\nsource\nof\ntruth\nfor\ntheir\nbusiness\nand\na\nsingle platform\nfor\nconnecting\nemployees,\ncustomers,\nand\npartners\nwith\neach\nother\nand\nthe\napps\nthey\nuse\nevery\nday.'",
+      "text": "'We've\nlearned\nover\nthe\npast\nyear\nthat\nthe\nworkplace\nisn't\nsnapping\nback\nto\nthe\nway\nit\nwas,'\nsaid\nBret\nTaylor,\nPresident\nand\nChief\nOperating\nOfficer\nof Salesforce.\n'Together,\nSlack\nand\nSalesforce\nCustomer\n360\nwill\ngive\nevery\ncompany\nin\nthe\nworld\na\nsingle\nsource\nof\ntruth\nfor\ntheir\nbusiness\nand\na\nsingle platform\nfor\nconnecting\nemployees,\ncustomers,\nand\npartners\nwith\neach\nother\nand\nthe\napps\nthey\nuse\nevery\nday.'"
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 30.303949,
+            "t": 448.9074868653462,
+            "r": 554.0227872790001,
+            "b": 430.9293108616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            291
+          ]
+        }
+      ],
+      "orig": "'We\nhave\na\nonce-in-a-generation\nopportunity\nto\nrethink\nand\nreshape\nhow\nand\nwhere\nwe\nwork,'\nsaid\nStewart\nButterfield,\nSlack\nCEO\nand\nCo-Founder. 'Salesforce\nand\nSlack\nare\nuniquely\npositioned\nto\nlead\nthis\nhistoric\nshift\nto\na\ndigital-first\nworld.\nI\ncould\nnot\nbe\nmore\nexcited\nfor\nwhat's\nto\ncome.'",
+      "text": "'We\nhave\na\nonce-in-a-generation\nopportunity\nto\nrethink\nand\nreshape\nhow\nand\nwhere\nwe\nwork,'\nsaid\nStewart\nButterfield,\nSlack\nCEO\nand\nCo-Founder. 'Salesforce\nand\nSlack\nare\nuniquely\npositioned\nto\nlead\nthis\nhistoric\nshift\nto\na\ndigital-first\nworld.\nI\ncould\nnot\nbe\nmore\nexcited\nfor\nwhat's\nto\ncome.'"
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 30.303949,
+            "t": 416.5832788653462,
+            "r": 573.9217044080003,
+            "b": 387.8303668616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            326
+          ]
+        }
+      ],
+      "orig": "'We\nare\nobsessed\nwith\ncontinually\ndelighting\nour\nclients,\nand\noffering\nthem\nthe\nbest\nexperience\nand\nvalue\nacross\nevery\ninteraction,'\nsaid\nArvind\nKrishna, Chairman\nand\nCEO\nof\nIBM.\n'Salesforce\nand\nSlack\ncoming\ntogether\nwill\nhelp\nus\nbecome\nmore\nconnected,\nmore\nproductive,\nand\nmore\ninnovative\nso\nwe\ncan better\nserve\nour\nclients.'",
+      "text": "'We\nare\nobsessed\nwith\ncontinually\ndelighting\nour\nclients,\nand\noffering\nthem\nthe\nbest\nexperience\nand\nvalue\nacross\nevery\ninteraction,'\nsaid\nArvind\nKrishna, Chairman\nand\nCEO\nof\nIBM.\n'Salesforce\nand\nSlack\ncoming\ntogether\nwill\nhelp\nus\nbecome\nmore\nconnected,\nmore\nproductive,\nand\nmore\ninnovative\nso\nwe\ncan better\nserve\nour\nclients.'"
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 534.5700115625001,
+            "t": 772.1495668653463,
+            "r": 579.7168288235001,
+            "b": 764.9461268616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Exhibit 99.1",
+      "text": "Exhibit 99.1",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 543.80850590625,
+            "t": 750.6000948653463,
+            "r": 579.71935415225,
+            "b": 743.3966548616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Contacts:",
+      "text": "Contacts:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 479.98082175,
+            "t": 729.0506228653463,
+            "r": 579.9131310450001,
+            "b": 700.2977108616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "Corina\nStandiford Salesforce\nPR cstandiford@salesforce.com",
+      "text": "Corina\nStandiford Salesforce\nPR cstandiford@salesforce.com"
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 10,
+          "bbox": {
+            "l": 468.5537091562501,
+            "t": 685.9516788653463,
+            "r": 579.8143065132501,
+            "b": 635.6492948616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "Evan\nGoldstein Salesforce Investor\nRelations 415-819-2987 evan.goldstein@salesforce.com",
+      "text": "Evan\nGoldstein Salesforce Investor\nRelations 415-819-2987 evan.goldstein@salesforce.com"
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 766.0887778653463,
+            "r": 272.34761850400014,
+            "b": 758.8853378616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "Acquisition to Create the Digital HQ for Success from Anywhere",
+      "text": "Acquisition to Create the Digital HQ for Success from Anywhere",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 749.9266738653463,
+            "r": 565.1759858810003,
+            "b": 731.9484978616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            203
+          ]
+        }
+      ],
+      "orig": "Companies\naround\nthe\nworld\nhave\nlearned\none\nthing\nover\nthe\npast\nyear-if\nyou\ndon't\nhave\na\ndigital\nway\nto\nconnect\nwith\nyour\nemployees,\ncustomers,\nand partners,\nyou\ndon't\nhave\nmuch\nof\na\nchance\nof\nsurviving.",
+      "text": "Companies\naround\nthe\nworld\nhave\nlearned\none\nthing\nover\nthe\npast\nyear-if\nyou\ndon't\nhave\na\ndigital\nway\nto\nconnect\nwith\nyour\nemployees,\ncustomers,\nand partners,\nyou\ndon't\nhave\nmuch\nof\na\nchance\nof\nsurviving."
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 717.6024658653463,
+            "r": 579.5245671280003,
+            "b": 699.6242898616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            195
+          ]
+        }
+      ],
+      "orig": "Headquarters\nare\nno\nlonger\non\nMadison\nAvenue\nor\nMain\nStreet-they\nare\nin\nthe\ncloud.\nEvery\nbusiness-in\nevery\nindustry-has\nto\noptimize\nfor\na\ndigital-first customer,\nemployee,\nand\npartner\nexperience.",
+      "text": "Headquarters\nare\nno\nlonger\non\nMadison\nAvenue\nor\nMain\nStreet-they\nare\nin\nthe\ncloud.\nEvery\nbusiness-in\nevery\nindustry-has\nto\noptimize\nfor\na\ndigital-first customer,\nemployee,\nand\npartner\nexperience."
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 685.2782578653463,
+            "r": 549.6120480842501,
+            "b": 667.3000818616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            244
+          ]
+        }
+      ],
+      "orig": "This\nis\na\nonce-in-a-generation\nopportunity\nto\nrethink\nand\nreshape\neverything\nabout\nhow\nand\nwhere\nwe\nwork.\nThat's\nexactly\nwhat\nthe\ncombination\nof Salesforce\nand\nSlack\nis\nall\nabout-creating\nthe\nbusiness\noperating\nsystem\nfor\nthe\nnew\nworld\nof\nwork.",
+      "text": "This\nis\na\nonce-in-a-generation\nopportunity\nto\nrethink\nand\nreshape\neverything\nabout\nhow\nand\nwhere\nwe\nwork.\nThat's\nexactly\nwhat\nthe\ncombination\nof Salesforce\nand\nSlack\nis\nall\nabout-creating\nthe\nbusiness\noperating\nsystem\nfor\nthe\nnew\nworld\nof\nwork."
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 652.9540498653463,
+            "r": 576.5830642000001,
+            "b": 624.2011378616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            341
+          ]
+        }
+      ],
+      "orig": "With\nthe\nworld's\n#1\nCRM,\ncompanies\ncan\nsell,\nservice,\nmarket,\nconduct\ncommerce,\nand\nmore\nfrom\nanywhere.\nSlack\nhas\ntransformed\nthe\nway\nwe\nwork\nwith its\ntrailblazing\ndigital\nplatform\nfor\nbusiness\ncommunication,\nwhich\nis\nused\nby\nmillions\nof\npeople\naround\nthe\nworld\nand\nenables\nentire\norganizations\nto\nwork far\nmore\nefficiently\nand\neffortlessly.",
+      "text": "With\nthe\nworld's\n#1\nCRM,\ncompanies\ncan\nsell,\nservice,\nmarket,\nconduct\ncommerce,\nand\nmore\nfrom\nanywhere.\nSlack\nhas\ntransformed\nthe\nway\nwe\nwork\nwith its\ntrailblazing\ndigital\nplatform\nfor\nbusiness\ncommunication,\nwhich\nis\nused\nby\nmillions\nof\npeople\naround\nthe\nworld\nand\nenables\nentire\norganizations\nto\nwork far\nmore\nefficiently\nand\neffortlessly."
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 609.8551058653462,
+            "r": 551.9304682320002,
+            "b": 591.8769298616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            296
+          ]
+        }
+      ],
+      "orig": "Together,\nSalesforce\nand\nSlack\nwill\ndeliver\nthe\nSlack-first\nCustomer\n360\nthat\ngives\ncompanies\na\nsingle\nsource\nof\ntruth\nfor\ntheir\nbusiness,\nand\na\nsingle platform\nfor\nconnecting\nemployees,\ncustomers,\nand\npartners\nwith\neach\nother\nand\nthe\napps\nthey\nuse\nevery\nday,\nall\nwithin\ntheir\nexisting\nworkflows.",
+      "text": "Together,\nSalesforce\nand\nSlack\nwill\ndeliver\nthe\nSlack-first\nCustomer\n360\nthat\ngives\ncompanies\na\nsingle\nsource\nof\ntruth\nfor\ntheir\nbusiness,\nand\na\nsingle platform\nfor\nconnecting\nemployees,\ncustomers,\nand\npartners\nwith\neach\nother\nand\nthe\napps\nthey\nuse\nevery\nday,\nall\nwithin\ntheir\nexisting\nworkflows."
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 577.5308978653462,
+            "r": 564.7032443390007,
+            "b": 559.5527218616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            246
+          ]
+        }
+      ],
+      "orig": "The\ncombination\nof\nSalesforce\nand\nSlack\nalso\nbrings\ntogether\ntwo\nof\nthe\nsoftware\nindustry's\nmost\ndynamic\ncommunities,\ncreating\nan\nopen\nand\nextensive ecosystem\nthat\nwill\ndeliver\nthe\nnext\ngeneration\nof\ndigital-first\napps\nand\nworkflows\nfor\nbusiness.",
+      "text": "The\ncombination\nof\nSalesforce\nand\nSlack\nalso\nbrings\ntogether\ntwo\nof\nthe\nsoftware\nindustry's\nmost\ndynamic\ncommunities,\ncreating\nan\nopen\nand\nextensive ecosystem\nthat\nwill\ndeliver\nthe\nnext\ngeneration\nof\ndigital-first\napps\nand\nworkflows\nfor\nbusiness."
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 545.2066898653462,
+            "r": 573.5540165420002,
+            "b": 516.4537778616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            323
+          ]
+        }
+      ],
+      "orig": "'Salesforce\nwill\ncreate\na\nmodern\nworkspace\nthat\nenables\ncollaboration,\ncommunities,\ncommunications,\nCRM\nfunctionality,\ncustomer\nexperience,\nand\nAI\nin an\necosystem\nthat\nwill\nwelcome\nother\nintegrations\nto\nextend\nenterprise\nfunctionality,'\nsaid Wayne Kurtzman, IDC Research Director for Social, Communities, and Collaboration.",
+      "text": "'Salesforce\nwill\ncreate\na\nmodern\nworkspace\nthat\nenables\ncollaboration,\ncommunities,\ncommunications,\nCRM\nfunctionality,\ncustomer\nexperience,\nand\nAI\nin an\necosystem\nthat\nwill\nwelcome\nother\nintegrations\nto\nextend\nenterprise\nfunctionality,'\nsaid Wayne Kurtzman, IDC Research Director for Social, Communities, and Collaboration."
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 502.1077458653462,
+            "r": 559.5556142150001,
+            "b": 484.12956986163675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            244
+          ]
+        }
+      ],
+      "orig": "Salesforce\nand\nSlack\nare\nalready\nmaking\na\nhuge\ndifference.\nIBM's\n380,000\nemployees\nare\nworking\ntogether\nin\nSlack,\nwith\nnumerous\nworkflows\nacross Salesforce\nSales\nCloud\nand\nService\nCloud\npowering\ncustomer\nsuccess\nacross\nlocations\nand\ntime\nzones.",
+      "text": "Salesforce\nand\nSlack\nare\nalready\nmaking\na\nhuge\ndifference.\nIBM's\n380,000\nemployees\nare\nworking\ntogether\nin\nSlack,\nwith\nnumerous\nworkflows\nacross Salesforce\nSales\nCloud\nand\nService\nCloud\npowering\ncustomer\nsuccess\nacross\nlocations\nand\ntime\nzones."
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 469.7835378653462,
+            "r": 570.0784907610005,
+            "b": 441.0306258616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            350
+          ]
+        }
+      ],
+      "orig": "As\npart\nof\nSalesforce,\nSlack\nwill\nbe\npositioned\nto\naccelerate\nand\nextend\nits\nmission\nto\nmake\nwork\nlife\nsimpler,\nmore\npleasant,\nand\nmore\nproductive.\nSlack will\ncontinue\nto\noperate\nunder\nthe\nSlack\nbrand,\ndriving\nforward\na\ncontinued\nfocus\non\nits\nmission,\ncustomers,\nand\ncommunity.\nSlack\nwill\ncontinue\nto\nbe\nled by\nCEO\nand\nCo-Founder\nStewart\nButterfield.",
+      "text": "As\npart\nof\nSalesforce,\nSlack\nwill\nbe\npositioned\nto\naccelerate\nand\nextend\nits\nmission\nto\nmake\nwork\nlife\nsimpler,\nmore\npleasant,\nand\nmore\nproductive.\nSlack will\ncontinue\nto\noperate\nunder\nthe\nSlack\nbrand,\ndriving\nforward\na\ncontinued\nfocus\non\nits\nmission,\ncustomers,\nand\ncommunity.\nSlack\nwill\ncontinue\nto\nbe\nled by\nCEO\nand\nCo-Founder\nStewart\nButterfield."
+    },
+    {
+      "self_ref": "#/texts/126",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 11,
+          "bbox": {
+            "l": 30.303949,
+            "t": 426.6845938653462,
+            "r": 572.573515566,
+            "b": 397.9316818616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            326
+          ]
+        }
+      ],
+      "orig": "On\nTuesday,\nAugust\n17,\n10:00\na.m.\nPT/1:00\np.m.\nET/6:00\np.m.\nBST,\nSalesforce\nPresident\nand\nCOO\nBret\nTaylor\nand\nSlack\nCEO\nand\nCo-Founder\nStewart Butterfield\nwill\nhost\nan\nevent\nto\nshare\nmore\nabout\nhow\nthe\ntwo\ncompanies\nare\ncreating\na\npowerful\nplatform\nfor\nthe\ndigital-first,\nwork\nanywhere\nworld.\nYou can\ntune\ninto\nthe\nevent\nhere.",
+      "text": "On\nTuesday,\nAugust\n17,\n10:00\na.m.\nPT/1:00\np.m.\nET/6:00\np.m.\nBST,\nSalesforce\nPresident\nand\nCOO\nBret\nTaylor\nand\nSlack\nCEO\nand\nCo-Founder\nStewart Butterfield\nwill\nhost\nan\nevent\nto\nshare\nmore\nabout\nhow\nthe\ntwo\ncompanies\nare\ncreating\na\npowerful\nplatform\nfor\nthe\ndigital-first,\nwork\nanywhere\nworld.\nYou can\ntune\ninto\nthe\nevent\nhere."
+    },
+    {
+      "self_ref": "#/texts/127",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 12,
+          "bbox": {
+            "l": 30.303949,
+            "t": 766.0887778653463,
+            "r": 93.76512377700001,
+            "b": 758.8853378616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "About Salesforce",
+      "text": "About Salesforce",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/128",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 12,
+          "bbox": {
+            "l": 30.303949,
+            "t": 749.9266738653463,
+            "r": 564.8958427450001,
+            "b": 731.9484978616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            224
+          ]
+        }
+      ],
+      "orig": "Salesforce,\nthe\nglobal\nCRM\nleader,\nempowers\ncompanies\nof\nevery\nsize\nand\nindustry\nto\ndigitally\ntransform\nand\ncreate\na\n360\u00b0\nview\nof\ntheir\ncustomers.\nFor more\ninformation\nabout\nSalesforce\n(NYSE:\nCRM),\nvisit:\nwww.salesforce.com.",
+      "text": "Salesforce,\nthe\nglobal\nCRM\nleader,\nempowers\ncompanies\nof\nevery\nsize\nand\nindustry\nto\ndigitally\ntransform\nand\ncreate\na\n360\u00b0\nview\nof\ntheir\ncustomers.\nFor more\ninformation\nabout\nSalesforce\n(NYSE:\nCRM),\nvisit:\nwww.salesforce.com."
+    },
+    {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 12,
+          "bbox": {
+            "l": 30.303949,
+            "t": 717.6024658653463,
+            "r": 578.6666287740004,
+            "b": 419.48115386163676,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4251
+          ]
+        }
+      ],
+      "orig": "This\ncommunication\ncontains\nforward-looking\ninformation\nrelated\nto\nSalesforce,\nSlack\nand\nthe\nacquisition\nof\nSlack\nby\nSalesforce\nthat\ninvolves\nsubstantial risks\nand\nuncertainties\nthat\ncould\ncause\nactual\nresults\nto\ndiffer\nmaterially\nfrom\nthose\nexpressed\nor\nimplied\nby\nsuch\nstatements.\nForward-looking\nstatements relate\nto,\namong\nother\nthings,\nfuture\nevents\nand\nanticipated\nresults\nof\noperations,\nbusiness\nstrategies,\nthe\nanticipated\nbenefits\nof\nthe\ntransaction,\nthe anticipated\nimpact\nof\nthe\ntransaction\non\nthe\ncombined\ncompany's\nbusiness\nand\nfinancial\nand\noperating\nresults,\nthe\nexpected\namount\nand\ntiming\nof\nsynergies from\nthe\ntransaction,\nand\nother\naspects\nof\nSalesforce's\noperations\nor\noperating\nresults.\nRisks\nand\nuncertainties\ninclude,\nbut\nare\nnot\nlimited\nto:\nthe\nimpact\nof public\nhealth\ncrises,\nsuch\nas\npandemics\n(including\ncoronavirus\n(COVID-19))\nand\nepidemics\nand\nany\nrelated\ncompany\nor\ngovernment\npolicies\nand\nactions\nto protect\nthe\nhealth\nand\nsafety\nof\nindividuals\nor\ngovernment\npolicies\nor\nactions\nto\nmaintain\nthe\nfunctioning\nof\nnational\nor\nglobal\neconomies\nand\nmarkets;\nthe effect\nof\nthe\ntransaction\non\nthe\nability\nof\nSalesforce\nor\nSlack\nto\nretain\nand\nhire\nkey\npersonnel\nand\nmaintain\nrelationships\nwith\ncustomers,\nsuppliers\nand\nothers with\nwhom\nSalesforce\nor\nSlack\ndo\nbusiness,\nor\non\nSalesforce's\nor\nSlack's\noperating\nresults\nand\nbusiness\ngenerally;\nSalesforce's\nability\nto\nsuccessfully integrate\nSlack's\noperations\nand\nrealize\nexpected\nsynergies;\nthe\nimpact\nof,\nand\nactions\nSalesforce\nmay\ntake\nin\nresponse\nto,\nthe\nCOVID-19\npandemic,\nrelated public\nhealth\nmeasures\nand\nresulting\neconomic\ndownturn\nand\nmarket\nvolatility;\nSalesforce's\nability\nto\nmaintain\nsecurity\nlevels\nand\nservice\nperformance meeting\nthe\nexpectations\nof\nits\ncustomers,\nand\nthe\nresources\nand\ncosts\nrequired\nto\navoid\nunanticipated\ndowntime\nand\nprevent,\ndetect\nand\nremediate performance\ndegradation\nand\nsecurity\nbreaches;\nthe\nexpenses\nassociated\nwith\nSalesforce's\ndata\ncenters\nand\nthird-party\ninfrastructure\nproviders;\nSalesforce's ability\nto\nsecure\nadditional\ndata\ncenter\ncapacity;\nSalesforce's\nreliance\non\nthird-party\nhardware,\nsoftware\nand\nplatform\nproviders;\nthe\neffect\nof\nevolving domestic\nand\nforeign\ngovernment\nregulations,\nincluding\nthose\nrelated\nto\nthe\nprovision\nof\nservices\non\nthe\nInternet,\nthose\nrelated\nto\naccessing\nthe\nInternet,\nand those\naddressing\ndata\nprivacy,\ncross-border\ndata\ntransfers\nand\nimport\nand\nexport\ncontrols;\ncurrent\nand\npotential\nlitigation\ninvolving\nSalesforce\nor\nits industry,\nincluding\nlitigation\ninvolving\nacquired\nentities,\nand\nthe\nresolution\nor\nsettlement\nthereof;\nregulatory\ndevelopments\nand\nregulatory\ninvestigations involving\nSalesforce\nor\naffecting\nits\nindustry;\nSalesforce's\nability\nto\nsuccessfully\nintroduce\nnew\nservices\nand\nproduct\nfeatures,\nincluding\nany\nefforts\nto expand\nits\nservices;\nthe\nsuccess\nof\nSalesforce's\nstrategy\nof\nacquiring\nor\nmaking\ninvestments\nin\ncomplementary\nbusinesses,\njoint\nventures,\nservices, technologies\nand\nintellectual\nproperty\nrights;\nSalesforce's\nability\nto\ncomplete,\non\na\ntimely\nbasis\nor\nat\nall,\nannounced\ntransactions;\nSalesforce's\nability\nto realize\nthe\nbenefits\nfrom\nacquisitions,\nstrategic\npartnerships,\njoint\nventures\nand\ninvestments;\nSalesforce's\nability\nto\nsuccessfully\nintegrate\nacquired businesses\nand\ntechnologies;\nSalesforce's\nability\nto\ncompete\nin\nthe\nmarket\nin\nwhich\nit\nparticipates;\nthe\nsuccess\nof\nSalesforce's\nbusiness\nstrategy\nand\nits\nplan to\nbuild\nits\nbusiness,\nincluding\nits\nstrategy\nto\nbe\na\nleading\nprovider\nof\nenterprise\ncloud\ncomputing\napplications\nand\nplatforms;\nSalesforce's\nability\nto\nexecute its\nbusiness\nplans;\nSalesforce's\nability\nto\ncontinue\nto\ngrow\nunearned\nrevenue\nand\nremaining\nperformance\nobligation;\nthe\npace\nof\nchange\nand\ninnovation\nin enterprise\ncloud\ncomputing\nservices;\nthe\nseasonal\nnature\nof\nSalesforce's\nsales\ncycles;\nSalesforce's\nability\nto\nlimit\ncustomer\nattrition\nand\ncosts\nrelated\nto those\nefforts;\nthe\nsuccess\nof\nSalesforce's\ninternational\nexpansion\nstrategy;\nthe\ndemands\non\nSalesforce's\npersonnel\nand\ninfrastructure\nresulting\nfrom significant\ngrowth\nin\nits\ncustomer\nbase\nand\noperations,\nincluding\nas\na\nresult\nof\nacquisitions;\nSalesforce's\nability\nto\npreserve\nits\nworkplace\nculture,\nincluding as\na\nresult\nof\nits\ndecisions\nregarding\nits\ncurrent\nand\nfuture\noffice",
+      "text": "This\ncommunication\ncontains\nforward-looking\ninformation\nrelated\nto\nSalesforce,\nSlack\nand\nthe\nacquisition\nof\nSlack\nby\nSalesforce\nthat\ninvolves\nsubstantial risks\nand\nuncertainties\nthat\ncould\ncause\nactual\nresults\nto\ndiffer\nmaterially\nfrom\nthose\nexpressed\nor\nimplied\nby\nsuch\nstatements.\nForward-looking\nstatements relate\nto,\namong\nother\nthings,\nfuture\nevents\nand\nanticipated\nresults\nof\noperations,\nbusiness\nstrategies,\nthe\nanticipated\nbenefits\nof\nthe\ntransaction,\nthe anticipated\nimpact\nof\nthe\ntransaction\non\nthe\ncombined\ncompany's\nbusiness\nand\nfinancial\nand\noperating\nresults,\nthe\nexpected\namount\nand\ntiming\nof\nsynergies from\nthe\ntransaction,\nand\nother\naspects\nof\nSalesforce's\noperations\nor\noperating\nresults.\nRisks\nand\nuncertainties\ninclude,\nbut\nare\nnot\nlimited\nto:\nthe\nimpact\nof public\nhealth\ncrises,\nsuch\nas\npandemics\n(including\ncoronavirus\n(COVID-19))\nand\nepidemics\nand\nany\nrelated\ncompany\nor\ngovernment\npolicies\nand\nactions\nto protect\nthe\nhealth\nand\nsafety\nof\nindividuals\nor\ngovernment\npolicies\nor\nactions\nto\nmaintain\nthe\nfunctioning\nof\nnational\nor\nglobal\neconomies\nand\nmarkets;\nthe effect\nof\nthe\ntransaction\non\nthe\nability\nof\nSalesforce\nor\nSlack\nto\nretain\nand\nhire\nkey\npersonnel\nand\nmaintain\nrelationships\nwith\ncustomers,\nsuppliers\nand\nothers with\nwhom\nSalesforce\nor\nSlack\ndo\nbusiness,\nor\non\nSalesforce's\nor\nSlack's\noperating\nresults\nand\nbusiness\ngenerally;\nSalesforce's\nability\nto\nsuccessfully integrate\nSlack's\noperations\nand\nrealize\nexpected\nsynergies;\nthe\nimpact\nof,\nand\nactions\nSalesforce\nmay\ntake\nin\nresponse\nto,\nthe\nCOVID-19\npandemic,\nrelated public\nhealth\nmeasures\nand\nresulting\neconomic\ndownturn\nand\nmarket\nvolatility;\nSalesforce's\nability\nto\nmaintain\nsecurity\nlevels\nand\nservice\nperformance meeting\nthe\nexpectations\nof\nits\ncustomers,\nand\nthe\nresources\nand\ncosts\nrequired\nto\navoid\nunanticipated\ndowntime\nand\nprevent,\ndetect\nand\nremediate performance\ndegradation\nand\nsecurity\nbreaches;\nthe\nexpenses\nassociated\nwith\nSalesforce's\ndata\ncenters\nand\nthird-party\ninfrastructure\nproviders;\nSalesforce's ability\nto\nsecure\nadditional\ndata\ncenter\ncapacity;\nSalesforce's\nreliance\non\nthird-party\nhardware,\nsoftware\nand\nplatform\nproviders;\nthe\neffect\nof\nevolving domestic\nand\nforeign\ngovernment\nregulations,\nincluding\nthose\nrelated\nto\nthe\nprovision\nof\nservices\non\nthe\nInternet,\nthose\nrelated\nto\naccessing\nthe\nInternet,\nand those\naddressing\ndata\nprivacy,\ncross-border\ndata\ntransfers\nand\nimport\nand\nexport\ncontrols;\ncurrent\nand\npotential\nlitigation\ninvolving\nSalesforce\nor\nits industry,\nincluding\nlitigation\ninvolving\nacquired\nentities,\nand\nthe\nresolution\nor\nsettlement\nthereof;\nregulatory\ndevelopments\nand\nregulatory\ninvestigations involving\nSalesforce\nor\naffecting\nits\nindustry;\nSalesforce's\nability\nto\nsuccessfully\nintroduce\nnew\nservices\nand\nproduct\nfeatures,\nincluding\nany\nefforts\nto expand\nits\nservices;\nthe\nsuccess\nof\nSalesforce's\nstrategy\nof\nacquiring\nor\nmaking\ninvestments\nin\ncomplementary\nbusinesses,\njoint\nventures,\nservices, technologies\nand\nintellectual\nproperty\nrights;\nSalesforce's\nability\nto\ncomplete,\non\na\ntimely\nbasis\nor\nat\nall,\nannounced\ntransactions;\nSalesforce's\nability\nto realize\nthe\nbenefits\nfrom\nacquisitions,\nstrategic\npartnerships,\njoint\nventures\nand\ninvestments;\nSalesforce's\nability\nto\nsuccessfully\nintegrate\nacquired businesses\nand\ntechnologies;\nSalesforce's\nability\nto\ncompete\nin\nthe\nmarket\nin\nwhich\nit\nparticipates;\nthe\nsuccess\nof\nSalesforce's\nbusiness\nstrategy\nand\nits\nplan to\nbuild\nits\nbusiness,\nincluding\nits\nstrategy\nto\nbe\na\nleading\nprovider\nof\nenterprise\ncloud\ncomputing\napplications\nand\nplatforms;\nSalesforce's\nability\nto\nexecute its\nbusiness\nplans;\nSalesforce's\nability\nto\ncontinue\nto\ngrow\nunearned\nrevenue\nand\nremaining\nperformance\nobligation;\nthe\npace\nof\nchange\nand\ninnovation\nin enterprise\ncloud\ncomputing\nservices;\nthe\nseasonal\nnature\nof\nSalesforce's\nsales\ncycles;\nSalesforce's\nability\nto\nlimit\ncustomer\nattrition\nand\ncosts\nrelated\nto those\nefforts;\nthe\nsuccess\nof\nSalesforce's\ninternational\nexpansion\nstrategy;\nthe\ndemands\non\nSalesforce's\npersonnel\nand\ninfrastructure\nresulting\nfrom significant\ngrowth\nin\nits\ncustomer\nbase\nand\noperations,\nincluding\nas\na\nresult\nof\nacquisitions;\nSalesforce's\nability\nto\npreserve\nits\nworkplace\nculture,\nincluding as\na\nresult\nof\nits\ndecisions\nregarding\nits\ncurrent\nand\nfuture\noffice"
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 13,
+          "bbox": {
+            "l": 30.303949,
+            "t": 766.0887778653463,
+            "r": 578.1938872320011,
+            "b": 629.5885058616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1984
+          ]
+        }
+      ],
+      "orig": "environments\nor\nwork-from-home\npolicies;\nSalesforce's\ndependency\non\nthe\ndevelopment\nand\nmaintenance\nof\nthe\ninfrastructure\nof\nthe\nInternet;\nSalesforce's real\nestate\nand\noffice\nfacilities\nstrategy\nand\nrelated\ncosts\nand\nuncertainties;\nfluctuations\nin,\nand\nits\nability\nto\npredict,\nits\noperating\nresults\nand\ncash\nflows;\nthe variability\nin\nSalesforce's\nresults\narising\nfrom\nthe\naccounting\nfor\nterm\nlicense\nrevenue\nproducts;\nthe\nperformance\nand\nfair\nvalue\nof\nSalesforce's\ninvestments in\ncomplementary\nbusinesses\nthrough\nits\nstrategic\ninvestment\nportfolio;\nthe\nimpact\nof\nfuture\ngains\nor\nlosses\nfrom\nSalesforce's\nstrategic\ninvestment\nportfolio, including\ngains\nor\nlosses\nfrom\noverall\nmarket\nconditions\nthat\nmay\naffect\nthe\npublicly\ntraded\ncompanies\nwithin\nits\nstrategic\ninvestment\nportfolio;\nSalesforce's ability\nto\nprotect\nits\nintellectual\nproperty\nrights;\nSalesforce's\nability\nto\ndevelop\nits\nbrands;\nthe\nimpact\nof\nforeign\ncurrency\nexchange\nrate\nand\ninterest\nrate fluctuations\non\nits\nresults;\nthe\nvaluation\nof\nits\ndeferred\ntax\nassets\nand\nthe\nrelease\nof\nrelated\nvaluation\nallowances;\nthe\npotential\navailability\nof\nadditional\ntax assets\nin\nthe\nfuture;\nthe\nimpact\nof\nnew\naccounting\npronouncements\nand\ntax\nlaws;\nuncertainties\naffecting\nSalesforce's\nability\nto\nestimate\nits\ntax\nrate; uncertainties\nregarding\nSalesforce's\ntax\nobligations\nin\nconnection\nwith\npotential\njurisdictional\ntransfers\nof\nintellectual\nproperty,\nincluding\nthe\ntax\nrate,\nthe timing\nof\nthe\ntransfer\nand\nthe\nvalue\nof\nsuch\ntransferred\nintellectual\nproperty;\nuncertainties\nregarding\nthe\neffect\nof\ngeneral\neconomic\nand\nmarket\nconditions; the\nimpact\nof\ngeopolitical\nevents;\nuncertainties\nregarding\nthe\nimpact\nof\nexpensing\nstock\noptions\nand\nother\nequity\nawards;\nthe\nsufficiency\nof\nSalesforce's capital\nresources;\nSalesforce's\nability\nto\ncomply\nwith\nits\ndebt\ncovenants\nand\nlease\nobligations;\nand\nthe\nimpact\nof\nclimate\nchange,\nnatural\ndisasters\nand\nactual or\nthreatened\npublic\nhealth\nemergencies,\nincluding\nthe\nongoing\nCOVID-19\npandemic.",
+      "text": "environments\nor\nwork-from-home\npolicies;\nSalesforce's\ndependency\non\nthe\ndevelopment\nand\nmaintenance\nof\nthe\ninfrastructure\nof\nthe\nInternet;\nSalesforce's real\nestate\nand\noffice\nfacilities\nstrategy\nand\nrelated\ncosts\nand\nuncertainties;\nfluctuations\nin,\nand\nits\nability\nto\npredict,\nits\noperating\nresults\nand\ncash\nflows;\nthe variability\nin\nSalesforce's\nresults\narising\nfrom\nthe\naccounting\nfor\nterm\nlicense\nrevenue\nproducts;\nthe\nperformance\nand\nfair\nvalue\nof\nSalesforce's\ninvestments in\ncomplementary\nbusinesses\nthrough\nits\nstrategic\ninvestment\nportfolio;\nthe\nimpact\nof\nfuture\ngains\nor\nlosses\nfrom\nSalesforce's\nstrategic\ninvestment\nportfolio, including\ngains\nor\nlosses\nfrom\noverall\nmarket\nconditions\nthat\nmay\naffect\nthe\npublicly\ntraded\ncompanies\nwithin\nits\nstrategic\ninvestment\nportfolio;\nSalesforce's ability\nto\nprotect\nits\nintellectual\nproperty\nrights;\nSalesforce's\nability\nto\ndevelop\nits\nbrands;\nthe\nimpact\nof\nforeign\ncurrency\nexchange\nrate\nand\ninterest\nrate fluctuations\non\nits\nresults;\nthe\nvaluation\nof\nits\ndeferred\ntax\nassets\nand\nthe\nrelease\nof\nrelated\nvaluation\nallowances;\nthe\npotential\navailability\nof\nadditional\ntax assets\nin\nthe\nfuture;\nthe\nimpact\nof\nnew\naccounting\npronouncements\nand\ntax\nlaws;\nuncertainties\naffecting\nSalesforce's\nability\nto\nestimate\nits\ntax\nrate; uncertainties\nregarding\nSalesforce's\ntax\nobligations\nin\nconnection\nwith\npotential\njurisdictional\ntransfers\nof\nintellectual\nproperty,\nincluding\nthe\ntax\nrate,\nthe timing\nof\nthe\ntransfer\nand\nthe\nvalue\nof\nsuch\ntransferred\nintellectual\nproperty;\nuncertainties\nregarding\nthe\neffect\nof\ngeneral\neconomic\nand\nmarket\nconditions; the\nimpact\nof\ngeopolitical\nevents;\nuncertainties\nregarding\nthe\nimpact\nof\nexpensing\nstock\noptions\nand\nother\nequity\nawards;\nthe\nsufficiency\nof\nSalesforce's capital\nresources;\nSalesforce's\nability\nto\ncomply\nwith\nits\ndebt\ncovenants\nand\nlease\nobligations;\nand\nthe\nimpact\nof\nclimate\nchange,\nnatural\ndisasters\nand\nactual or\nthreatened\npublic\nhealth\nemergencies,\nincluding\nthe\nongoing\nCOVID-19\npandemic."
+    },
+    {
+      "self_ref": "#/texts/131",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 13,
+          "bbox": {
+            "l": 30.303949,
+            "t": 615.2424738653463,
+            "r": 567.4066929435,
+            "b": 564.9400898616368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            681
+          ]
+        }
+      ],
+      "orig": "Further\ninformation\non\nthese\nand\nother\nrisks\nand\nuncertainties\nrelating\nto\nSalesforce\ncan\nbe\nfound\nin\nits\nreports\nfiled\non\nForms\n10-K,\n10-Q\nand\n8-K\nand\nin other\nfilings\nSalesforce\nmakes\nwith\nthe\nSecurities\nand\nExchange\nCommission\nfrom\ntime\nto\ntime\nand\navailable\nat\nwww.sec.gov.\nThese\ndocuments\nare\nalso available\nunder\nthe\nFinancials\nheading\nof\nthe\nInvestor\nRelations\nsection\nof\nSalesforce's\nwebsite\nat\nwww.salesforce.com/investor.\nThe\nforward-looking statements\nincluded\nin\nthis\ncommunication\nare\nmade\nonly\nas\nof\nthe\ndate\nhereof.\nSalesforce\nundertakes\nno\nobligation\nto\nupdate\nany\nforward-looking statements\nto\nreflect\nsubsequent\nevents\nor\ncircumstances,\nexcept\nas\nrequired\nby\nlaw.",
+      "text": "Further\ninformation\non\nthese\nand\nother\nrisks\nand\nuncertainties\nrelating\nto\nSalesforce\ncan\nbe\nfound\nin\nits\nreports\nfiled\non\nForms\n10-K,\n10-Q\nand\n8-K\nand\nin other\nfilings\nSalesforce\nmakes\nwith\nthe\nSecurities\nand\nExchange\nCommission\nfrom\ntime\nto\ntime\nand\navailable\nat\nwww.sec.gov.\nThese\ndocuments\nare\nalso available\nunder\nthe\nFinancials\nheading\nof\nthe\nInvestor\nRelations\nsection\nof\nSalesforce's\nwebsite\nat\nwww.salesforce.com/investor.\nThe\nforward-looking statements\nincluded\nin\nthis\ncommunication\nare\nmade\nonly\nas\nof\nthe\ndate\nhereof.\nSalesforce\nundertakes\nno\nobligation\nto\nupdate\nany\nforward-looking statements\nto\nreflect\nsubsequent\nevents\nor\ncircumstances,\nexcept\nas\nrequired\nby\nlaw."
+    },
+    {
+      "self_ref": "#/texts/132",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 13,
+          "bbox": {
+            "l": 30.303949,
+            "t": 550.5940578653463,
+            "r": 566.419121047001,
+            "b": 511.06640986163677,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            546
+          ]
+        }
+      ],
+      "orig": "Any\nunreleased\nservices\nor\nfeatures\nreferenced\nin\nthis\nor\nother\npress\nreleases\nor\npublic\nstatements\nare\nnot\ncurrently\navailable\nand\nmay\nnot\nbe\ndelivered\non time\nor\nat\nall.\nCustomers\nwho\npurchase\nSalesforce\napplications\nshould\nmake\ntheir\npurchase\ndecisions\nbased\nupon\nfeatures\nthat\nare\ncurrently\navailable. Salesforce\nhas\nheadquarters\nin\nSan\nFrancisco,\nwith\noffices\nin\nEurope\nand\nAsia,\nand\ntrades\non\nthe\nNew\nYork\nStock\nExchange\nunder\nthe\nticker\nsymbol 'CRM.'\nFor\nmore\ninformation\nplease\nvisit\nhttps://www.salesforce.com,\nor\ncall\n1-800-NO-SOFTWARE.",
+      "text": "Any\nunreleased\nservices\nor\nfeatures\nreferenced\nin\nthis\nor\nother\npress\nreleases\nor\npublic\nstatements\nare\nnot\ncurrently\navailable\nand\nmay\nnot\nbe\ndelivered\non time\nor\nat\nall.\nCustomers\nwho\npurchase\nSalesforce\napplications\nshould\nmake\ntheir\npurchase\ndecisions\nbased\nupon\nfeatures\nthat\nare\ncurrently\navailable. Salesforce\nhas\nheadquarters\nin\nSan\nFrancisco,\nwith\noffices\nin\nEurope\nand\nAsia,\nand\ntrades\non\nthe\nNew\nYork\nStock\nExchange\nunder\nthe\nticker\nsymbol 'CRM.'\nFor\nmore\ninformation\nplease\nvisit\nhttps://www.salesforce.com,\nor\ncall\n1-800-NO-SOFTWARE."
+    }
+  ],
+  "pictures": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/47"
+        }
+      ],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 28.137794494628906,
+            "t": 680.9345703125,
+            "r": 580.6492309570312,
+            "b": 511.07177734375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [
+        {
+          "$ref": "#/texts/47"
+        }
+      ],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 30.303949,
+              "t": 114.34770888316848,
+              "r": 56.601039050000004,
+              "b": 128.52397934784585,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Exhibit Number",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 83.504208,
+              "t": 122.4287608831686,
+              "r": 120.05345935400001,
+              "b": 128.52397934784585,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Description",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 30.303949,
+              "t": 137.0256871346537,
+              "r": 41.24704025,
+              "b": 144.2291271383632,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "2.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 83.504208,
+              "t": 137.0256871346537,
+              "r": 577.49066735275,
+              "b": 165.77859913836323,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Agreement and Plan of Merger, dated as of December 1, 2020, by and among Slack Technologies, Inc., salesforce.com, inc., Skyline Strategies I Inc. and Skyline Strategies II LLC (incorporated by reference to Exhibit 2.1 to Salesforce's Current Report on Form 8-K filed on December 1, 2020)*",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 30.303949,
+              "t": 174.73726313465374,
+              "r": 41.24704025,
+              "b": 181.94070313836323,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "4.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 83.504208,
+              "t": 174.73726313465374,
+              "r": 573.5008162830002,
+              "b": 192.7154391383632,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Indenture, dated April 9, 2020, between Slack Technologies, Inc. and U.S. Bank National Association, as trustee (incorporated by reference to Exhibit 4.1 to Slack Technologies, Inc.'s Form 8-K filed on April 9, 2020)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 30.303949,
+              "t": 201.6741031346537,
+              "r": 41.24704025,
+              "b": 208.8775431383632,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "4.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 83.504208,
+              "t": 201.6741031346537,
+              "r": 557.9791356540002,
+              "b": 219.65227913836316,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "First Supplemental Indenture, dated as of February 10, 2021, between Slack Technologies, Inc. and U.S. Bank National Association, as trustee (incorporated by reference to Exhibit 4.1 to Slack Technologies, Inc.'s Form 8-K filed on February 11, 2021)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 30.303949,
+              "t": 228.61094313465367,
+              "r": 41.24704025,
+              "b": 235.81438313836316,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "4.3",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 83.504208,
+              "t": 228.61094313465367,
+              "r": 570.86571991,
+              "b": 246.58911913836323,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Second Supplemental Indenture, dated July 21, 2021, among Slack Technologies, Inc., Salesforce.com, Inc., Skyline Strategies II LLC and U.S. Bank National Association, as trustee",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 30.303949,
+              "t": 255.54778313465374,
+              "r": 45.62427675,
+              "b": 262.75122313836323,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "99.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 83.504208,
+              "t": 255.54778313465374,
+              "r": 204.35095329200004,
+              "b": 262.75122313836323,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Press Release, dated July 21, 2021",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 30.303949,
+              "t": 271.70988713465374,
+              "r": 43.4356585,
+              "b": 278.91332713836323,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "104",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 83.504208,
+              "t": 271.70988713465374,
+              "r": 450.89728395725,
+              "b": 278.91332713836323,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 6,
+            "end_row_offset_idx": 7,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "The cover page of this Current Report on Form 8-K, formatted in inline XBRL (included as Exhibit 101)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 7,
+        "num_cols": 2,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 30.303949,
+                "t": 114.34770888316848,
+                "r": 56.601039050000004,
+                "b": 128.52397934784585,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Exhibit Number",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 83.504208,
+                "t": 122.4287608831686,
+                "r": 120.05345935400001,
+                "b": 128.52397934784585,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Description",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 30.303949,
+                "t": 137.0256871346537,
+                "r": 41.24704025,
+                "b": 144.2291271383632,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "2.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 83.504208,
+                "t": 137.0256871346537,
+                "r": 577.49066735275,
+                "b": 165.77859913836323,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Agreement and Plan of Merger, dated as of December 1, 2020, by and among Slack Technologies, Inc., salesforce.com, inc., Skyline Strategies I Inc. and Skyline Strategies II LLC (incorporated by reference to Exhibit 2.1 to Salesforce's Current Report on Form 8-K filed on December 1, 2020)*",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 30.303949,
+                "t": 174.73726313465374,
+                "r": 41.24704025,
+                "b": 181.94070313836323,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "4.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 83.504208,
+                "t": 174.73726313465374,
+                "r": 573.5008162830002,
+                "b": 192.7154391383632,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Indenture, dated April 9, 2020, between Slack Technologies, Inc. and U.S. Bank National Association, as trustee (incorporated by reference to Exhibit 4.1 to Slack Technologies, Inc.'s Form 8-K filed on April 9, 2020)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 30.303949,
+                "t": 201.6741031346537,
+                "r": 41.24704025,
+                "b": 208.8775431383632,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "4.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 83.504208,
+                "t": 201.6741031346537,
+                "r": 557.9791356540002,
+                "b": 219.65227913836316,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "First Supplemental Indenture, dated as of February 10, 2021, between Slack Technologies, Inc. and U.S. Bank National Association, as trustee (incorporated by reference to Exhibit 4.1 to Slack Technologies, Inc.'s Form 8-K filed on February 11, 2021)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 30.303949,
+                "t": 228.61094313465367,
+                "r": 41.24704025,
+                "b": 235.81438313836316,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "4.3",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 83.504208,
+                "t": 228.61094313465367,
+                "r": 570.86571991,
+                "b": 246.58911913836323,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Second Supplemental Indenture, dated July 21, 2021, among Slack Technologies, Inc., Salesforce.com, Inc., Skyline Strategies II LLC and U.S. Bank National Association, as trustee",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 30.303949,
+                "t": 255.54778313465374,
+                "r": 45.62427675,
+                "b": 262.75122313836323,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "99.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 83.504208,
+                "t": 255.54778313465374,
+                "r": 204.35095329200004,
+                "b": 262.75122313836323,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Press Release, dated July 21, 2021",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 30.303949,
+                "t": 271.70988713465374,
+                "r": 43.4356585,
+                "b": 278.91332713836323,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "104",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 83.504208,
+                "t": 271.70988713465374,
+                "r": 450.89728395725,
+                "b": 278.91332713836323,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 6,
+              "end_row_offset_idx": 7,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "The cover page of this Current Report on Form 8-K, formatted in inline XBRL (included as Exhibit 101)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 7
+    },
+    "8": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 8
+    },
+    "9": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 9
+    },
+    "10": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 10
+    },
+    "11": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 11
+    },
+    "12": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 12
+    },
+    "13": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 13
+    }
+  }
+}

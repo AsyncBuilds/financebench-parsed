@@ -1,0 +1,2182 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ULTABEAUTY_2023_8K_dated-2023-09-18",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 2080719915672338501,
+    "filename": "ULTABEAUTY_2023_8K_dated-2023-09-18.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/1"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 165.600002008875,
+            "t": 762.1280271979854,
+            "r": 436.6903557363673,
+            "b": 733.7745111957246,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION",
+      "text": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 252.600003205125,
+            "t": 733.2506830521219,
+            "r": 348.4938045236647,
+            "b": 724.612792316151,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "WASHINGTON, D.C. 20549",
+      "text": "WASHINGTON, D.C. 20549"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 270.000003444375,
+            "t": 699.7280263399854,
+            "r": 331.61782929162007,
+            "b": 685.7745105357245,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.100003102,
+            "t": 660.650682053872,
+            "r": 357.23962964391984,
+            "b": 643.0127911941509,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 241.800003056625,
+            "t": 642.650681806372,
+            "r": 360.6156796903405,
+            "b": 634.0127910704009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            50,
+            85
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+      "text": "CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 187.800002314125,
+            "t": 628.8506816166218,
+            "r": 413.89380542291474,
+            "b": 620.2127908806509,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "Date of Report (Date of earliest event reported): September 13, 2023",
+      "text": "Date of Report (Date of earliest event reported): September 13, 2023"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 206.700002574,
+            "t": 612.0093727884539,
+            "r": 394.4241051552064,
+            "b": 590.7468725152945,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "ULTA BEAUTY, INC.",
+      "text": "ULTA BEAUTY, INC.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 215.1000026895,
+            "t": 589.8506810803719,
+            "r": 387.3802550583534,
+            "b": 581.2127903444009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "(Exact name of registrant as specified in its charter)",
+      "text": "(Exact name of registrant as specified in its charter)"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 282.3000036135,
+            "t": 556.2506806183719,
+            "r": 320.1780041343225,
+            "b": 532.27235998307,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "001-33764 (Commission File Number)",
+      "text": "001-33764 (Commission File Number)"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 212.10000264825,
+            "t": 523.8506801728719,
+            "r": 394.78440516016053,
+            "b": 498.67235952107,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "1000 Remington Blvd., Suite 120, Bolingbrook, Illinois 60440 (Address of Principal Executive Offices and zip code)",
+      "text": "1000 Remington Blvd., Suite 120, Bolingbrook, Illinois 60440 (Address of Principal Executive Offices and zip code)"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 276.300003531,
+            "t": 490.2506797108719,
+            "r": 324.765679197403,
+            "b": 481.6127889749009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "(630) 410-4800",
+      "text": "(630) 410-4800"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 225.30000282974999,
+            "t": 481.38134365171857,
+            "r": 375.0498798888108,
+            "b": 474.07235918282004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "(Registrant's telephone number, including area code)",
+      "text": "(Registrant's telephone number, including area code)"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 275.70000352275,
+            "t": 465.6506793726219,
+            "r": 325.6788792099595,
+            "b": 457.0127886366509,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Not Applicable",
+      "text": "Not Applicable"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 206.700002574,
+            "t": 456.78134331346854,
+            "r": 393.07800513669747,
+            "b": 449.47235884457,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "(Former Name or Former Address, if Changed Since Last Report)",
+      "text": "(Former Name or Former Address, if Changed Since Last Report)"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 424.2506788033719,
+            "r": 529.7538820159907,
+            "b": 406.6127879436509,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 398.1401315693519,
+            "r": 382.2333799875839,
+            "b": 389.0604439523062,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 C.F.R. \u00a7230.425)",
+      "text": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 C.F.R. \u00a7230.425)"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 389.1401314456019,
+            "r": 382.6646299935136,
+            "b": 380.0604438285562,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 C.F.R. \u00a7240.14a-12)",
+      "text": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 C.F.R. \u00a7240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 380.1401313218519,
+            "r": 451.9552559462597,
+            "b": 371.0604437048062,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 C.F.R. \u00a7240.14d-2(b))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 C.F.R. \u00a7240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 371.1401311981019,
+            "r": 450.1927559220253,
+            "b": 362.0604435810562,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            108
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 C.F.R. \u00a7240.13e-4(c))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 C.F.R. \u00a7240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 354.05067783812194,
+            "r": 252.57780320481976,
+            "b": 345.4127871021509,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 130.800001530375,
+            "t": 336.65067759887194,
+            "r": 187.26705230679693,
+            "b": 328.0127868629009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 278.700003564,
+            "t": 336.65067759887194,
+            "r": 329.5840542636557,
+            "b": 328.0127868629009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Trading Symbol",
+      "text": "Trading Symbol"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 378.000004929375,
+            "t": 336.65067759887194,
+            "r": 516.071931827864,
+            "b": 328.0127868629009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Name of each exchange on which registered",
+      "text": "Name of each exchange on which registered"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 93.900001023,
+            "t": 327.05067746687195,
+            "r": 225.09450282692438,
+            "b": 318.4127867309009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "Common Stock, par value $0.01 per share",
+      "text": "Common Stock, par value $0.01 per share"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 293.400003766125,
+            "t": 327.05067746687195,
+            "r": 314.1348040512285,
+            "b": 318.4127867309009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "ULTA",
+      "text": "ULTA"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 389.400005086125,
+            "t": 327.05067746687195,
+            "r": 504.5309316691752,
+            "b": 318.4127867309009,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "The NASDAQ Global Select Market",
+      "text": "The NASDAQ Global Select Market"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 310.25067723587193,
+            "r": 524.320881941287,
+            "b": 292.6127863761509,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter)."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 130.50000152625,
+            "t": 284.7401300101019,
+            "r": 234.03420294984525,
+            "b": 275.6604423930562,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Emerging growth company \u2610",
+      "text": "Emerging growth company \u2610"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.90000073425,
+            "t": 267.6506766501219,
+            "r": 524.959431950067,
+            "b": 249.86044203830613,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 102.000001134375,
+            "t": 556.2506806183719,
+            "r": 180.14632720888696,
+            "b": 532.27235998307,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Delaware (State or Other Jurisdiction of Incorporation)",
+      "text": "Delaware (State or Other Jurisdiction of Incorporation)"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 437.100005742,
+            "t": 556.2506806183719,
+            "r": 488.7123814516701,
+            "b": 532.27235998307,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "38-4022268 (IRS Employer Identification No.)",
+      "text": "38-4022268 (IRS Employer Identification No.)"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 763.250680429372,
+            "r": 470.620881202912,
+            "b": 745.612789569651,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            156
+          ]
+        }
+      ],
+      "orig": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.",
+      "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 736.2506800581219,
+            "r": 512.834406783348,
+            "b": 709.612789074651,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            324
+          ]
+        }
+      ],
+      "orig": "(c) On September 13, 2023, Kecia L. Steelman, the current Chief Operating Officer of Ulta Beauty, Inc. (the 'Company'), was named President and Chief Operating Officer of the Company.  A copy of the press release announcing this promotion is filed as Exhibit 99 to this Current Report on Form 8-K and is incorporated herein.",
+      "text": "(c) On September 13, 2023, Kecia L. Steelman, the current Chief Operating Officer of Ulta Beauty, Inc. (the 'Company'), was named President and Chief Operating Officer of the Company.  A copy of the press release announcing this promotion is filed as Exhibit 99 to this Current Report on Form 8-K and is incorporated herein."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 695.450679497122,
+            "r": 255.53752824551597,
+            "b": 686.812788761151,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Item 9.01 Financial Statements and Exhibits.",
+      "text": "Item 9.01 Financial Statements and Exhibits.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.700001254,
+            "t": 677.450679249622,
+            "r": 185.14762727765486,
+            "b": 668.812788513651,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "(a) Not applicable",
+      "text": "(a) Not applicable",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.700001254,
+            "t": 658.850678993872,
+            "r": 185.14762727765486,
+            "b": 650.212788257901,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "(b) Not applicable",
+      "text": "(b) Not applicable",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.700001254,
+            "t": 640.2506787381219,
+            "r": 185.14762727765486,
+            "b": 631.612788002151,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "(c) Not applicable",
+      "text": "(c) Not applicable",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.700001254,
+            "t": 621.650678482372,
+            "r": 390.43440510034804,
+            "b": 613.012787746401,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits.  The exhibits listed in the exhibit index below are being filed herewith.",
+      "text": "(d) Exhibits.  The exhibits listed in the exhibit index below are being filed herewith.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 272.10000347325,
+            "t": 601.8506782101219,
+            "r": 329.40667926121677,
+            "b": 593.212787474151,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "EXHIBIT INDEX",
+      "text": "EXHIBIT INDEX",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 296.10000380325,
+            "t": 519.6506770798719,
+            "r": 299.96880385644596,
+            "b": 511.0127863439011,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "2",
+      "text": "2"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 699.6506840196218,
+            "r": 165.23130200380538,
+            "b": 691.0127932836508,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Date:  September 18, 2023",
+      "text": "Date:  September 18, 2023"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 275.400003518625,
+            "t": 763.2506848941218,
+            "r": 326.01810421462386,
+            "b": 754.6127941581508,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "SIGNATURES",
+      "text": "SIGNATURES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 745.250684646622,
+            "r": 512.2882567758385,
+            "b": 727.6127937869007,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            195
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, as amended, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 283.50000363,
+            "t": 717.6506842671217,
+            "r": 357.0687796415707,
+            "b": 709.0127935311507,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "ULTA BEAUTY, INC.",
+      "text": "ULTA BEAUTY, INC."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 283.50000363,
+            "t": 699.6506840196218,
+            "r": 457.7771310263104,
+            "b": 672.4127930279008,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            82
+          ]
+        }
+      ],
+      "orig": "By: /s/ Jodi J. Caro Jodi J. Caro General Counsel, Chief Risk & Compliance Officer",
+      "text": "By: /s/ Jodi J. Caro Jodi J. Caro General Counsel, Chief Risk & Compliance Officer"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 296.10000380325,
+            "t": 672.0506836401219,
+            "r": 373.9938048742897,
+            "b": 663.4127929041508,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "And Corporate Secretary",
+      "text": "And Corporate Secretary"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 296.10000380325,
+            "t": 616.8506828811219,
+            "r": 299.96880385644596,
+            "b": 608.2127921451508,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "3",
+      "text": "3"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 469.5000061875,
+            "t": 772.0546874914769,
+            "r": 519.0553568688861,
+            "b": 761.4234373548973,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Exhibit 99.1",
+      "text": "Exhibit 99.1"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 122.10000141075,
+            "t": 670.6546860972269,
+            "r": 478.970481317719,
+            "b": 660.0234359606472,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "KECIA L. STEELMAN NAMED PRESIDENT AND CHIEF OPERATING OFFICER",
+      "text": "KECIA L. STEELMAN NAMED PRESIDENT AND CHIEF OPERATING OFFICER",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 647.854685783727,
+            "r": 505.32143168004455,
+            "b": 625.8234354903973,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            205
+          ]
+        }
+      ],
+      "orig": "Bolingbrook, IL - September 18, 2023 - Ulta Beauty, Inc. (NASDAQ: ULTA) today announced that Kecia L. Steelman, chief operating officer, has been named President and Chief Operating Officer of Ulta Beauty.",
+      "text": "Bolingbrook, IL - September 18, 2023 - Ulta Beauty, Inc. (NASDAQ: ULTA) today announced that Kecia L. Steelman, chief operating officer, has been named President and Chief Operating Officer of Ulta Beauty."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 613.6546853134769,
+            "r": 514.6398818081732,
+            "b": 546.0234343931472,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            560
+          ]
+        }
+      ],
+      "orig": "'Kecia is a talented executive with a proven track record of driving operational excellence while fostering a caring and inclusive culture and creating exceptional guest experiences,' said Dave Kimbell, chief executive officer. 'Over the last year, Kecia has increased her scope and influence within our organization, and this expanded role recognizes her value to the company and her many contributions to our success, while also demonstrating our ongoing confidence in her leadership to help us drive profitable growth for the Company over the coming years.'",
+      "text": "'Kecia is a talented executive with a proven track record of driving operational excellence while fostering a caring and inclusive culture and creating exceptional guest experiences,' said Dave Kimbell, chief executive officer. 'Over the last year, Kecia has increased her scope and influence within our organization, and this expanded role recognizes her value to the company and her many contributions to our success, while also demonstrating our ongoing confidence in her leadership to help us drive profitable growth for the Company over the coming years.'"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 533.8546842162269,
+            "r": 506.3055066935756,
+            "b": 500.42343376614724,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            311
+          ]
+        }
+      ],
+      "orig": "As President and Chief Operating Officer, Ms. Steelman has responsibility for corporate strategy, information technology, store and services operations, supply chain, Ulta Beauty at Target, loss prevention, and enterprisewide transformation and optimization efforts. She will continue to report to Dave Kimbell.",
+      "text": "As President and Chief Operating Officer, Ms. Steelman has responsibility for corporate strategy, information technology, store and services operations, supply chain, Ulta Beauty at Target, loss prevention, and enterprisewide transformation and optimization efforts. She will continue to report to Dave Kimbell."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 488.25468358922694,
+            "r": 522.2808069132359,
+            "b": 409.22343251214727,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            745
+          ]
+        }
+      ],
+      "orig": "Ms. Steelman was named Chief Operating Officer in June 2021 after serving as Chief Store Operations Officer since September 2015.  Ms. Steelman joined Ulta Beauty as Senior Vice President, Store Operations in July 2014. Prior to joining Ulta Beauty, Ms. Steelman was Group Vice President at Family Dollar Stores from 2011 to 2014, after joining the company in 2009 as Vice President, Store Development and Store Operations. From 2005 to 2009, she was Vice President, General Manager of Expo Design Center, Home Depot Design Center, and YardBIRDs as well as Director of New Store Innovations at the Home Depot Corporation. Ms. Steelman also served in a variety of retail operations and merchandising roles at Target Corporation from 1993 to 2005.",
+      "text": "Ms. Steelman was named Chief Operating Officer in June 2021 after serving as Chief Store Operations Officer since September 2015.  Ms. Steelman joined Ulta Beauty as Senior Vice President, Store Operations in July 2014. Prior to joining Ulta Beauty, Ms. Steelman was Group Vice President at Family Dollar Stores from 2011 to 2014, after joining the company in 2009 as Vice President, Store Development and Store Operations. From 2005 to 2009, she was Vice President, General Manager of Expo Design Center, Home Depot Design Center, and YardBIRDs as well as Director of New Store Innovations at the Home Depot Corporation. Ms. Steelman also served in a variety of retail operations and merchandising roles at Target Corporation from 1993 to 2005."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 397.05468233522697,
+            "r": 158.63347691308527,
+            "b": 386.4234321986473,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "About Ulta Beauty",
+      "text": "About Ulta Beauty",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 376.05468204647696,
+            "r": 518.0115068545331,
+            "b": 308.42343112614725,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            624
+          ]
+        }
+      ],
+      "orig": "At Ulta Beauty, the possibilities are beautiful. Ulta Beauty is the largest U.S. beauty retailer and the premier beauty destination for cosmetics, fragrance, skin care products, hair care products and salon services. In 1990, the Company reinvented the beauty retail experience by offering a new way to shop for beauty - bringing together All Things Beauty, All in One Place\u00ae. Today, Ulta Beauty operates more than 1,350 retail stores across 50 states and also distributes its products through its website, which includes a collection of tips, tutorials, and social content. For more information, visit https://www.ulta.com.",
+      "text": "At Ulta Beauty, the possibilities are beautiful. Ulta Beauty is the largest U.S. beauty retailer and the premier beauty destination for cosmetics, fragrance, skin care products, hair care products and salon services. In 1990, the Company reinvented the beauty retail experience by offering a new way to shop for beauty - bringing together All Things Beauty, All in One Place\u00ae. Today, Ulta Beauty operates more than 1,350 retail stores across 50 states and also distributes its products through its website, which includes a collection of tips, tutorials, and social content. For more information, visit https://www.ulta.com."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 296.254680949227,
+            "r": 212.95560266001448,
+            "b": 251.4234303423973,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            90
+          ]
+        }
+      ],
+      "orig": "Investor Contacts: Kiley Rawlins, CFA Vice President, Investor Relations krawlins@ulta.com",
+      "text": "Investor Contacts: Kiley Rawlins, CFA Vice President, Investor Relations krawlins@ulta.com"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 760.654684299477,
+            "r": 218.29935273349105,
+            "b": 727.2234338493975,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Mary Kate Boyce Senior Manager, Investor Relations mboyce@ulta.com",
+      "text": "Mary Kate Boyce Senior Manager, Investor Relations mboyce@ulta.com"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 81.900000858,
+            "t": 715.054683672477,
+            "r": 181.7837272314012,
+            "b": 670.2234330656474,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            75
+          ]
+        }
+      ],
+      "orig": "Media Contact: Crystal Carroll Director, Public Relations ccarroll@ulta.com",
+      "text": "Media Contact: Crystal Carroll Director, Public Relations ccarroll@ulta.com"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 240.09698486328125,
+            "t": 746.6697120666504,
+            "r": 360.6845397949219,
+            "b": 697.4050521850586,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 121.0,
+          "height": 50.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 81.1037826538086,
+            "t": 583.6895446777344,
+            "r": 463.5124816894531,
+            "b": 556.4039154052734,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 81.900000858,
+              "t": 208.14932203737806,
+              "r": 117.39690134608237,
+              "b": 216.78721277334898,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Exhibit No.",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 139.50000165,
+              "t": 208.14932203737806,
+              "r": 176.265677155528,
+              "b": 216.78721277334898,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Description",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 81.900000858,
+              "t": 217.1493221611281,
+              "r": 95.5188010452585,
+              "b": 225.78721289709904,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "99.1",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 139.50000165,
+              "t": 217.1493221611281,
+              "r": 340.15942940906706,
+              "b": 225.78721289709904,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Press release issued by Ulta Beauty, Inc. on September 18, 2023",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 81.900000858,
+              "t": 226.14932228487805,
+              "r": 93.56880101844601,
+              "b": 234.78721302084898,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "104",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 139.50000165,
+              "t": 226.14932228487805,
+              "r": 463.1115060996581,
+              "b": 234.78721302084898,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Cover Page Interactive Data File (the cover page tags are embedded within the Inline XBRL document)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 2,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 81.900000858,
+                "t": 208.14932203737806,
+                "r": 117.39690134608237,
+                "b": 216.78721277334898,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Exhibit No.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 139.50000165,
+                "t": 208.14932203737806,
+                "r": 176.265677155528,
+                "b": 216.78721277334898,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Description",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 81.900000858,
+                "t": 217.1493221611281,
+                "r": 95.5188010452585,
+                "b": 225.78721289709904,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "99.1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 139.50000165,
+                "t": 217.1493221611281,
+                "r": 340.15942940906706,
+                "b": 225.78721289709904,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Press release issued by Ulta Beauty, Inc. on September 18, 2023",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 81.900000858,
+                "t": 226.14932228487805,
+                "r": 93.56880101844601,
+                "b": 234.78721302084898,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "104",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 139.50000165,
+                "t": 226.14932228487805,
+                "r": 463.1115060996581,
+                "b": 234.78721302084898,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Cover Page Interactive Data File (the cover page tags are embedded within the Inline XBRL document)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 5
+    }
+  }
+}

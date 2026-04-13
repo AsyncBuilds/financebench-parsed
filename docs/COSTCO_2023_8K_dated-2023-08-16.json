@@ -1,0 +1,1827 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "COSTCO_2023_8K_dated-2023-08-16",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 1291022040366296859,
+    "filename": "COSTCO_2023_8K_dated-2023-08-16.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/groups/6"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/6"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/15"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/38"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        },
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 249.98200243358278,
+            "t": 732.7812090268892,
+            "r": 362.23232864428934,
+            "b": 724.8875715828442,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "UNITED STATES",
+      "text": "UNITED STATES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 154.30076322430125,
+            "t": 715.2312110061392,
+            "r": 458.35937196774404,
+            "b": 707.3375735620941,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "SECURITIES AND EXCHANGE COMMISSION",
+      "text": "SECURITIES AND EXCHANGE COMMISSION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 252.94567734934608,
+            "t": 698.8645129626142,
+            "r": 359.71497054564145,
+            "b": 693.683503857287,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Washington, D.C. 20549",
+      "text": "Washington, D.C. 20549"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 271.5398125023407,
+            "t": 656.506217629014,
+            "r": 341.1242057617668,
+            "b": 648.6125801849689,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 262.22692630262736,
+            "t": 609.089523087239,
+            "r": 350.428455445454,
+            "b": 603.9085139819117,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT",
+      "text": "CURRENT REPORT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 219.6070058592077,
+            "t": 597.6145243813639,
+            "r": 393.089232149266,
+            "b": 580.9585165701616,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+      "text": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 162.64334378344347,
+            "t": 563.8645281876138,
+            "r": 450.06081035413746,
+            "b": 558.6835190822865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "Date of Report (Date of earliest event reported): August 16, 2023",
+      "text": "Date of Report (Date of earliest event reported): August 16, 2023"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 125.90857892630899,
+            "t": 519.6479329529136,
+            "r": 486.6622636578065,
+            "b": 509.04166717015073,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "COSTCO WHOLESALE CORPORATION",
+      "text": "COSTCO WHOLESALE CORPORATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 206.62380757342407,
+            "t": 499.44817804734726,
+            "r": 406.0388126038406,
+            "b": 495.00731309992386,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "(Exact name of registrant as specified in its charter)",
+      "text": "(Exact name of registrant as specified in its charter)"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 117.0070174302074,
+            "t": 456.92318284322215,
+            "r": 163.04807387279894,
+            "b": 452.48231789579876,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Washington",
+      "text": "Washington"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 100.66990989767024,
+            "t": 446.1830968704724,
+            "r": 179.3977348331385,
+            "b": 435.3053252482329,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "(State or other jurisdiction of incorporation)",
+      "text": "(State or other jurisdiction of incorporation)"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 294.55309115695405,
+            "t": 456.92318284322215,
+            "r": 324.27945276448065,
+            "b": 452.48231789579876,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "0-20355",
+      "text": "0-20355"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 289.46949798027043,
+            "t": 445.5080969465974,
+            "r": 329.35927368580815,
+            "b": 435.3053252482329,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "(Commission File No.)",
+      "text": "(Commission File No.)"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 267.78512542578596,
+            "t": 414.398187639097,
+            "r": 344.9210036940722,
+            "b": 400.5073237574236,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "999 Lake Drive Issaquah, WA 98027",
+      "text": "999 Lake Drive Issaquah, WA 98027"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 227.6120864564124,
+            "t": 395.55810257984723,
+            "r": 385.09235053360896,
+            "b": 392.1053301202328,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            53
+          ]
+        }
+      ],
+      "orig": "(Address of principal executive offices and zip code)",
+      "text": "(Address of principal executive offices and zip code)"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 179.10701042670757,
+            "t": 376.5981919020969,
+            "r": 433.58856365184073,
+            "b": 372.15732695467347,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            64
+          ]
+        }
+      ],
+      "orig": "Registrant's telephone number, including area code: 425-313-8100",
+      "text": "Registrant's telephone number, including area code: 425-313-8100"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 336.10215169915074,
+            "r": 565.2794470250338,
+            "b": 322.2082584617105,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 307.07715497252565,
+            "r": 371.3158739498171,
+            "b": 302.5941473862955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "text": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 296.2771561905256,
+            "r": 372.38769539393945,
+            "b": 291.79414860429546,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "text": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 285.47715740852556,
+            "r": 453.3995508676016,
+            "b": 280.9941498222954,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 274.6771586265255,
+            "r": 452.489882090192,
+            "b": 270.1941510402954,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 249.70216144315043,
+            "r": 223.53703388598782,
+            "b": 245.25826713996025,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 94.06756689226788,
+            "t": 238.9581202408467,
+            "r": 148.20716064380892,
+            "b": 235.50534778123233,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 298.13902825253996,
+            "t": 238.9581202408467,
+            "r": 353.0750872444449,
+            "b": 235.50534778123233,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Trading Symbol(s)",
+      "text": "Trading Symbol(s)"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 444.0761245440771,
+            "t": 238.9581202408467,
+            "r": 577.0696747270767,
+            "b": 235.50534778123233,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Name of each exchange on which registered",
+      "text": "Name of each exchange on which registered"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 40.784760401384915,
+            "t": 228.09820864959647,
+            "r": 201.4993338363509,
+            "b": 223.65734370217308,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "Common Stock, par value $.005 per share",
+      "text": "Common Stock, par value $.005 per share"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 314.3495766743502,
+            "t": 228.09820864959647,
+            "r": 336.8500133368007,
+            "b": 223.65734370217308,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "COST",
+      "text": "COST"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 493.01361902501475,
+            "t": 228.09820864959647,
+            "r": 528.1149342863661,
+            "b": 223.65734370217308,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "NASDAQ",
+      "text": "NASDAQ"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 202.45216677190035,
+            "r": 584.6316610925344,
+            "b": 188.5582735344601,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            220
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR \u00a7230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR \u00a7240.12b-2).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR \u00a7230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR \u00a7240.12b-2)."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 172.75217012140024,
+            "r": 123.79788534934832,
+            "b": 168.26916253517015,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Emerging growth company \u2610",
+      "text": "Emerging growth company \u2610"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 153.1771723290252,
+            "r": 573.2212474593751,
+            "b": 139.91916573241997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 453.87416693907556,
+            "t": 456.92318284322215,
+            "r": 497.1150279124668,
+            "b": 452.48231789579876,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "91-1223280",
+      "text": "91-1223280"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 448.9065927493076,
+            "t": 445.5080969465974,
+            "r": 502.08370305458277,
+            "b": 435.3053252482329,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "(I.R.S. Employer Identification No.)",
+      "text": "(I.R.S. Employer Identification No.)"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 728.9201719553027,
+            "r": 548.8614942138996,
+            "b": 713.1827187970838,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.",
+      "text": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 699.2201753048026,
+            "r": 593.9982000009826,
+            "b": 672.6837518560411,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            387
+          ]
+        }
+      ],
+      "orig": "(d) On August 16, 2023, the Board of Directors elected Helena Buonanno Foulkes as a director. She was not appointed to serve as a member of any committees of the Board. Her compensation will be the standard fees paid to all non-executive board members and participation in the Company's 2019 Incentive Plan. Additional information is included in the press release attached as an exhibit.",
+      "text": "(d) On August 16, 2023, the Board of Directors elected Helena Buonanno Foulkes as a director. She was not appointed to serve as a member of any committees of the Board. Her compensation will be the standard fees paid to all non-executive board members and participation in the Company's 2019 Incentive Plan. Additional information is included in the press release attached as an exhibit."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 658.7201798723025,
+            "r": 214.2361730147031,
+            "b": 653.7827254960836,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Item 9.01. Financial Statements and Exhibits",
+      "text": "Item 9.01. Financial Statements and Exhibits",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 639.8201820038024,
+            "r": 65.72669152023545,
+            "b": 634.883756119041,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits.",
+      "text": "(d) Exhibits."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 50.62499366662517,
+            "t": 620.9201841353024,
+            "r": 230.70757591905627,
+            "b": 615.983758250541,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "99.1.    Press release dated August 16, 2023.",
+      "text": "99.1.    Press release dated August 16, 2023."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 19.12148159452157,
+            "t": 518.3201957063021,
+            "r": 113.17151680005139,
+            "b": 513.3837698215407,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Dated: August 16, 2023",
+      "text": "Dated: August 16, 2023"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 280.19879927579933,
+            "t": 599.3201865713023,
+            "r": 332.02367529363244,
+            "b": 594.3837606865409,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "SIGNATURE",
+      "text": "SIGNATURE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 577.7201890073022,
+            "r": 593.994129230903,
+            "b": 561.9837643405408,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            184
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, hereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, hereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 308.38004609758065,
+            "t": 543.2951928896772,
+            "r": 474.192416643382,
+            "b": 538.3587670049158,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "COSTCO WHOLESALE CORPORATION",
+      "text": "COSTCO WHOLESALE CORPORATION"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 308.38004609758065,
+            "t": 519.6701955540522,
+            "r": 321.3801970281987,
+            "b": 514.7337696692907,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "By:",
+      "text": "By:"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 340.3898047375909,
+            "t": 519.6701955540522,
+            "r": 405.90893958327257,
+            "b": 514.7337696692907,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "/s/ John Sullivan",
+      "text": "/s/ John Sullivan"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 340.3898047375909,
+            "t": 506.1701970765521,
+            "r": 393.9105007789299,
+            "b": 501.23377119179065,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "John Sullivan",
+      "text": "John Sullivan"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 340.3898047375909,
+            "t": 493.34519852292703,
+            "r": 572.2967296984261,
+            "b": 478.28377378004063,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "Executive Vice President, General Counsel and Corporate Secretary",
+      "text": "Executive Vice President, General Counsel and Corporate Secretary"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 543.9866567763884,
+            "t": 701.240733955633,
+            "r": 593.9926174816115,
+            "b": 696.3076731802105,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Exhibit 99.1",
+      "text": "Exhibit 99.1"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 648.5907398933828,
+            "r": 79.25846640969019,
+            "b": 643.6576791179605,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Press Release",
+      "text": "Press Release",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 141.401939929002,
+            "t": 629.0157421010076,
+            "r": 470.8168612290695,
+            "b": 624.0826813255853,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "COSTCO WHOLESALE CORPORATION ANNOUNCES NEW BOARD MEMBER",
+      "text": "COSTCO WHOLESALE CORPORATION ANNOUNCES NEW BOARD MEMBER",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 610.1201378333042,
+            "r": 593.9981586234869,
+            "b": 561.9837168205427,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            622
+          ]
+        }
+      ],
+      "orig": "ISSAQUAH, Wash., August  16,  2023  -  Costco  Wholesale  Corporation  ('Costco'  or  the  'Company')  (Nasdaq:  COST)  today  announced  the election to its Board of Directors of Helena Buonanno Foulkes. Most recently, Ms. Foulkes was CEO of Hudson's Bay Company. Previously she spent 25 years at CVS Health, including as President of CVS Pharmacy and Executive Vice President of CVS Health. Ms. Foulkes is also a member of the boards of directors of Follett  Higher  Education,  PM  Pediatrics,  Harry's  Inc.,  and  Skillsoft.  She  recently  completed  a  term  as President of Harvard University's Board of Overseers.",
+      "text": "ISSAQUAH, Wash., August  16,  2023  -  Costco  Wholesale  Corporation  ('Costco'  or  the  'Company')  (Nasdaq:  COST)  today  announced  the election to its Board of Directors of Helena Buonanno Foulkes. Most recently, Ms. Foulkes was CEO of Hudson's Bay Company. Previously she spent 25 years at CVS Health, including as President of CVS Pharmacy and Executive Vice President of CVS Health. Ms. Foulkes is also a member of the boards of directors of Follett  Higher  Education,  PM  Pediatrics,  Harry's  Inc.,  and  Skillsoft.  She  recently  completed  a  term  as President of Harvard University's Board of Overseers."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 548.0201448368041,
+            "r": 593.999311860857,
+            "b": 521.4837213880426,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            359
+          ]
+        }
+      ],
+      "orig": "Hamilton (Tony) James, Chairman of the Board, stated: \"We are very pleased to welcome Helena as a member of our Board. She is widely recognized  as  a  leading  retail  executive  and  advocate  for  education.  She  also  brings  substantial  experience  in  healthcare  and  as  a  board member of prominent companies. We look forward to her contributions.\"",
+      "text": "Hamilton (Tony) James, Chairman of the Board, stated: \"We are very pleased to welcome Helena as a member of our Board. She is widely recognized  as  a  leading  retail  executive  and  advocate  for  education.  She  also  brings  substantial  experience  in  healthcare  and  as  a  board member of prominent companies. We look forward to her contributions.\""
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 507.520149404304,
+            "r": 593.9987603618882,
+            "b": 480.98372595554247,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            413
+          ]
+        }
+      ],
+      "orig": "Costco currently operates 858 warehouses, including 590 in the United States and Puerto Rico, 107 in Canada, 40 in Mexico, 32 in Japan, 29 in the United Kingdom, 18 in Korea, 15 in Australia, 14 in Taiwan, four each in China and Spain, two in France, and one each in Iceland, New Zealand and Sweden. Costco also operates e-commerce sites in the U.S., Canada, the U.K., Mexico, Korea, Taiwan, Japan, and Australia.",
+      "text": "Costco currently operates 858 warehouses, including 590 in the United States and Puerto Rico, 107 in Canada, 40 in Mexico, 32 in Japan, 29 in the United Kingdom, 18 in Korea, 15 in Australia, 14 in Taiwan, four each in China and Spain, two in France, and one each in Iceland, New Zealand and Sweden. Costco also operates e-commerce sites in the U.S., Canada, the U.K., Mexico, Korea, Taiwan, Japan, and Australia."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 464.31576067550714,
+            "r": 212.01462174967835,
+            "b": 459.38269990008484,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "CONTACTS:    Costco Wholesale Corporation",
+      "text": "CONTACTS:    Costco Wholesale Corporation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 83.02499001262527,
+            "t": 453.5201554943037,
+            "r": 209.58198367209232,
+            "b": 426.9837320455422,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "Richard Galanti, 425/313-8203 David Sherwood, 425/313-8239 Josh Dahmen, 425/313-8254",
+      "text": "Richard Galanti, 425/313-8203 David Sherwood, 425/313-8239 Josh Dahmen, 425/313-8254"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 461.1824035644531,
+            "t": 692.9198989868164,
+            "r": 593.0084228515625,
+            "b": 654.973876953125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 132.0,
+          "height": 38.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    }
+  }
+}

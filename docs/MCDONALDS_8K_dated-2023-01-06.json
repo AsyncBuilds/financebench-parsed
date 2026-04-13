@@ -1,0 +1,2594 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "MCDONALDS_8K_dated-2023-01-06",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 15194486758022543417,
+    "filename": "MCDONALDS_8K_dated-2023-01-06.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/groups/6"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/groups/7"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        },
+        {
+          "$ref": "#/texts/66"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/68"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/73"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        },
+        {
+          "$ref": "#/texts/76"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 242.71520975311557,
+            "t": 759.526176566326,
+            "r": 369.50708954630795,
+            "b": 751.4036733433799,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "UNITED STATES",
+      "text": "UNITED STATES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 132.15232822215276,
+            "t": 741.301178621701,
+            "r": 480.0646960203658,
+            "b": 733.1786753987549,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "SECURITIES AND EXCHANGE COMMISSION",
+      "text": "SECURITIES AND EXCHANGE COMMISSION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 243.05270971505308,
+            "t": 724.2257897874255,
+            "r": 369.1722277540728,
+            "b": 718.8107876387947,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "WASHINGTON, DC 20549",
+      "text": "WASHINGTON, DC 20549"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 243.12653445672728,
+            "t": 701.4325056471592,
+            "r": 369.09489810904387,
+            "b": 696.9211320159251,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "____________________________",
+      "text": "____________________________"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 266.2874693446883,
+            "t": 666.3761870715757,
+            "r": 345.91900262402015,
+            "b": 658.2536838486296,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 207.6890384532897,
+            "t": 631.0758002926752,
+            "r": 404.5306181539318,
+            "b": 601.3608008845445,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934",
+      "text": "CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 183.46287268546305,
+            "t": 582.6325190451589,
+            "r": 428.7563382530588,
+            "b": 578.1211454139248,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "Date of report (Date of earliest event reported): January 6, 2023",
+      "text": "Date of report (Date of earliest event reported): January 6, 2023"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 243.12653445672728,
+            "t": 561.0325214811588,
+            "r": 369.09489810904387,
+            "b": 556.5211478499247,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "____________________________",
+      "text": "____________________________"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 150.61990763942,
+            "t": 536.3015925011007,
+            "r": 461.6050334072055,
+            "b": 525.4715882038392,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "McDONALD'S CORPORATION",
+      "text": "McDONALD'S CORPORATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 208.2796633866803,
+            "t": 514.4575267337837,
+            "r": 403.94091853790843,
+            "b": 509.94615310254954,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "(Exact Name of Registrant as Specified in Charter)",
+      "text": "(Exact Name of Registrant as Specified in Charter)"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 34.11913615311927,
+            "t": 492.8575291697837,
+            "r": 140.50154646283113,
+            "b": 466.7461579745494,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Delaware (State or Other Jurisdiction of Incorporation)",
+      "text": "Delaware (State or Other Jurisdiction of Incorporation)"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 274.4718434216727,
+            "t": 492.8575291697837,
+            "r": 326.19566842834604,
+            "b": 466.7461579745494,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "1-5231 (Commission File Number)",
+      "text": "1-5231 (Commission File Number)"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 472.383933851585,
+            "t": 492.8575291697837,
+            "r": 542.8632625305543,
+            "b": 466.7461579745494,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "36-2361282 (IRS Employer Identification No.)",
+      "text": "36-2361282 (IRS Employer Identification No.)"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 229.22575477442646,
+            "t": 438.1825353359085,
+            "r": 382.9956717775671,
+            "b": 412.0711641406742,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            85
+          ]
+        }
+      ],
+      "orig": "110 North Carpenter Street Chicago, Illinois (Address of Principal Executive Offices)",
+      "text": "110 North Carpenter Street Chicago, Illinois (Address of Principal Executive Offices)"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 285.24020495724073,
+            "t": 394.98254020790836,
+            "r": 326.9821452646489,
+            "b": 379.67116779467415,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "60607 (Zip Code)",
+      "text": "60607 (Zip Code)"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 243.12653445672728,
+            "t": 362.5825438619083,
+            "r": 369.09489810904387,
+            "b": 358.07117023067406,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "____________________________",
+      "text": "____________________________"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.98395577558443,
+            "t": 351.78254507990823,
+            "r": 334.230558580967,
+            "b": 347.27117144867407,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "(630) 623-3000",
+      "text": "(630) 623-3000"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 204.5460700577467,
+            "t": 340.9825462979082,
+            "r": 407.6585265861449,
+            "b": 336.471172666674,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "(Registrant's telephone number, including area code)",
+      "text": "(Registrant's telephone number, including area code)"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 243.12653445672728,
+            "t": 319.38254873390815,
+            "r": 369.09489810904387,
+            "b": 314.87117510267393,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "____________________________",
+      "text": "____________________________"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.48824933148916,
+            "t": 308.5825499519081,
+            "r": 334.7301923410846,
+            "b": 304.07117632067394,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Not Applicable",
+      "text": "Not Applicable"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 179.48669788388727,
+            "t": 297.78255116990806,
+            "r": 432.71946455732785,
+            "b": 293.2711775386739,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "(Former Name or Former Address, if Changed Since Last Report)",
+      "text": "(Former Name or Former Address, if Changed Since Last Report)"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 276.18255360590797,
+            "r": 582.718333814566,
+            "b": 260.8711811926738,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below):",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below):"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 243.7825572599079,
+            "r": 369.76603979457605,
+            "b": 237.9403539822888,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "text": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 220.83255984815787,
+            "r": 370.60954237944776,
+            "b": 214.99035657053867,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "text": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 197.88256243640774,
+            "r": 450.56102535269656,
+            "b": 192.04035915878865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 174.93256502465772,
+            "r": 448.54014551060686,
+            "b": 169.09036174703863,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 151.9825676129076,
+            "r": 225.12018406169003,
+            "b": 147.47119398167342,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 93.83553566843584,
+            "t": 130.3825700489076,
+            "r": 161.39324063520905,
+            "b": 125.87119641767345,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 261.6679386156688,
+            "t": 130.3825700489076,
+            "r": 333.24562528076746,
+            "b": 125.87119641767345,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Trading Symbol(s)",
+      "text": "Trading Symbol(s)"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 392.40698637120823,
+            "t": 130.3825700489076,
+            "r": 559.5065954308687,
+            "b": 125.87119641767345,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Name of each exchange on which registered",
+      "text": "Name of each exchange on which registered"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 69.38788217558812,
+            "t": 118.23257141915758,
+            "r": 185.84444480958993,
+            "b": 113.72119778792342,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Common Stock, $0.01 par value",
+      "text": "Common Stock, $0.01 par value"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 287.2124669848134,
+            "t": 118.23257141915758,
+            "r": 307.71220378365206,
+            "b": 113.72119778792342,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "MCD",
+      "text": "MCD"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 427.47534516627627,
+            "t": 118.23257141915758,
+            "r": 524.4382877962253,
+            "b": 113.72119778792342,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "New York Stock Exchange",
+      "text": "New York Stock Exchange"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 96.63257385515749,
+            "r": 585.5038669291417,
+            "b": 81.32120144192334,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter)."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 64.23257750915741,
+            "r": 158.40155886545796,
+            "b": 58.39037423153832,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Emerging growth company \u2610",
+      "text": "Emerging growth company \u2610"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 41.282580097407276,
+            "r": 561.4397946616974,
+            "b": 25.971207684173237,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 755.4325047411594,
+            "r": 112.02464648273316,
+            "b": 750.9211311099253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Item 8.01. Other Events.",
+      "text": "Item 8.01. Other Events.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 733.8325071771593,
+            "r": 591.0733667216787,
+            "b": 707.7211359819252,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            318
+          ]
+        }
+      ],
+      "orig": "On January 6, 2023, McDonald's Corporation (the 'Company') issued an employee communication introducing the Company's refreshed growth strategy, which will include a modernized organizational design. A copy of the employee communication is being filed as Exhibit 99.1 to this Form 8-K and is incorporated by reference.",
+      "text": "On January 6, 2023, McDonald's Corporation (the 'Company') issued an employee communication introducing the Company's refreshed growth strategy, which will include a modernized organizational design. A copy of the employee communication is being filed as Exhibit 99.1 to this Form 8-K and is incorporated by reference."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 690.6325120491592,
+            "r": 192.69230761521288,
+            "b": 686.1211384179251,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "Item 9.01. Financial Statements and Exhibits.",
+      "text": "Item 9.01. Financial Statements and Exhibits.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 669.0325144851591,
+            "r": 60.46484949018969,
+            "b": 664.5211408539251,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits",
+      "text": "(d) Exhibits"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 647.432516921159,
+            "r": 396.06105267723564,
+            "b": 642.921143289925,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "99.1 McDonald's Corporation Employee Communication Introducing Accelerating the Arches 2.0.",
+      "text": "99.1 McDonald's Corporation Employee Communication Introducing Accelerating the Arches 2.0.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 625.8325193571591,
+            "r": 347.23252010335653,
+            "b": 621.3211457259249,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ],
+      "orig": "104 Cover Page Interactive Date File (embedded within the Inline XBRL document)",
+      "text": "104 Cover Page Interactive Date File (embedded within the Inline XBRL document)"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 668.3575280012835,
+            "r": 37.70985854741188,
+            "b": 663.8461543700494,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Date:",
+      "text": "Date:"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 75.80038145240064,
+            "t": 668.3575280012835,
+            "r": 133.02476721001102,
+            "b": 663.8461543700494,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "January 6, 2023",
+      "text": "January 6, 2023"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 277.1929368647938,
+            "t": 755.4325181811587,
+            "r": 335.0280254645652,
+            "b": 750.9211445499246,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "SIGNATURES",
+      "text": "SIGNATURES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 733.8325206171586,
+            "r": 553.7442757186614,
+            "b": 718.5211482039246,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 306.1019213545025,
+            "t": 701.4325242711586,
+            "r": 435.64656948049725,
+            "b": 696.9211506399245,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "McDONALD'S CORPORATION",
+      "text": "McDONALD'S CORPORATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 346.6019167870026,
+            "t": 690.6325254891585,
+            "r": 389.578407790181,
+            "b": 686.1211518579244,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "(Registrant)",
+      "text": "(Registrant)"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 306.1019213545025,
+            "t": 668.3575280012835,
+            "r": 319.1020722851206,
+            "b": 663.8461543700494,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "By:",
+      "text": "By:"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 329.1257435079268,
+            "t": 669.0325279251585,
+            "r": 414.4197133788768,
+            "b": 664.5211542939244,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "/s/ Jeffrey J. Pochowicz",
+      "text": "/s/ Jeffrey J. Pochowicz"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 329.1257435079268,
+            "t": 656.8825292954084,
+            "r": 536.0605306840291,
+            "b": 630.7711581001743,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            96
+          ]
+        }
+      ],
+      "orig": "Jeffrey J. Pochowicz Corporate Vice President, Associate General Counsel and Assistant Secretary",
+      "text": "Jeffrey J. Pochowicz Corporate Vice President, Associate General Counsel and Assistant Secretary"
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 547.4987691303,
+            "t": 760.8324583401611,
+            "r": 593.9987763473823,
+            "b": 756.321084708927,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Exhibit 99.1",
+      "text": "Exhibit 99.1"
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 739.7157379685077,
+            "r": 101.24317768280308,
+            "b": 734.7826771930854,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Employee Message",
+      "text": "Employee Message",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 719.4657402522578,
+            "r": 234.05201874491587,
+            "b": 694.2826817605853,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "FROM: Chris Kempczinski TO: Global Employees SUBJECT: Introducing Accelerating the Arches 2.0",
+      "text": "FROM: Chris Kempczinski TO: Global Employees SUBJECT: Introducing Accelerating the Arches 2.0",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 678.961351218961,
+            "r": 275.56113568860945,
+            "b": 674.031655552878,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "This message is intended for McDonald's Global Employees",
+      "text": "This message is intended for McDonald's Global Employees",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 658.720140704304,
+            "r": 589.6955036026962,
+            "b": 613.2837193870425,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            672
+          ]
+        }
+      ],
+      "orig": "When we launched our Accelerating the Arches growth strategy in 2020, we made a commitment to embrace the changes taking place around us - to grow faster, to meet evolving customer expectations and to make our brand even stronger. We can take pride in what we've accomplished. We continue to outperform the industry in global comparable sales and market share in most of our major markets. Shareholders also recognize our success as McDonald's stock trades near an all-time high, generating returns that eclipse our restaurant peers, the Dow 30 and the S&P 500. As I said at Worldwide Convention in April, 'there's never been a better time to be part of brand McDonald's.'",
+      "text": "When we launched our Accelerating the Arches growth strategy in 2020, we made a commitment to embrace the changes taking place around us - to grow faster, to meet evolving customer expectations and to make our brand even stronger. We can take pride in what we've accomplished. We continue to outperform the industry in global comparable sales and market share in most of our major markets. Shareholders also recognize our success as McDonald's stock trades near an all-time high, generating returns that eclipse our restaurant peers, the Dow 30 and the S&P 500. As I said at Worldwide Convention in April, 'there's never been a better time to be part of brand McDonald's.'"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 597.9701475555539,
+            "r": 582.9866451728412,
+            "b": 572.7837239545424,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            345
+          ]
+        }
+      ],
+      "orig": "As we begin 2023 from a position of strength, we cannot stand still. As Ray Kroc used to say, 'If you're not green and growing, you're ripe and rotting.' Fortunately, there remains so much growth potential within our 'M-C-D' pillars. However, to realize the full potential of our strategy, we must also objectively assess areas we can do better.",
+      "text": "As we begin 2023 from a position of strength, we cannot stand still. As Ray Kroc used to say, 'If you're not green and growing, you're ripe and rotting.' Fortunately, there remains so much growth potential within our 'M-C-D' pillars. However, to realize the full potential of our strategy, we must also objectively assess areas we can do better."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 557.4701521230538,
+            "r": 589.0628804800767,
+            "b": 522.1587296639175,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            507
+          ]
+        }
+      ],
+      "orig": "When we say, 'we put our customers and people first,' it means that we have a laser-like focus on solving their problems. For our customers: Is our app the fastest? Are we providing a truly seamless experience? Are we offering the most delicious, innovative menu items? Are we expanding our restaurant footprint to places that are convenient for them? For our people: How can we make our restaurant teams' jobs easier? Are we offering everyone the potential for professional development and personal impact?",
+      "text": "When we say, 'we put our customers and people first,' it means that we have a laser-like focus on solving their problems. For our customers: Is our app the fastest? Are we providing a truly seamless experience? Are we offering the most delicious, innovative menu items? Are we expanding our restaurant footprint to places that are convenient for them? For our people: How can we make our restaurant teams' jobs easier? Are we offering everyone the potential for professional development and personal impact?"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 506.84515783242864,
+            "r": 590.5149873952766,
+            "b": 481.6587342314174,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            351
+          ]
+        }
+      ],
+      "orig": "While there's a lot for us to be proud of, you've also told us that there's more we can do. We're performing at a high level, but we can do even better . That's what I love about the McDonald's System - our restless ambition. We're never satisfied, which is why McDonald's continues to be one of the world's leading corporations after almost 70 years.",
+      "text": "While there's a lot for us to be proud of, you've also told us that there's more we can do. We're performing at a high level, but we can do even better . That's what I love about the McDonald's System - our restless ambition. We're never satisfied, which is why McDonald's continues to be one of the world's leading corporations after almost 70 years."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 466.34516239992854,
+            "r": 591.8922526379481,
+            "b": 420.9087410826671,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            615
+          ]
+        }
+      ],
+      "orig": "Over the past several months, the Global SLT and I have discussed how we can further elevate our performance. We concluded that to realize the full potential of the external opportunity, we must first address our internal opportunity - namely, how we work with each other. Today, we're divided into silos with a center, segments, and markets. This approach is outdated and self-limiting - we are trying to solve the same problems multiple times, aren't always sharing ideas and can be slow to innovate. Our customers and people don't think of our brand from the viewpoint of markets or segments, and neither can we.",
+      "text": "Over the past several months, the Global SLT and I have discussed how we can further elevate our performance. We concluded that to realize the full potential of the external opportunity, we must first address our internal opportunity - namely, how we work with each other. Today, we're divided into silos with a center, segments, and markets. This approach is outdated and self-limiting - we are trying to solve the same problems multiple times, aren't always sharing ideas and can be slow to innovate. Our customers and people don't think of our brand from the viewpoint of markets or segments, and neither can we."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 405.5951692511783,
+            "r": 586.2406729727921,
+            "b": 390.53271601683446,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            181
+          ]
+        }
+      ],
+      "orig": "As we look to the future: it must be the collective focus of our entire System to solve problems for our customers and people once and scale our innovations faster than ever before.",
+      "text": "As we look to the future: it must be the collective focus of our entire System to solve problems for our customers and people once and scale our innovations faster than ever before."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 372.89986043848285,
+            "r": 587.1146323367573,
+            "b": 348.0066923212519,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            374
+          ]
+        }
+      ],
+      "orig": "We'll do that through Accelerating the Arches 2.0 where we'll double down on our 'M-C-Ds,' while adding a 4 th  'D,' Restaurant Development. We must accelerate the pace of our restaurant openings to fully capture the increased demand we've driven over the past few years. We will also modernize our ways of working through a new effort, Accelerating the Organization (AtO) .",
+      "text": "We'll do that through Accelerating the Arches 2.0 where we'll double down on our 'M-C-Ds,' while adding a 4 th  'D,' Restaurant Development. We must accelerate the pace of our restaurant openings to fully capture the increased demand we've driven over the past few years. We will also modernize our ways of working through a new effort, Accelerating the Organization (AtO) ."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 332.6951774726781,
+            "r": 573.2227566939903,
+            "b": 317.6337527297919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            188
+          ]
+        }
+      ],
+      "orig": "Through Accelerating the Organization , we will evolve our culture to foster greater collaboration and develop 'one McDonald's way' to solve problems for our customers and people together.",
+      "text": "Through Accelerating the Organization , we will evolve our culture to foster greater collaboration and develop 'one McDonald's way' to solve problems for our customers and people together."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 302.3201808983031,
+            "r": 191.25124714385382,
+            "b": 297.38375501354176,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "This work is guided by a commitment to be:",
+      "text": "This work is guided by a commitment to be:"
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 34.42499549362513,
+            "t": 282.0701831820529,
+            "r": 544.757943706151,
+            "b": 276.3259801070599,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            126
+          ]
+        }
+      ],
+      "orig": "\u00b7 Faster, by leveraging our global scale to align resources and taking smarter risks to solve customer problems once together.",
+      "text": "Faster, by leveraging our global scale to align resources and taking smarter risks to solve customer problems once together.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 34.42499549362513,
+            "t": 755.9201676623024,
+            "r": 510.734388133252,
+            "b": 750.1759645873094,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "\u00b7 More Innovative, by pushing innovation out to the markets where we are closest to our customers and franchisees.",
+      "text": "More Innovative, by pushing innovation out to the markets where we are closest to our customers and franchisees.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 34.42499549362513,
+            "t": 734.9951700221775,
+            "r": 588.080587400319,
+            "b": 729.2509669471845,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            142
+          ]
+        }
+      ],
+      "orig": "\u00b7 More Efficient , by reducing work that does not align to enterprise priorities or can be more effectively performed at the enterprise level.",
+      "text": "More Efficient , by reducing work that does not align to enterprise priorities or can be more effectively performed at the enterprise level.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 714.0701723820525,
+            "r": 142.27331618497647,
+            "b": 709.1337464972912,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "And to provide our people with:",
+      "text": "And to provide our people with:"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 34.42499549362513,
+            "t": 693.8201746658024,
+            "r": 548.1958491814701,
+            "b": 678.758749922916,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            187
+          ]
+        }
+      ],
+      "orig": "\u00b7 More exciting career opportunities where they can make a bigger impact , by providing clear career paths for growth and development that capitalize on the global nature of our business.",
+      "text": "More exciting career opportunities where they can make a bigger impact , by providing clear career paths for growth and development that capitalize on the global nature of our business.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 663.4451780914274,
+            "r": 588.7420351384799,
+            "b": 638.2587544904159,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            352
+          ]
+        }
+      ],
+      "orig": "I have long believed the best solutions - and the blueprints for our future - exist in our markets, and in our restaurants. The next great ideas will come from within our System. We proved that during the pandemic by making big decisions and scaling them with speed and agility - driving growth while operating together. We must build on this momentum.",
+      "text": "I have long believed the best solutions - and the blueprints for our future - exist in our markets, and in our restaurants. The next great ideas will come from within our System. We proved that during the pandemic by making big decisions and scaling them with speed and agility - driving growth while operating together. We must build on this momentum."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 622.9451826589273,
+            "r": 591.3892163021794,
+            "b": 597.7587590579158,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            339
+          ]
+        }
+      ],
+      "orig": "In the coming weeks, we will have meetings with leaders to share more about Accelerating the Organization and what it means for our business. Certain initiatives will be de-prioritized or stopped altogether. This will help us move faster as an organization, while reducing our global costs and freeing up resources to invest in our growth.",
+      "text": "In the coming weeks, we will have meetings with leaders to share more about Accelerating the Organization and what it means for our business. Certain initiatives will be de-prioritized or stopped altogether. This will help us move faster as an organization, while reducing our global costs and freeing up resources to invest in our growth."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 582.4451872264272,
+            "r": 589.0629713545283,
+            "b": 557.2587636254157,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            359
+          ]
+        }
+      ],
+      "orig": "As part of this work, we will evaluate roles and staffing levels in parts of the organization and there will be difficult discussions and decisions ahead. We will look to our strategy and our values to guide how we reach those decisions and support every impacted member of the company. We expect to finalize and begin to communicate key decisions by April 3.",
+      "text": "As part of this work, we will evaluate roles and staffing levels in parts of the organization and there will be difficult discussions and decisions ahead. We will look to our strategy and our values to guide how we reach those decisions and support every impacted member of the company. We expect to finalize and begin to communicate key decisions by April 3."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 541.9451917939268,
+            "r": 569.0199063879791,
+            "b": 526.8837670510406,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            211
+          ]
+        }
+      ],
+      "orig": "As we kick off Accelerating the Arches 2.0, we're also creating new leadership roles to drive critical elements of our strategy. I'm pleased to share several leadership appointments from within our organization:",
+      "text": "As we kick off Accelerating the Arches 2.0, we're also creating new leadership roles to drive critical elements of our strategy. I'm pleased to share several leadership appointments from within our organization:"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 36.038667186638804,
+            "t": 511.5701952195518,
+            "r": 576.739023334934,
+            "b": 486.38377161854055,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            355
+          ]
+        }
+      ],
+      "orig": "\u00b7 Morgan Flatley is being promoted to Executive Vice President, Global Chief Marketing Officer and New Business Ventures . Morgan will continue to oversee our award-winning marketing efforts, while expanding her scope to lead new business ventures and opportunities that extend the reach of McDonald's brand. She will continue to report to Manu Steijaert.",
+      "text": "Morgan Flatley is being promoted to Executive Vice President, Global Chief Marketing Officer and New Business Ventures . Morgan will continue to oversee our award-winning marketing efforts, while expanding her scope to lead new business ventures and opportunities that extend the reach of McDonald's brand. She will continue to report to Manu Steijaert.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 36.038667186638804,
+            "t": 471.0701997870517,
+            "r": 591.2328997328468,
+            "b": 405.38378075354035,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            804
+          ]
+        }
+      ],
+      "orig": "\u00b7 Skye Anderson is being elevated to President, Global Business Services (GBS) . Like our Segment Presidents, the President GBS will sit on the Global Senior Leadership Team. Our vision for this new business unit goes well beyond what we have established so far allowing us to leverage economies of scale while improving the effectiveness and efficiency of end-to-end processes. GBS will initially incorporate the transformation work already underway in our Finance and Global People functions. Eventually, we expect GBS to also include aspects of Marketing, Development, Supply Chain and Technology. Through GBS, markets will enjoy enhanced value-add capabilities at lower cost. Skye will report to Ian Borden. Joe Erlinger will share more information on Skye's current role as U.S. West Zone President.",
+      "text": "Skye Anderson is being elevated to President, Global Business Services (GBS) . Like our Segment Presidents, the President GBS will sit on the Global Senior Leadership Team. Our vision for this new business unit goes well beyond what we have established so far allowing us to leverage economies of scale while improving the effectiveness and efficiency of end-to-end processes. GBS will initially incorporate the transformation work already underway in our Finance and Global People functions. Eventually, we expect GBS to also include aspects of Marketing, Development, Supply Chain and Technology. Through GBS, markets will enjoy enhanced value-add capabilities at lower cost. Skye will report to Ian Borden. Joe Erlinger will share more information on Skye's current role as U.S. West Zone President.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 36.038667186638804,
+            "t": 390.0702089220513,
+            "r": 581.9100812467536,
+            "b": 364.88378532104025,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "\u00b7 Andrew Gregory will become Senior Vice President, Global Franchising and Development , continuing to oversee global franchising while also leading global development as we look to grow restaurant units around the world. Andrew will report to both Ian (Franchising) and Manu (Development).",
+      "text": "Andrew Gregory will become Senior Vice President, Global Franchising and Development , continuing to oversee global franchising while also leading global development as we look to grow restaurant units around the world. Andrew will report to both Ian (Franchising) and Manu (Development).",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 36.038667186638804,
+            "t": 349.5702134895514,
+            "r": 587.0567289652914,
+            "b": 324.3837898885399,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "\u00b7 Spero Droulias will become Senior Vice President, Chief Transformation Officer . In this role, Spero will lead our Transformation Management Office that will monitor and measure progress of our Accelerating the Organization efforts and drive accountability across the organization. Spero will report to Kevin Ozan.",
+      "text": "Spero Droulias will become Senior Vice President, Chief Transformation Officer . In this role, Spero will lead our Transformation Management Office that will monitor and measure progress of our Accelerating the Organization efforts and drive accountability across the organization. Spero will report to Kevin Ozan.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 309.0702180570511,
+            "r": 224.11843699216487,
+            "b": 304.1337921722902,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "These appointments will be effective on February 1.",
+      "text": "These appointments will be effective on February 1."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 7,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 755.9200835663064,
+            "r": 589.835950094357,
+            "b": 740.8586588234202,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "During one of our first Worldwide Conventions, Ray Kroc said: 'We are living in a rapidly changing world, so McDonald's will change with it.' It is impossible for us to stand still. We must raise our ambition to meet tomorrow's challenges and make the important decisions that go with them.",
+      "text": "During one of our first Worldwide Conventions, Ray Kroc said: 'We are living in a rapidly changing world, so McDonald's will change with it.' It is impossible for us to stand still. We must raise our ambition to meet tomorrow's challenges and make the important decisions that go with them."
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 6
+    },
+    "7": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 7
+    }
+  }
+}

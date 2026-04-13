@@ -1,0 +1,2216 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "EBAY_2023Q1_8K",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 15305938570857664830,
+    "filename": "EBAY_2023Q1_8K.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/tables/1"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/5"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 170.8593551068599,
+            "t": 735.5396059391784,
+            "r": 441.36100787428165,
+            "b": 729.2243596833378,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "SECURITIES AND EXCHANGE COMMISSION",
+      "text": "SECURITIES AND EXCHANGE COMMISSION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.85817814865857,
+            "t": 750.3896042644284,
+            "r": 366.3628019984137,
+            "b": 716.6404163906604,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "UNITED STATES WASHINGTON, D.C. 20549",
+      "text": "UNITED STATES WASHINGTON, D.C. 20549",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 275.1468433455477,
+            "t": 698.4146101260533,
+            "r": 337.0646705485921,
+            "b": 692.0993638702126,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "FORM 8-K",
+      "text": "FORM 8-K",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 264.2308323266313,
+            "t": 673.7575087682842,
+            "r": 347.98715167080695,
+            "b": 669.24613513705,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "CURRENT REPORT",
+      "text": "CURRENT REPORT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 237.75817906215852,
+            "t": 662.9575099862842,
+            "r": 374.4552362595166,
+            "b": 647.6461375730499,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934",
+      "text": "Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 179.88747908868805,
+            "t": 630.557513640284,
+            "r": 432.3350037094648,
+            "b": 626.0461400090499,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Date of Report (Date of earliest event reported): February 7, 2023",
+      "text": "Date of Report (Date of earliest event reported): February 7, 2023"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 288.10895463370946,
+            "t": 576.557519730284,
+            "r": 324.09991134035397,
+            "b": 572.0461460990497,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "eBay Inc.",
+      "text": "eBay Inc."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 220.42966201643034,
+            "t": 565.8381122700373,
+            "r": 391.7754941074266,
+            "b": 561.7768606585643,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "(Exact name of registrant as specified in its charter)",
+      "text": "(Exact name of registrant as specified in its charter)"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 96.41951975201984,
+            "t": 543.4825234604089,
+            "r": 132.73121233958275,
+            "b": 538.9711498291746,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Delaware",
+      "text": "Delaware"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 287.96129840036184,
+            "t": 543.4825234604089,
+            "r": 326.9485738797131,
+            "b": 538.9711498291746,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "001-37713",
+      "text": "001-37713"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 478.5960391509975,
+            "t": 543.4825234604089,
+            "r": 522.0821846004762,
+            "b": 538.9711498291746,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "77-0430924",
+      "text": "77-0430924"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 42.240228987240386,
+            "t": 530.0631163046622,
+            "r": 186.90906063180952,
+            "b": 526.0018646931892,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "(State or other jurisdiction of incorporation)",
+      "text": "(State or other jurisdiction of incorporation)"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 263.1339574503344,
+            "t": 530.0631163046622,
+            "r": 351.7791146331297,
+            "b": 526.0018646931892,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "(Commission File Number)",
+      "text": "(Commission File Number)"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 442.4097184820107,
+            "t": 530.0631163046622,
+            "r": 558.2578980169093,
+            "b": 526.0018646931892,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "(I.R.S. Employer Identification No.)",
+      "text": "(I.R.S. Employer Identification No.)"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 255.1077831055086,
+            "t": 507.70752749503373,
+            "r": 357.1150224776078,
+            "b": 492.39615508179946,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "2025 Hamilton Avenue San Jose, California 95125",
+      "text": "2025 Hamilton Avenue San Jose, California 95125"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 242.831221990032,
+            "t": 486.18812125278714,
+            "r": 369.38975505204075,
+            "b": 482.12686964131404,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "(Address of principal executive offices)",
+      "text": "(Address of principal executive offices)"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 277.98395577558443,
+            "t": 465.18253229090857,
+            "r": 334.22001508215607,
+            "b": 460.67115865967435,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "(408) 376-7108",
+      "text": "(408) 376-7108"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 220.17653704497724,
+            "t": 454.463124830662,
+            "r": 392.0444383770956,
+            "b": 450.401873219189,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "(Registrant's telephone number, including area code)",
+      "text": "(Registrant's telephone number, including area code)"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 276.35973720876024,
+            "t": 433.4575358687835,
+            "r": 335.85111664007894,
+            "b": 428.9461622375493,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Not Applicable.",
+      "text": "Not Applicable.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 203.93435137673498,
+            "t": 422.73812840853697,
+            "r": 408.2853055004866,
+            "b": 418.67687679706387,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "(Former name or former address, if changed since last report.)",
+      "text": "(Former name or former address, if changed since last report.)"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 401.73253944665834,
+            "r": 593.9929429305407,
+            "b": 386.4211670334242,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:",
+      "text": "Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 369.33254310065826,
+            "r": 358.2488535934589,
+            "b": 363.49033982303916,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)",
+      "text": "\u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 346.3825456889082,
+            "r": 359.0923561783306,
+            "b": 340.5403424112891,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            88
+          ]
+        }
+      ],
+      "orig": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)",
+      "text": "\u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 323.43254827715816,
+            "r": 439.04383915157945,
+            "b": 317.590344999539,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 300.4825508654081,
+            "r": 437.0229593094897,
+            "b": 294.64034758778894,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+      "text": "\u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 196.31950848552012,
+            "t": 259.98255543290793,
+            "r": 415.9029272588595,
+            "b": 255.47118180167377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "Securities registered pursuant to Section 12(b) of the Act:",
+      "text": "Securities registered pursuant to Section 12(b) of the Act:"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 76.55975636676001,
+            "t": 235.68255817340787,
+            "r": 144.1174613335332,
+            "b": 231.1711845421737,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Title of each class",
+      "text": "Title of each class"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 271.0546563070555,
+            "t": 235.68255817340787,
+            "r": 341.1297945591083,
+            "b": 231.1711845421737,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Trading symbol(s)",
+      "text": "Trading symbol(s)"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 428.1819823365833,
+            "t": 235.68255817340787,
+            "r": 575.5419223774401,
+            "b": 231.1711845421737,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Name of exchange on which registered",
+      "text": "Name of exchange on which registered"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 82.97225564357254,
+            "t": 222.85755961978282,
+            "r": 137.7099790766232,
+            "b": 218.34618598854865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Common stock",
+      "text": "Common stock"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 294.2577786902587,
+            "t": 222.85755961978282,
+            "r": 317.92517220935605,
+            "b": 218.34618598854865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "EBAY",
+      "text": "EBAY"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 440.64838718064976,
+            "t": 222.85755961978282,
+            "r": 563.0756392553213,
+            "b": 218.34618598854865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "The Nasdaq Global Select Market",
+      "text": "The Nasdaq Global Select Market"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 181.6825642634077,
+            "r": 593.9942243441182,
+            "b": 166.37119185017355,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter).",
+      "text": "Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter)."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 148.27525543516435,
+            "r": 126.51835933617465,
+            "b": 143.4211944384234,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Emerging growth company \u2610",
+      "text": "Emerging growth company \u2610"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 126.3325705056576,
+            "r": 593.9917526293963,
+            "b": 109.6711982446734,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            252
+          ]
+        }
+      ],
+      "orig": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610",
+      "text": "If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 755.4325009491594,
+            "r": 167.38174711218187,
+            "b": 750.9211273179253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Item 7.01. Regulation FD Disclosure.",
+      "text": "Item 7.01. Regulation FD Disclosure.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 733.8325033851593,
+            "r": 515.2708618091388,
+            "b": 729.3211297539252,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "On February 7, 2023, Jamie Iannone, Chief Executive Officer of eBay Inc. ('eBay'), shared the following message with eBay employees:",
+      "text": "On February 7, 2023, Jamie Iannone, Chief Executive Officer of eBay Inc. ('eBay'), shared the following message with eBay employees:"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 712.2325058211593,
+            "r": 40.328337383484296,
+            "b": 707.7211321899251,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Team,",
+      "text": "Team,"
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 690.6325082571592,
+            "r": 585.4073750213016,
+            "b": 653.721138279925,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            484
+          ]
+        }
+      ],
+      "orig": "Over the past few months, we've taken a thoughtful look at where we are as a company with considerations of the macroeconomic situation around the world and how to best invest and operate so that we can continue to be successful. To create long-term, sustainable growth for eBay, we need to evolve our organization as we take the next step in our strategy - focused on driving growth, building a trusted marketplace, empowering enthusiasts and seeding new technologies for the future.",
+      "text": "Over the past few months, we've taken a thoughtful look at where we are as a company with considerations of the macroeconomic situation around the world and how to best invest and operate so that we can continue to be successful. To create long-term, sustainable growth for eBay, we need to evolve our organization as we take the next step in our strategy - focused on driving growth, building a trusted marketplace, empowering enthusiasts and seeding new technologies for the future."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 636.632514347159,
+            "r": 583.2854646176378,
+            "b": 610.5211431519249,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            382
+          ]
+        }
+      ],
+      "orig": "As a result of these considerations and our future-forward plans, I have some hard news to share. Over the next 24 hours, we'll be letting approximately 500 employees globally know that their jobs will be eliminated. This number represents about 4% of our total employee base. In some locations, the notifications are proposals subject to consultation as required by applicable law.",
+      "text": "As a result of these considerations and our future-forward plans, I have some hard news to share. Over the next 24 hours, we'll be letting approximately 500 employees globally know that their jobs will be eliminated. This number represents about 4% of our total employee base. In some locations, the notifications are proposals subject to consultation as required by applicable law."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 593.432519219159,
+            "r": 527.6997974363095,
+            "b": 588.9211455879248,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            136
+          ]
+        }
+      ],
+      "orig": "There is no easy way to communicate this - but I do want to share with you why we are making this decision, and where we're headed next.",
+      "text": "There is no easy way to communicate this - but I do want to share with you why we are making this decision, and where we're headed next."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 571.8325216551589,
+            "r": 571.7877931162532,
+            "b": 545.7211504599247,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            366
+          ]
+        }
+      ],
+      "orig": "Today's actions are designed to strengthen our ability to deliver better end-to-end experiences for our customers and to support more innovation and scale across our platform. They also help us make sure we're concentrating on where we can make the biggest impact, including expanding Focus Categories, creating trusted experiences and investing in new technologies.",
+      "text": "Today's actions are designed to strengthen our ability to deliver better end-to-end experiences for our customers and to support more innovation and scale across our platform. They also help us make sure we're concentrating on where we can make the biggest impact, including expanding Focus Categories, creating trusted experiences and investing in new technologies."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 528.6325265271587,
+            "r": 576.2647353763537,
+            "b": 502.52115533192455,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            351
+          ]
+        }
+      ],
+      "orig": "Importantly, this shift gives us additional space to invest and create new roles in high-potential areas - new technologies, customer innovations and key markets - and to continue to adapt and flex with the changing macro, ecommerce and technology landscape. We're also simplifying our structure to make decisions more effectively and with more speed.",
+      "text": "Importantly, this shift gives us additional space to invest and create new roles in high-potential areas - new technologies, customer innovations and key markets - and to continue to adapt and flex with the changing macro, ecommerce and technology landscape. We're also simplifying our structure to make decisions more effectively and with more speed."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 485.4325313991586,
+            "r": 584.3703784072173,
+            "b": 448.5211614219245,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            538
+          ]
+        }
+      ],
+      "orig": "On a more personal note, I want to acknowledge that while these actions will move our business forward, they also affect our colleagues. For those directly impacted by these changes, I know this news is particularly difficult. Thank you for your incredible talent, passion, and achievements to help get us to where we are today. I'm so grateful for the impact that you made at eBay. We want to support you as you navigate the transition including providing comprehensive transition packages with severance and employee incentive payments.",
+      "text": "On a more personal note, I want to acknowledge that while these actions will move our business forward, they also affect our colleagues. For those directly impacted by these changes, I know this news is particularly difficult. Thank you for your incredible talent, passion, and achievements to help get us to where we are today. I'm so grateful for the impact that you made at eBay. We want to support you as you navigate the transition including providing comprehensive transition packages with severance and employee incentive payments."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 431.43253748915845,
+            "r": 590.8417385846486,
+            "b": 405.3211662939243,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            320
+          ]
+        }
+      ],
+      "orig": "While today's actions are not easy, I know this team will come together to support each other as eBayers always do. The dedication and commitment that you all bring every day on behalf of our customers - and each other - inspires me every day. I look forward to the opportunities for growth and innovation in our future.",
+      "text": "While today's actions are not easy, I know this team will come together to support each other as eBayers always do. The dedication and commitment that you all bring every day on behalf of our customers - and each other - inspires me every day. I look forward to the opportunities for growth and innovation in our future."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 388.23254236115827,
+            "r": 39.212411796426196,
+            "b": 383.7211687299241,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            5
+          ]
+        }
+      ],
+      "orig": "Jamie",
+      "text": "Jamie"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 19.574997168375084,
+            "t": 365.28254494940825,
+            "r": 204.86127833282328,
+            "b": 360.7711713181741,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "Item 9.01. Financial Statements and Exhibits.",
+      "text": "Item 9.01. Financial Statements and Exhibits.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 342.33254753765823,
+            "r": 63.20927548552271,
+            "b": 337.82117390642406,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "(d) Exhibits.",
+      "text": "(d) Exhibits."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 320.732549973658,
+            "r": 323.3263486412161,
+            "b": 316.2211763424241,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "The following materials are attached as exhibits to this Current Report on Form 8-K:",
+      "text": "The following materials are attached as exhibits to this Current Report on Form 8-K:"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 657.5574783392856,
+            "r": 101.68252746971947,
+            "b": 653.0461047080514,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Date: February 7, 2023",
+      "text": "Date: February 7, 2023"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 277.1929368647938,
+            "t": 755.4324673011608,
+            "r": 335.0280254645652,
+            "b": 750.9210936699267,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "SIGNATURES",
+      "text": "SIGNATURES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 18.224997320625082,
+            "t": 733.8324697371609,
+            "r": 593.9911054772125,
+            "b": 718.5210973239266,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            184
+          ]
+        }
+      ],
+      "orig": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized.",
+      "text": "Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned thereunto duly authorized."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 300.2694967622705,
+            "t": 690.6324746091607,
+            "r": 336.26045346891493,
+            "b": 686.1211009779265,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "eBay Inc.",
+      "text": "eBay Inc.",
+      "level": 1
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 271.4168701171875,
+            "t": 609.5106048583984,
+            "r": 339.02728271484375,
+            "b": 581.4662475585938,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "image": {
+        "mimetype": "image/png",
+        "dpi": 72,
+        "size": {
+          "width": 68.0,
+          "height": 29.0
+        },
+        "uri": "data:image/png;base64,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"
+      },
+      "annotations": []
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 17.77093505859375,
+            "t": 301.9499206542969,
+            "r": 594.8335571289062,
+            "b": 239.06585693359375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 18.224997320625082,
+              "t": 492.86744759034195,
+              "r": 62.22515117901008,
+              "b": 497.3788212215761,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Exhibit No.",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 73.30077235930102,
+              "t": 492.86744759034195,
+              "r": 117.78422921983986,
+              "b": 497.3788212215761,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Description",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 18.224997320625082,
+              "t": 515.817445002092,
+              "r": 31.721611719756773,
+              "b": 520.3288186333261,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "104",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 73.30077235930102,
+              "t": 515.817445002092,
+              "r": 361.8082997095323,
+              "b": 520.3288186333261,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Cover Page Interactive Data File (embedded within the Inline XBRLdocument)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 2,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 18.224997320625082,
+                "t": 492.86744759034195,
+                "r": 62.22515117901008,
+                "b": 497.3788212215761,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Exhibit No.",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 73.30077235930102,
+                "t": 492.86744759034195,
+                "r": 117.78422921983986,
+                "b": 497.3788212215761,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Description",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 18.224997320625082,
+                "t": 515.817445002092,
+                "r": 31.721611719756773,
+                "b": 520.3288186333261,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "104",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 73.30077235930102,
+                "t": 515.817445002092,
+                "r": 361.8082997095323,
+                "b": 520.3288186333261,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Cover Page Interactive Data File (embedded within the Inline XBRLdocument)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 299.2900390625,
+            "t": 659.2767791748047,
+            "r": 510.4731750488281,
+            "b": 613.9261016845703,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 300.2694967622705,
+              "t": 134.44252166071442,
+              "r": 313.26964769288855,
+              "b": 138.95389529194858,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "By:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 328.75660629955723,
+              "t": 134.44252166071442,
+              "r": 380.2563364002816,
+              "b": 138.95389529194858,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "/s/ Molly Finn",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 300.2694967622705,
+              "t": 146.59252029046434,
+              "r": 324.2532382866835,
+              "b": 151.10389392169873,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Name:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 328.75660629955723,
+              "t": 147.26752021433936,
+              "r": 369.50563191772227,
+              "b": 151.77889384557375,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Molly Finn",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 300.2694967622705,
+              "t": 158.74251892021425,
+              "r": 319.442401239239,
+              "b": 163.25389255144864,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Title:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 328.75660629955723,
+              "t": 158.74251892021425,
+              "r": 483.6380939629906,
+              "b": 174.05389133344875,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Vice President &Deputy General Counsel, Corporate &Assistant Secretary",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 3,
+        "num_cols": 2,
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 300.2694967622705,
+                "t": 134.44252166071442,
+                "r": 313.26964769288855,
+                "b": 138.95389529194858,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "By:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 328.75660629955723,
+                "t": 134.44252166071442,
+                "r": 380.2563364002816,
+                "b": 138.95389529194858,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "/s/ Molly Finn",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 300.2694967622705,
+                "t": 146.59252029046434,
+                "r": 324.2532382866835,
+                "b": 151.10389392169873,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Name:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 328.75660629955723,
+                "t": 147.26752021433936,
+                "r": 369.50563191772227,
+                "b": 151.77889384557375,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Molly Finn",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 300.2694967622705,
+                "t": 158.74251892021425,
+                "r": 319.442401239239,
+                "b": 163.25389255144864,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Title:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 328.75660629955723,
+                "t": 158.74251892021425,
+                "r": 483.6380939629906,
+                "b": 174.05389133344875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Vice President &Deputy General Counsel, Corporate &Assistant Secretary",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    }
+  }
+}
